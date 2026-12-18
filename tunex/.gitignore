@@ -1,0 +1,84 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local logs and temporary files
+*.log
+*.tmp
+_tmp*
+scratch*
+resp.txt
+all-wrappers.txt
+wrappers.txt
+ts-errors*.txt
+test-regex*.js
+temp*.html
+
+# Build and debug output
+build-output*.log
+build-final.log
+tsc-output.log
+verify-server.*.log
+dev-server*.log
+
+# Supabase local state and backups
+supabase/.temp/
+supabase/migrations_backup*/
+supabase/migrations_backup_*/
+
+# Database dumps and backups
+remote-*.sql
+remote_schema.sql
+remote_dump_check.sql
+*.sql.bak
+
+# Generated artist audit data
+artist-audit-results.json
+artist-validation-results.txt
+artist_social_links_update.csv
+artist_social_links_update.json
+
+# Environment files
+.env*
+!.env.example
+
+# Local backup files
+*.backup

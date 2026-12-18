@@ -1,0 +1,141 @@
+
+> tunex@0.1.0 lint
+> eslint
+
+
+c:\Users\atish\Desktop\WorldX\tunex\components\layout\Sidebar.tsx
+  288:27  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\admin\whatsapp\page.tsx
+    5:44  warning  'Clock' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    5:51  warning  'ChevronRight' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+   31:5   warning  'isSending' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+   40:5   warning  'setIsLoadingConversations' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+   42:5   warning  'setIsSending' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+   43:5   warning  'setConnectionStatus' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+   45:5   warning  'clearUnread' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+   48:10  warning  'stats' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-unused-vars
+   79:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\admin\whatsapp\page.tsx:79:5
+  77 |     window.addEventListener("online", handleOnline);
+  78 |     window.addEventListener("offline", handleOffline);
+> 79 |     setIsOnline(navigator.onLine);
+     |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  80 |     return () => {
+  81 |       window.removeEventListener("online", handleOnline);
+  82 |       window.removeEventListener("offline", handleOffline);  react-hooks/set-state-in-effect
+  136:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\admin\whatsapp\page.tsx:136:5
+  134 |
+  135 |   useEffect(() => {
+> 136 |     loadConversations();
+      |     ^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  137 |   }, [loadConversations]);
+  138 |
+  139 |   useEffect(() => {                                                                                                                                                                                react-hooks/set-state-in-effect
+  540:37  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @next/next/no-img-element
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\api\support\attachments\route.ts
+  39:11  warning  'fileSize' is assigned a value but never used    @typescript-eslint/no-unused-vars
+  42:19  warning  'uploadData' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\api\support\conversations\[id]\messages\route.ts
+  3:55  warning  'updateConversation' is defined but never used  @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\api\support\conversations\route.ts
+  23:9  error  'result' is never reassigned. Use 'const' instead  prefer-const
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\api\webhooks\whatsapp\route.ts
+   56:41  warning  'webhookVerifyToken' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  200:15  warning  'recipientId' is assigned a value but never used         @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\api\whatsapp\webhook\route.ts
+   32:41  warning  'webhookVerifyToken' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  189:15  warning  'recipientId' is assigned a value but never used         @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\components\Navbar.tsx
+  10:118  warning  'BarChart3' is defined but never used  @typescript-eslint/no-unused-vars
+  10:129  warning  'Settings' is defined but never used   @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\components\Sidebar.tsx
+   33:9   warning  'pathname' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   36:10  warning  'isAdmin' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  110:27  warning  'isOpen' is defined but never used             @typescript-eslint/no-unused-vars
+  113:17  warning  'isLoaded' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\download\page.tsx
+  122:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\download\page.tsx:122:7
+  120 |   useEffect(() => {
+  121 |     if (isSignedIn && userId) {
+> 122 |       loadData();
+      |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  123 |     } else if (isLoaded && !isSignedIn) {
+  124 |       setLoading(false);
+  125 |     }  react-hooks/set-state-in-effect
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\explore\page.tsx
+   36:10  warning  'trendingMovies' is assigned a value but never used     @typescript-eslint/no-unused-vars
+   37:10  warning  'trendingPlaylists' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   39:10  warning  'popularThisWeek' is assigned a value but never used    @typescript-eslint/no-unused-vars
+   40:10  warning  'recentlyAdded' is assigned a value but never used      @typescript-eslint/no-unused-vars
+  128:13  warning  'artistIds' is assigned a value but never used          @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\app\playlists\[slug]\page.tsx
+   36:9   warning  'playSong' is assigned a value but never used        @typescript-eslint/no-unused-vars
+   38:9   warning  'setPlayerSongs' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  395:34  warning  'error' is defined but never used                    @typescript-eslint/no-unused-vars
+
+c:\Users\atish\Desktop\WorldX\tunex\src\components\shared\ArtistCard.tsx
+   6:44  warning  'useMemo' is defined but never used                                                                                                                                                                  @typescript-eslint/no-unused-vars
+  59:9   warning  The 'normalizedArtist' object makes the dependencies of useCallback Hook (at line 79) change on every render. To fix this, wrap the initialization of 'normalizedArtist' in its own useMemo() Hook   react-hooks/exhaustive-deps
+  59:9   warning  The 'normalizedArtist' object makes the dependencies of useCallback Hook (at line 109) change on every render. To fix this, wrap the initialization of 'normalizedArtist' in its own useMemo() Hook  react-hooks/exhaustive-deps
+  59:9   warning  The 'normalizedArtist' object makes the dependencies of useCallback Hook (at line 120) change on every render. To fix this, wrap the initialization of 'normalizedArtist' in its own useMemo() Hook  react-hooks/exhaustive-deps
+  59:9   warning  The 'normalizedArtist' object makes the dependencies of useCallback Hook (at line 126) change on every render. To fix this, wrap the initialization of 'normalizedArtist' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+c:\Users\atish\Desktop\WorldX\tunex\src\components\shared\CommandPalette.tsx
+   3:39  warning  'useCallback' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  42:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+c:\Users\atish\Desktop\WorldX\tunex\src\components\shared\CommandPalette.tsx:42:5
+  40 |
+  41 |   useEffect(() => {
+> 42 |     setSelectedIndex(0);
+     |     ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  43 |   }, [isOpen]);
+  44 |
+  45 |   useEffect(() => {  react-hooks/set-state-in-effect
+
+c:\Users\atish\Desktop\WorldX\tunex\src\components\ui\accordion.tsx
+  74:9  warning  'isOpen' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 43 problems (5 errors, 38 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+

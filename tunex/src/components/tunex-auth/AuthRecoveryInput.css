@@ -1,0 +1,201 @@
+/* ===========================================================================
+   TuneX Music-Inspired Input Fields with Frequency Glow
+   =========================================================================== */
+
+.auth-recovery-field {
+  position: relative;
+  margin-bottom: 0.95rem;
+}
+
+@media (max-height: 700px) {
+  .auth-recovery-field {
+    margin-bottom: 0.65rem;
+  }
+}
+
+.auth-recovery-field__control {
+  width: 100%;
+  height: 3.25rem;
+  border-radius: 1rem;
+  background: rgba(8, 10, 18, 0.65);
+  border: 1px solid var(--border-color);
+  padding: 1.15rem 2.9rem 0.55rem 1rem;
+  color: #e0f2fe;
+  font-size: 0.95rem;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .auth-recovery-field__control {
+    height: 3rem;
+    border-radius: 0.875rem;
+    padding: 1rem 2.6rem 0.5rem 0.9rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-height: 700px) {
+  .auth-recovery-field__control {
+    height: 2.75rem;
+    border-radius: 0.75rem;
+    padding: 0.85rem 2.4rem 0.45rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
+.auth-recovery-field__control::placeholder {
+  color: transparent;
+}
+
+.auth-recovery-field__control:hover {
+  border-color: var(--primary-accent);
+  background: rgba(12, 15, 26, 0.75);
+}
+
+/* --- Animated Frequency-Inspired Focus Glow --- */
+.auth-recovery-field__control:focus {
+  border-color: transparent;
+  background: rgba(10, 13, 24, 0.88);
+  animation: frequencyFocusGlow 3.5s ease-in-out infinite;
+}
+
+@keyframes frequencyFocusGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px var(--primary-accent),
+      0 0 24px -4px var(--primary-accent);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px var(--secondary-accent),
+      0 0 34px -2px var(--secondary-accent);
+  }
+}
+
+.auth-recovery-field__control:focus ~ .auth-recovery-field__bg,
+.auth-recovery-field__control:not(:placeholder-shown) ~ .auth-recovery-field__bg {
+  opacity: 1;
+}
+
+.auth-recovery-field__bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  padding: 1px;
+  background: linear-gradient(
+    125deg,
+    var(--primary-accent),
+    var(--secondary-accent),
+    var(--primary-accent)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.auth-recovery-field__label {
+  position: absolute;
+  left: 1rem;
+  top: 1.05rem;
+  font-size: 0.95rem;
+  color: var(--icon-color);
+  pointer-events: none;
+  transform-origin: left center;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.22s ease;
+}
+
+.auth-recovery-field__control:focus ~ .auth-recovery-field__label,
+.auth-recovery-field__control:not(:placeholder-shown) ~ .auth-recovery-field__label {
+  transform: translateY(-0.85rem) scale(0.74);
+  color: var(--primary-accent);
+  font-weight: 600;
+}
+
+.auth-recovery-field__icon {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  color: var(--icon-color);
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.auth-recovery-field__control:focus ~ .auth-recovery-field__icon {
+  color: var(--primary-accent);
+  transform: translateY(-50%) scale(1.1);
+  filter: drop-shadow(0 0 8px var(--primary-accent));
+}
+
+.auth-recovery-field__toggle {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.7rem;
+  color: var(--icon-color);
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.auth-recovery-field__toggle:hover {
+  color: var(--primary-accent);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.auth-recovery-field__toggle:focus-visible {
+  outline: 2px solid var(--primary-accent);
+  outline-offset: 2px;
+}
+
+.auth-recovery-field__error {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: #fca5a5;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  animation: fieldFadeIn 0.25s ease;
+}
+
+@keyframes fieldFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-recovery-field__control,
+  .auth-recovery-field__bg,
+  .auth-recovery-field__label,
+  .auth-recovery-field__icon,
+  .auth-recovery-field__toggle {
+    transition: none !important;
+    animation: none !important;
+  }
+}

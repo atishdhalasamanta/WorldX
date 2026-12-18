@@ -1,0 +1,3598 @@
+{
+  "updatedAt": "2026-12-15T06:24:41.561Z",
+  "dryRun": false,
+  "processedCount": 154,
+  "entries": [
+    {
+      "artistId": "760e5702-02fc-4fab-968d-781404640a2a",
+      "artistName": "A. R. Ameen",
+      "artistSlug": "ar-ameen",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "f6514a40-08f7-4a55-bac7-86a976fc20f2",
+      "artistName": "Aaman Trikha",
+      "artistSlug": "aaman-trikha",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/l-5SgSzkYRdDEjRbb87AFJ1_7arCJQ4kHYYvSKq0HAJSMUGo5rt5XDubgXU_2p1VkseoQEHvGA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/aaman-trikha/banner/tlufvtkxvrap10wv2upl.jpg",
+          "cloudinaryPublicId": "tunex/artists/aaman-trikha/banner/tlufvtkxvrap10wv2upl",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "5477ce71-df92-43f8-994d-0bd9b2a0285e",
+      "artistName": "Abhijeet Sawant",
+      "artistSlug": "abhijeet-sawant",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/88JyKGEejgn0M7Va_w3Xnnv6FArFxpEcj4p-Oi4OsYoH4rLr3iF5KSf4m9LSH_p6qsEEmC79HeM=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/abhijeet-sawant/cover/xhlzbzvpgzi4dp36th4d.jpg",
+          "cloudinaryPublicId": "tunex/artists/abhijeet-sawant/cover/xhlzbzvpgzi4dp36th4d",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "0602b242-949f-4371-bc90-bb4ac35e427d",
+      "artistName": "Aditi Singh Sharma",
+      "artistSlug": "aditi-singh-sharma",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/mUnBZaGyOeaEUAZrEQqLKR6xok8K7h7qjM8fouC7NRxmmSnIcOdE0YWGcQ4mzKR_f2QRO3wepA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/aditi-singh-sharma/cover/psp1hahpsq4key0pzev0.jpg",
+          "cloudinaryPublicId": "tunex/artists/aditi-singh-sharma/cover/psp1hahpsq4key0pzev0",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "5d599aed-2d76-4b2e-94b5-d9c8ab40e306",
+      "artistName": "Ajay-Atul",
+      "artistSlug": "ajay-atul",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://ajayatul.com/wp-content/uploads/2024/07/Ajay-Atul.webp",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ajay-atul/cover/l4kyanyoxyksg4jif6gv.webp",
+          "cloudinaryPublicId": "tunex/artists/ajay-atul/cover/l4kyanyoxyksg4jif6gv",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "d6e375b8-e3bd-49fa-8792-a8431eec8802",
+      "artistName": "Akriti Kakar",
+      "artistSlug": "akriti-kakar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/ss4dH8QRKk_AqTRUvahuG7RH0Lg6OSwnVfrjdSNNoHHzk1v_X9aMDLB2pRPJj4icniRHBGE1XYs=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/akriti-kakar/banner/qjanb1adeebxbxubkz3i.jpg",
+          "cloudinaryPublicId": "tunex/artists/akriti-kakar/banner/qjanb1adeebxbxubkz3i",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "46c4bd95-5449-4b1b-8a00-a743bfa4d4c1",
+      "artistName": "Alisha Chinai",
+      "artistSlug": "alisha-chinai",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/HNtzkeEdRawmlhmbtCkzIklS5wky9ctZDdVaK3pIBV9DGMvN9JQ8b7K5bJCatgWfQovzuVrkxw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/alisha-chinai/cover/wijsknw9c1zrlqelknzg.jpg",
+          "cloudinaryPublicId": "tunex/artists/alisha-chinai/cover/wijsknw9c1zrlqelknzg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "a56bcc85-e67d-4bd7-8b1b-b5678da5f2bb",
+      "artistName": "almost monday",
+      "artistSlug": "almost-monday",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/57a254ebf5e231e0f30700e2/d3bc3639-5151-48d4-b24a-fda8ebb3dee8/AM_BG2.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/almost-monday/cover/n3fxwzzyfyfvdfqykj2g.webp",
+          "cloudinaryPublicId": "tunex/artists/almost-monday/cover/n3fxwzzyfyfvdfqykj2g",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "df5676d9-3c49-447f-a699-6f05e06e967f",
+      "artistName": "Amaal Mallik",
+      "artistSlug": "amaal-mallik",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/NBaEXFCA6Ko1J4IhnCgaaG6ZeliwVPHzEMv7AP_5XH9fFqb6LcfuYMmJhtOOK-dUlJkjuSkcpw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/amaal-mallik/cover/s0o4foxsozrg3fxcoa2t.jpg",
+          "cloudinaryPublicId": "tunex/artists/amaal-mallik/cover/s0o4foxsozrg3fxcoa2t",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "5b4eb381-6fae-42e7-8d10-3927166cc4f7",
+      "artistName": "Amaarae",
+      "artistSlug": "amaarae",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/fjeQAlURSxJiw0cuGMWPF058ozQhifr8W1HoTsLd8u6rKcnU_O8slgKBffE0LTRED8V2r__PLg=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/amaarae/cover/pqwozwkcpnkv6q0u8pth.jpg",
+          "cloudinaryPublicId": "tunex/artists/amaarae/cover/pqwozwkcpnkv6q0u8pth",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "0100a6a0-7eec-4d01-891a-0622d761ddff",
+      "artistName": "Amit Mishra",
+      "artistSlug": "amit-mishra",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://amitmishramusic.co.in/wp-content/uploads/2020/03/slide1.jpg",
+          "provenanceUrl": "https://amitmishramusic.co.in/",
+          "license": "Official artist website",
+          "author": "Amit Mishra",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/amit-mishra/cover/hp7dxqo5dgzqedbqovtz.jpg",
+          "cloudinaryPublicId": "tunex/artists/amit-mishra/cover/hp7dxqo5dgzqedbqovtz",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "56b399d5-5269-47d7-bd3b-5c4ac905236e",
+      "artistName": "Anand Raj Anand",
+      "artistSlug": "anand-raj-anand",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/LB_GJ4WmdATCqStO7zX6mYsAbkMW1qW7OuvmV0r8feTc5hFj0BaTxw_G0rMXhErVbd32QgBwEw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anand-raj-anand/cover/v4pgctxsswouxz1wj2xd.jpg",
+          "cloudinaryPublicId": "tunex/artists/anand-raj-anand/cover/v4pgctxsswouxz1wj2xd",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "9c69d601-2aa2-478f-92b1-30d8b6aeca05",
+      "artistName": "Anand-Milind",
+      "artistSlug": "anand-milind",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.anandmilindacademyofmusic.com/assets/images/heropage.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anand-milind/banner/ffkugispee4tiv37r1al.jpg",
+          "cloudinaryPublicId": "tunex/artists/anand-milind/banner/ffkugispee4tiv37r1al",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "5d9530f9-7e55-46ff-bd99-6530d93f71ab",
+      "artistName": "Anastacia",
+      "artistSlug": "anastacia",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/rTv1GZgMfCEwrF8tmZfI7NVLx2nvLiJxkeH-n9e_gL6-l8QIhR4DL1dERTMWm8Vw1KsvkENh=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anastacia/cover/fmnt2zhqoaugutse2bze.jpg",
+          "cloudinaryPublicId": "tunex/artists/anastacia/cover/fmnt2zhqoaugutse2bze",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "e52da320-c794-42dd-8ea6-01c60bdf2ae2",
+      "artistName": "Ankit Tiwari",
+      "artistSlug": "ankit-tiwari",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/r9aQia-oCSCoBWGBjFsBTCXTeTIy_hxNQU4ds9aPL5jzemp7XAb4xwnXi1iDs9MytMo-puSTNMk=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ankit-tiwari/cover/eoirzy5xlosnp84swnqf.jpg",
+          "cloudinaryPublicId": "tunex/artists/ankit-tiwari/cover/eoirzy5xlosnp84swnqf",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "0c3cd3c7-5020-4ec9-93f2-9f989935a3c8",
+      "artistName": "Antara Mitra",
+      "artistSlug": "antara-mitra",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/3uqqpKqrQhDUkNObxmZGCJ9wn6PCK9mmViH0jiKe1YM1S3mUyv3YRtlIC6topdtW8STmzbq6=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/antara-mitra/cover/nhrwi1ummunlbwvcidmc.jpg",
+          "cloudinaryPublicId": "tunex/artists/antara-mitra/cover/nhrwi1ummunlbwvcidmc",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "a2895dbc-3af7-4c2c-9521-9feee85c0a00",
+      "artistName": "Antara Nandy",
+      "artistSlug": "antara-nandy",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/iifuVNlbJpUETYs8jGcumvmuvZ6YEqeSIcS74rqic0WrcOwW7NLPx15oBWs4UKHyYN4CJWUlUw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/antara-nandy/cover/vaiig1o2yiskiqfbrwpw.jpg",
+          "cloudinaryPublicId": "tunex/artists/antara-nandy/cover/vaiig1o2yiskiqfbrwpw",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "0d67dc0e-2fb7-48cf-a68e-04f69467e3db",
+      "artistName": "Anuradha Sriram",
+      "artistSlug": "anuradha-sriram",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/rPQasrzqZvPP_L8xljYHaBqiTH25PHfHukJgvS0O40BIXaW7b74hLOV0Iq2hOoa-216hw_0_=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anuradha-sriram/cover/t4tkuezkcio3q37hjj20.jpg",
+          "cloudinaryPublicId": "tunex/artists/anuradha-sriram/cover/t4tkuezkcio3q37hjj20",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "bd71296c-c83e-4627-a2fe-313f42a7c09b",
+      "artistName": "Anusha Mani",
+      "artistSlug": "anusha-mani",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "5d761d34-fb67-493a-bb0d-73f99fc58a14",
+      "artistName": "Anushka Manchanda",
+      "artistSlug": "anushka-manchanda",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://anushkamanchanda.com/wp-content/uploads/2021/06/SP_2271.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anushka-manchanda/banner/l1cnnqcxihornsptpjrl.jpg",
+          "cloudinaryPublicId": "tunex/artists/anushka-manchanda/banner/l1cnnqcxihornsptpjrl",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://anushkamanchanda.com/wp-content/uploads/2021/06/SP_2231-1536x1024.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anushka-manchanda/cover/segp1nojrbmdosfofpk9.jpg",
+          "cloudinaryPublicId": "tunex/artists/anushka-manchanda/cover/segp1nojrbmdosfofpk9",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "8d250348-386c-4360-aa9a-071819e2af0d",
+      "artistName": "Anuv Jain",
+      "artistSlug": "anuv-jain",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://anuvjain.com/images/Tu-Keh-De-Toh.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/anuv-jain/cover/ql2qvuemdbnrttvfc4yx.jpg",
+          "cloudinaryPublicId": "tunex/artists/anuv-jain/cover/ql2qvuemdbnrttvfc4yx",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "b6d3eb1f-e14f-456c-86c6-44da121922db",
+      "artistName": "AP Dhillon",
+      "artistSlug": "ap-dhillon",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "9ddc8be2-aa34-438e-a364-936e1b1a74f5",
+      "artistName": "Architects",
+      "artistSlug": "architects",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a707327f-2823-43bd-8b1f-170d77514eb8",
+      "artistName": "Arjun Kanungo",
+      "artistSlug": "arjun-kanungo",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "133dde79-b5be-4bde-9d83-bebd45b905fe",
+      "artistName": "Armaan Malik",
+      "artistSlug": "armaan-malik",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/DLeYQ0NxUX4_IjSD2LdevLC1Rv30W41soQ5P2T2b-wvWeqhFhtfNB9lK71cztXLmOt0jCwgW=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/armaan-malik/cover/mcm3yizf0kuwpy3kwya9.jpg",
+          "cloudinaryPublicId": "tunex/artists/armaan-malik/cover/mcm3yizf0kuwpy3kwya9",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "82f76caf-3599-4328-81d6-fee2a0961d62",
+      "artistName": "Artemas",
+      "artistSlug": "artemas",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/qh5rBrI8R1lKawWgWAD0kWG6dIeAoSiUEg3MHqnBC79sNC9_G1fUjb6G4wY7rDLH5918pNbk=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/artemas/banner/tneejmxilx6lkdqbcvhp.jpg",
+          "cloudinaryPublicId": "tunex/artists/artemas/banner/tneejmxilx6lkdqbcvhp",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "866cdedd-021a-4d30-9ab1-7f39b60d343b",
+      "artistName": "Ashanti",
+      "artistSlug": "ashanti",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/ZxnGjgDrXTPO17PxOBYAdFHxmAwFVbr6yCU2AyJzirgMDw0e8-LdiTPCt--Apmn2yW5N4CpnOQ=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ashanti/banner/ka0vikfa0rpwo6eyqsif.jpg",
+          "cloudinaryPublicId": "tunex/artists/ashanti/banner/ka0vikfa0rpwo6eyqsif",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ashanti_receiving_Boys_%26_Girls_Clubs_of_America_Youth_of_the_Year_Ambassador_Award_in_2012.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ashanti/cover/btua36igbuv0bh5wox84.jpg",
+          "cloudinaryPublicId": "tunex/artists/ashanti/cover/btua36igbuv0bh5wox84",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "0aa429f5-96b6-4620-a9b5-d3a9fa4803f9",
+      "artistName": "BANKS",
+      "artistSlug": "banks",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Banks_%40_Space_15_Twenty_07_14_2019_%2848501426542%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/banks/cover/n4trlkniwkhajvpfaiyb.jpg",
+          "cloudinaryPublicId": "tunex/artists/banks/cover/n4trlkniwkhajvpfaiyb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Banks_-_Apollo_Stage_-_Roskilde_Festival_2014.jpg",
+          "error": "File size exceeds 10MB Cloudinary limit (13069275 bytes)"
+        }
+      ],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "9a85efd5-9ed6-4950-b320-a3fdbe83a483",
+      "artistName": "Barry Can't Swim",
+      "artistSlug": "barry-can-t-swim",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/ShiJa1-vrgzH5cimuUYULxUdhg9Ddqt5srN3oTJjScxENEDEiDe1KvuTbxuBCi4HIKlhaJr7eA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/barry-can-t-swim/banner/v0g4l3zxgmuq0y3rs5h5.jpg",
+          "cloudinaryPublicId": "tunex/artists/barry-can-t-swim/banner/v0g4l3zxgmuq0y3rs5h5",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "738632c7-91f3-4c06-a637-df16dbe98698",
+      "artistName": "Been Stellar",
+      "artistSlug": "been-stellar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Been_Stellar_%2852084419237%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/been-stellar/cover/uaninrlcvzxmckzrcg5j.jpg",
+          "cloudinaryPublicId": "tunex/artists/been-stellar/cover/uaninrlcvzxmckzrcg5j",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "1cac1b0f-2397-4fd5-85d4-fead2da992cb",
+      "artistName": "Blue",
+      "artistSlug": "blue",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue_2013.jpg/1920px-Blue_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/blue/cover/dpodaf4xgx35ymtflpq5.jpg",
+          "cloudinaryPublicId": "tunex/artists/blue/cover/dpodaf4xgx35ymtflpq5",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "045bcc8f-0a72-418c-9cb4-1a5226003918",
+      "artistName": "Bobby Brown",
+      "artistSlug": "bobby-brown",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "dd83eb3a-e318-4022-a58a-ebdd181fff33",
+      "artistName": "Bombay Rockers",
+      "artistSlug": "bombay-rockers",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "dbf50007-8f51-4d30-bccb-61cbcb2e1e8d",
+      "artistName": "Brandy",
+      "artistSlug": "brandy",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "d4f2e635-612f-4f6d-a16b-670cb8f40d6e",
+      "artistName": "Bryson Tiller",
+      "artistSlug": "bryson-tiller",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "d5b9fde8-7d5c-4763-ac40-9138daf51390",
+      "artistName": "Caribou",
+      "artistSlug": "caribou",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Canadian_musician_Caribou_performs_at_Melt%21_music_festival.JPG",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/caribou/cover/ttdihgur2ujvu5461hkc.jpg",
+          "cloudinaryPublicId": "tunex/artists/caribou/cover/ttdihgur2ujvu5461hkc",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "d9d7b02d-8957-41bc-8998-071cd1392410",
+      "artistName": "Cher",
+      "artistSlug": "cher",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/CherO2201019-44_%2848932502383%29_%28cropped%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/cher/cover/c9ycimtg1jgaqdyrgnms.jpg",
+          "cloudinaryPublicId": "tunex/artists/cher/cover/c9ycimtg1jgaqdyrgnms",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "9086ebff-4e92-4da1-a5c4-7ed67f28c383",
+      "artistName": "Chicago",
+      "artistSlug": "chicago",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/20070909_Chicago_Half_Marathon.JPG/1920px-20070909_Chicago_Half_Marathon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/chicago/banner/drovgngfi4ztybi8cln0.jpg",
+          "cloudinaryPublicId": "tunex/artists/chicago/banner/drovgngfi4ztybi8cln0",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "Reverted building/venue photo (Chicago Theatre, not Chicago band)"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "81405a3d-1fd7-430e-9aef-6abab02b337e",
+      "artistName": "Chloe Qisha",
+      "artistSlug": "chloe-qisha",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "89083fe4-c88c-4d06-940b-8ab665a21e47",
+      "artistName": "Chris Brown",
+      "artistSlug": "chris-brown",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.chrisbrownworld.com/assets/img/brown.webp",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/chris-brown/cover/ixd9kibmgdnse62tjszl.webp",
+          "cloudinaryPublicId": "tunex/artists/chris-brown/cover/ixd9kibmgdnse62tjszl",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ee6953c6-f76e-481c-8bfd-e6b376793724",
+      "artistName": "Clinton Cerejo",
+      "artistSlug": "clinton-cerejo",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c39b1cca-2891-45d6-a1a4-29a04e4390ff",
+      "artistName": "d4vd",
+      "artistSlug": "d4vd",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a8535137-b6d9-4cbf-98eb-7012aaabcde4",
+      "artistName": "Darshan Raval",
+      "artistSlug": "darshan-raval",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "65a31ca7-85ee-4696-af24-30aa4408108f",
+      "artistName": "Devi Sri Prasad",
+      "artistSlug": "devi-sri-prasad",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/Zfpdpi-_TDbTX5--Y49nHD5q6iMhHDnKkbv2f5YJgnnkUuotOtgxVZrVAJpqzyfIwb3-aYB7jQ=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/devi-sri-prasad/cover/zxg539tdg4lrh1jg3pr4.jpg",
+          "cloudinaryPublicId": "tunex/artists/devi-sri-prasad/cover/zxg539tdg4lrh1jg3pr4",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "fcdbf5a7-22e7-4824-932c-ea1b4ecbd1aa",
+      "artistName": "Dominique Cerejo",
+      "artistSlug": "dominique-cerejo",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "cd616826-815f-4661-bc66-be17cc8f208c",
+      "artistName": "Ecca Vandal",
+      "artistSlug": "ecca-vandal",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://eccavandal.com/wp-content/uploads/2026/05/vinyl.webp",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ecca-vandal/cover/i916ps7bavhukc8ayvba.webp",
+          "cloudinaryPublicId": "tunex/artists/ecca-vandal/cover/i916ps7bavhukc8ayvba",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "1c9e2fdf-f830-4126-95d9-8326101bbfbe",
+      "artistName": "Edward Sharpe & The Magnetic Zeros",
+      "artistSlug": "edward-sharpe-the-magnetic-zeros",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Edward_Sharpe_and_the_Magnetic_Zeros.JPG",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/edward-sharpe-the-magnetic-zeros/banner/l34387b2df0lypd9vroz.jpg",
+          "cloudinaryPublicId": "tunex/artists/edward-sharpe-the-magnetic-zeros/banner/l34387b2df0lypd9vroz",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Edward_Sharpe_and_the_Magnetic_Zeros.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/edward-sharpe-the-magnetic-zeros/cover/w7zrigdwqqwrb4ur8lqk.jpg",
+          "cloudinaryPublicId": "tunex/artists/edward-sharpe-the-magnetic-zeros/cover/w7zrigdwqqwrb4ur8lqk",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 4,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "f6a31d2a-c1c5-4f8e-a63c-ac742681f041",
+      "artistName": "Ellie Goulding",
+      "artistSlug": "ellie-goulding",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ellie_Goulding_March_18%2C_2014.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ellie-goulding/cover/d3rxjgcvbvfq15zjjhrp.jpg",
+          "cloudinaryPublicId": "tunex/artists/ellie-goulding/cover/d3rxjgcvbvfq15zjjhrp",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "7adc71ce-90e3-448e-b69b-86661efe488a",
+      "artistName": "Ellie Rowsell",
+      "artistSlug": "ellie-rowsell",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "8064636c-bc68-415f-831c-66f238707b9c",
+      "artistName": "Estelle",
+      "artistSlug": "estelle",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Estelle_Pori_Jazz_2012.JPG",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/estelle/cover/x1ru8fe4owxemuko9emj.jpg",
+          "cloudinaryPublicId": "tunex/artists/estelle/cover/x1ru8fe4owxemuko9emj",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "a5a1edc2-afea-4d0c-8a87-5f2031af8d01",
+      "artistName": "Eurythmics",
+      "artistSlug": "eurythmics",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://cdn-p.smehost.net/sites/cdd89e18b90246e38f297f656b2e7f5f/wp-content/uploads/2022/05/eur-web-2.png",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/eurythmics/cover/dkauotmxxaaqtf9zecld.png",
+          "cloudinaryPublicId": "tunex/artists/eurythmics/cover/dkauotmxxaaqtf9zecld",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "e1ec7527-4665-4247-bf07-76a684acdbc8",
+      "artistName": "Faith Evans",
+      "artistSlug": "faith-evans",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "4f937d55-7bd4-4a83-8678-7daf04754e59",
+      "artistName": "Falguni Pathak",
+      "artistSlug": "falguni-pathak",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/wnzswWPyyYyaTHPWnllmXzLkv-7EchkD50-K1RkifGFGUEwR57VAYTqGK3lRKtCeD1C42T1i8A=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/falguni-pathak/cover/rnbefuyybxxbkm3fwphb.jpg",
+          "cloudinaryPublicId": "tunex/artists/falguni-pathak/cover/rnbefuyybxxbkm3fwphb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "cddedb5a-3a0b-4530-a01c-80c04e0e45cc",
+      "artistName": "Farhan Akhtar",
+      "artistSlug": "farhan-akhtar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Farhan_Live_at_Thomso.jpg/1920px-Farhan_Live_at_Thomso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/farhan-akhtar/cover/o5mrb7kvjahdaqwp9yaj.jpg",
+          "cloudinaryPublicId": "tunex/artists/farhan-akhtar/cover/o5mrb7kvjahdaqwp9yaj",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "435371f8-5622-4a24-bc6a-040ccaaa3b13",
+      "artistName": "Future",
+      "artistSlug": "future",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Future_-_Openair_Frauenfeld_2019_03.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/future/cover/wzuyclyaq1m4dzmth3wl.jpg",
+          "cloudinaryPublicId": "tunex/artists/future/cover/wzuyclyaq1m4dzmth3wl",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "23651d12-7364-4b8f-a6e5-4870bcc908fe",
+      "artistName": "G. V. Prakash Kumar",
+      "artistSlug": "g-v-prakash-kumar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/Qv6Eu3IyPqavPqwt0QlAjrGW1Y6G966hS9H22Mquah4YbXNs0DlQ40RDYy6_XmCal9FM6C7Uig=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/g-v-prakash-kumar/cover/o6hxewtit5sdqbxkorsg.jpg",
+          "cloudinaryPublicId": "tunex/artists/g-v-prakash-kumar/cover/o6hxewtit5sdqbxkorsg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "a18b6632-3273-485d-9be4-7f969a15ca55",
+      "artistName": "grentperez",
+      "artistSlug": "grentperez",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "2115cad3-28b2-47aa-8c33-973f4b8c47dd",
+      "artistName": "Guru Randhawa",
+      "artistSlug": "guru-randhawa",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://i.ytimg.com/vi/vB0V3iCSzQw/hq720.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/guru-randhawa/cover/dsytlvragxipmbxvxktt.jpg",
+          "cloudinaryPublicId": "tunex/artists/guru-randhawa/cover/dsytlvragxipmbxvxktt",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "9379c483-31b5-475b-959a-3607515f931e",
+      "artistName": "Harris Jayaraj",
+      "artistSlug": "harris-jayaraj",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/VudMtQZdr-MS4PfomgEZsU7Y7qkAYtsCBt2CCSkBrT8AUKL1ZQ0bQACyoQiYkV0YNvqIfB2_SA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/harris-jayaraj/cover/fny2jgjuowe9vrlfviuz.jpg",
+          "cloudinaryPublicId": "tunex/artists/harris-jayaraj/cover/fny2jgjuowe9vrlfviuz",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "3baf2b79-28cb-42c9-93b9-c930ccbee880",
+      "artistName": "Harry Styles",
+      "artistSlug": "harry-styles",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.hstyles.co.uk/assets/video-4-bg-vl8yKGZV.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/harry-styles/cover/vr9skudz8m3cgybldtoo.jpg",
+          "cloudinaryPublicId": "tunex/artists/harry-styles/cover/vr9skudz8m3cgybldtoo",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "db6871eb-5476-4b9e-bd9b-8b78cccfc117",
+      "artistName": "Harshavardhan Rameshwar",
+      "artistSlug": "harshavardhan-rameshwar",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "ed72f1a2-98c7-44b4-91cc-bcac631468a8",
+      "artistName": "Himesh Reshammiya",
+      "artistSlug": "himesh-reshammiya",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "5ad07691-6f6c-4f67-b7cd-34e9353de515",
+      "artistName": "Ila Arun",
+      "artistSlug": "ila-arun",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Bollywood_Singers_Kailash_Kher%2C_Sreeram%2C_Shubha_Mudgal%2C_Anandan_Sivamani%2C_Sunidhi_Chauhan%2C_Shiamak_Davar%2C_Usha_Uthup%2C_Shankar_Mahadevan%2C_Ila_Arun_and_Raghav_Sachar_perform.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ila-arun/cover/udzcmrsg9ujztwlaervo.jpg",
+          "cloudinaryPublicId": "tunex/artists/ila-arun/cover/udzcmrsg9ujztwlaervo",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 4,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "232ac19e-ecd6-4045-a7dd-6c849be43adc",
+      "artistName": "Jass Manak",
+      "artistSlug": "jass-manak",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "cfbddd2a-0395-481d-8db0-62c378f784f8",
+      "artistName": "Jeet Gannguli",
+      "artistSlug": "jeet-gannguli",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "dab101e3-0dcf-424e-ad99-1245a3315ce0",
+      "artistName": "Jeremy Zucker",
+      "artistSlug": "jeremy-zucker",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c9c1db8d-620a-4900-b8ed-91c035415e62",
+      "artistName": "Jewel",
+      "artistSlug": "jewel",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/692204536509e9400b66e77c/602dc399-03bc-40b8-8746-a5f7f6eb3c9b/IMG-49.jpg?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/jewel/cover/y0zdjgqyaw0xwkmexfzb.webp",
+          "cloudinaryPublicId": "tunex/artists/jewel/cover/y0zdjgqyaw0xwkmexfzb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://images.squarespace-cdn.com/content/v1/692204536509e9400b66e77c/c9f461bc-aadf-4903-a56e-7224e1edaa4e/Blue.png?format=2500w",
+          "error": "Image too small or blank placeholder (3496 bytes)"
+        }
+      ],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "e706eaae-8eec-4590-aea3-4244eeaa29a3",
+      "artistName": "JID",
+      "artistSlug": "jid",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/JID_%2838700943094%29.png/1920px-JID_%2838700943094%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/jid/cover/oypyo8pedjjptiuaxaar.png",
+          "cloudinaryPublicId": "tunex/artists/jid/cover/oypyo8pedjjptiuaxaar",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "d23609a1-2008-4892-9de1-bb72b4706b7b",
+      "artistName": "Joi Barua",
+      "artistSlug": "joi-barua",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://yt3.googleusercontent.com/R-HYgcOeshf44X0TG8r7DfBEP24vHpbtcOWraqi_VK9_ug2gpABjyUhI5bmwzZH1h7SlEdvk=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "error": "Uploaded Cloudinary asset failed HTTP existence verification"
+        }
+      ],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "3a8aeb2b-9df5-4857-b56d-d7eb67fb762c",
+      "artistName": "Jorja Smith",
+      "artistSlug": "jorja-smith",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "0466b9ca-473c-4d91-af80-67119c9cd4e8",
+      "artistName": "Joy Division",
+      "artistSlug": "joy-division",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hooky_from_Joy_Division_and_New_Order_in_East_Finchley_%281479770692%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/joy-division/cover/e2bx9cr4oczyz6uog74m.jpg",
+          "cloudinaryPublicId": "tunex/artists/joy-division/cover/e2bx9cr4oczyz6uog74m",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "9f5c6136-cb26-42d7-8554-d0d07301943b",
+      "artistName": "JVKE",
+      "artistSlug": "jvke",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://itsjvke.com/dist/img/hero-mobile.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/jvke/cover/qd2wujni4qufth8d8qao.jpg",
+          "cloudinaryPublicId": "tunex/artists/jvke/cover/qd2wujni4qufth8d8qao",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "258f2372-c7b5-4566-aade-45dd00069cbb",
+      "artistName": "Kacey Musgraves",
+      "artistSlug": "kacey-musgraves",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://kaceymusgraves.com/cdn/shop/files/KACEY-00039--Middle-of-Nowhere-..Desktop_85da69ac-2e82-406c-8425-8fc43071ccd2.png?v=1793136384&width=2560",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kacey-musgraves/banner/gqxbqprzq4xuhxup2px7.webp",
+          "cloudinaryPublicId": "tunex/artists/kacey-musgraves/banner/gqxbqprzq4xuhxup2px7",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://kaceymusgraves.com/cdn/shop/files/fdjanv-Hero-Banner-D.jpg?v=1773239312&width=2560",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kacey-musgraves/cover/guelcu7wnad4nchfmi9n.webp",
+          "cloudinaryPublicId": "tunex/artists/kacey-musgraves/cover/guelcu7wnad4nchfmi9n",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "6d4d4be7-f82e-45e0-a44c-4beb56d2507e",
+      "artistName": "Kailash Kher",
+      "artistSlug": "kailash-kher",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/DdbCqhKdQwoF7vSBZV4p6h02zLtQ6zPIjcoCxyEoa1zQh_x0nhuJtmLzVuu2k7GBLHN9q9Vkbak=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kailash-kher/cover/vqocsgbtdu6kchd61utb.jpg",
+          "cloudinaryPublicId": "tunex/artists/kailash-kher/cover/vqocsgbtdu6kchd61utb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "104b82b5-fd86-42c6-9f40-0847a1d5fc0d",
+      "artistName": "Kanika Kapoor",
+      "artistSlug": "kanika-kapoor",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "9f4dff1c-9708-4911-a448-49441ec90cb5",
+      "artistName": "Kanye West",
+      "artistSlug": "kanye-west",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Kanye_West_in_the_Studio.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kanye-west/cover/oovqqaoiy5ctvb1a8t7l.jpg",
+          "cloudinaryPublicId": "tunex/artists/kanye-west/cover/oovqqaoiy5ctvb1a8t7l",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://yt3.googleusercontent.com/5M5aWXbOlKpwtmhfTsooZVNy5PMlCThD4R47VeukCnDqYIEgS9FIuAVOIu5ZfA_AvfAM4vKXTg=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "error": "Image too small or blank placeholder (14148 bytes)"
+        }
+      ],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ca22f990-f363-4be1-9f0c-b175f56910dc",
+      "artistName": "Kate Nash",
+      "artistSlug": "kate-nash",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/638ab011945f57296118aa09/51fd68d5-b5af-423b-a13e-3c3def91911b/Spilt-Milk-hero.jpg?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kate-nash/banner/lbxq48ziwttlwxdqgynk.webp",
+          "cloudinaryPublicId": "tunex/artists/kate-nash/banner/lbxq48ziwttlwxdqgynk",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/638ab011945f57296118aa09/4963775d-c3a4-4d38-b2f7-3e9d7246f031/Header+text.png?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kate-nash/cover/j8orrpnfr3nvugagbmqa.webp",
+          "cloudinaryPublicId": "tunex/artists/kate-nash/cover/j8orrpnfr3nvugagbmqa",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "d4666023-8f4f-4623-808a-d56b7d2f166f",
+      "artistName": "Kavita Seth",
+      "artistSlug": "kavita-seth",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/sSUZ-mQlnXM03SbAY-A6e021Q147o56C7yq0J6FDGT5BfZ2ZBmxBBVPFTi57Gtbe4Eqvpvggc3Y=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kavita-seth/cover/qg6r9xvw6cwgk0vl4ktr.jpg",
+          "cloudinaryPublicId": "tunex/artists/kavita-seth/cover/qg6r9xvw6cwgk0vl4ktr",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "53d95080-bbb5-4b5a-93f3-fbea82e2ec5e",
+      "artistName": "Kelly Clarkson",
+      "artistSlug": "kelly-clarkson",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/66f18e85a3b5ed5ab6679def/2a49ffa9-4ce5-41de-ac45-18088a897ae2/Screenshot+2026-06-05+at+11.07.49%E2%80%AFAM.png?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kelly-clarkson/cover/wdam5dxr4wy63tghlvcx.webp",
+          "cloudinaryPublicId": "tunex/artists/kelly-clarkson/cover/wdam5dxr4wy63tghlvcx",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "7f3ab48d-d0fd-48df-b0bf-1fbeaa0bf14e",
+      "artistName": "Kesha",
+      "artistSlug": "kesha",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/671bf67a075f7e4d395f62c2/cebe9759-5456-4cc5-8420-a2ac14034963/Static_2500x1406_Kesha_2026.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kesha/cover/hciqig076dxm8hwbsakn.webp",
+          "cloudinaryPublicId": "tunex/artists/kesha/cover/hciqig076dxm8hwbsakn",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "b96610d1-a346-4d0d-991f-ed2eef38e281",
+      "artistName": "Keyshia Cole",
+      "artistSlug": "keyshia-cole",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.keyshiacoleofficial.com/wp-content/uploads/sites/2877/2025/05/bg.png",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/keyshia-cole/cover/iu43zo10je5skxhoahtw.png",
+          "cloudinaryPublicId": "tunex/artists/keyshia-cole/cover/iu43zo10je5skxhoahtw",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "42cc4dd8-297b-4ffd-8b02-7aeccc873f92",
+      "artistName": "Kumaar",
+      "artistSlug": "kumaar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "ce3a1c0e-a5ee-41fe-a235-bcd831a6c72a",
+      "artistName": "Kurt Cobain",
+      "artistSlug": "kurt-cobain",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/R.E.M._performing_Let_Me_In%2C_2007.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/kurt-cobain/banner/vgttl6kmor1qoeyergcb.jpg",
+          "cloudinaryPublicId": "tunex/artists/kurt-cobain/banner/vgttl6kmor1qoeyergcb",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "fa3cf4b9-ff7e-40ad-8e01-10591b0b7d83",
+      "artistName": "Labh Janjua",
+      "artistSlug": "labh-janjua",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "f98cc07a-5a2e-461f-9f58-28ff701955fc",
+      "artistName": "Lal Chand Yamla Jatt",
+      "artistSlug": "lal-chand-yamla-jatt",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a4b07cd7-386e-4bca-9be0-e7175c7ef1df",
+      "artistName": "Lil Tjay",
+      "artistSlug": "lil-tjay",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Lil_TJ.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/lil-tjay/cover/urkkgo75c8wzrvdytxxi.jpg",
+          "cloudinaryPublicId": "tunex/artists/lil-tjay/cover/urkkgo75c8wzrvdytxxi",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "82f0aab2-ef2c-4773-965b-7cedeab19513",
+      "artistName": "Lil Yachty",
+      "artistSlug": "lil-yachty",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://i.ytimg.com/vi/QMnpREa1A98/maxresdefault.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/lil-yachty/cover/et5pyufx2xyf3ybqyzjx.jpg",
+          "cloudinaryPublicId": "tunex/artists/lil-yachty/cover/et5pyufx2xyf3ybqyzjx",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "eb8a6a73-9626-4bb9-a561-eac2d3b6c931",
+      "artistName": "Mabel",
+      "artistSlug": "mabel",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mabel-1150183.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/mabel/banner/knlziueajxtefxs8oh4b.jpg",
+          "cloudinaryPublicId": "tunex/artists/mabel/banner/knlziueajxtefxs8oh4b",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mabel-42467.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/mabel/cover/f3um7lgysg8vdcyzhi9v.jpg",
+          "cloudinaryPublicId": "tunex/artists/mabel/cover/f3um7lgysg8vdcyzhi9v",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "c88ea586-6d7c-42a9-b96d-bf8bd3438c48",
+      "artistName": "Mahalakshmi Iyer",
+      "artistSlug": "mahalakshmi-iyer",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "4a49a5f7-e699-46b2-8372-1c1727eda2b9",
+      "artistName": "Manhar Udhas",
+      "artistSlug": "manhar-udhas",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "61593b0a-64ac-4de4-b37d-b7f3d31f9dbd",
+      "artistName": "Megan Thee Stallion",
+      "artistSlug": "megan-thee-stallion",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://store.megantheestallion.com/cdn/shop/t/60/assets/coty-hero-key-visual.jpg?v=50238275559797275451792858422",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/megan-thee-stallion/banner/o3j0qezj8zpdx8qmvaks.webp",
+          "cloudinaryPublicId": "tunex/artists/megan-thee-stallion/banner/o3j0qezj8zpdx8qmvaks",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Pos_DAY2-327_%2854659172548%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/megan-thee-stallion/cover/i5do6p8pscr0ddpuenps.jpg",
+          "cloudinaryPublicId": "tunex/artists/megan-thee-stallion/cover/i5do6p8pscr0ddpuenps",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://yt3.googleusercontent.com/BE7RYbzA8iYZhbIuCx7rjlNNs4sqS7xDavxFI0DxdyOzj14oaRAyC-1Ek8qOaFU0TunceHi-viA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "error": "Image too small or blank placeholder (14685 bytes)"
+        }
+      ],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "e126fa2a-8930-4638-b9ef-fd9db5126153",
+      "artistName": "Men At Work",
+      "artistSlug": "men-at-work",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "df5ef588-4a84-4dcc-8196-6493e0b22063",
+      "artistName": "Michelle Williams",
+      "artistSlug": "michelle-williams",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5acbcbbb0dbda3fb2fce39b5/1698699967363-E7F0UAIWXJJ5FZFKKRW5/SO-S9_CelebShots_TG_0033_webres+%281%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/michelle-williams/banner/xe2ccciwkltrngxrs9t2.webp",
+          "cloudinaryPublicId": "tunex/artists/michelle-williams/banner/xe2ccciwkltrngxrs9t2",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5acbcbbb0dbda3fb2fce39b5/1698703077791-G3ZM2DAP4K4GZ3V02P1K/2022_10_18_bt_summit_elmanstudio_small-4036+%281%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/michelle-williams/cover/k9ccq3ddsjwra9co3ihq.webp",
+          "cloudinaryPublicId": "tunex/artists/michelle-williams/cover/k9ccq3ddsjwra9co3ihq",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "edf76a3d-ea96-496d-8395-8752ad42e036",
+      "artistName": "Millind Gaba",
+      "artistSlug": "millind-gaba",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "935e56a9-7b59-4d16-b09a-e5c007732165",
+      "artistName": "Miranda Lambert",
+      "artistSlug": "miranda-lambert",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://static.mirandalambert.com/img/home/crisco/photo-md.541960bdd648.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/miranda-lambert/cover/vsqjrc3im483lgmyevup.jpg",
+          "cloudinaryPublicId": "tunex/artists/miranda-lambert/cover/vsqjrc3im483lgmyevup",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "4f702d53-4ca1-4b7e-9fce-9ad56ae8b0c1",
+      "artistName": "Mk.gee",
+      "artistSlug": "mk-gee",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mk.gee_2025.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/mk-gee/cover/qs4wktvgw9mrb53cd6vv.jpg",
+          "cloudinaryPublicId": "tunex/artists/mk-gee/cover/qs4wktvgw9mrb53cd6vv",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+      "artistName": "Mohammed Salamat",
+      "artistSlug": "mohammed-salamat",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "329f5689-63d3-4059-aed8-e991d44332c1",
+      "artistName": "Mýa",
+      "artistSlug": "mya",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://myamya.com/wp-content/uploads/2025/02/video-1-thumbnail.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/mya/cover/qlyahy17itgljl7l17nj.jpg",
+          "cloudinaryPublicId": "tunex/artists/mya/cover/qlyahy17itgljl7l17nj",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "19fb1564-5d8d-46b5-be58-d460e05d2567",
+      "artistName": "Myles Smith",
+      "artistSlug": "myles-smith",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.mylessmith.co.uk/assets/images/myles-smith.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/myles-smith/cover/tuowvjuphdffzcn1a9rx.jpg",
+          "cloudinaryPublicId": "tunex/artists/myles-smith/cover/tuowvjuphdffzcn1a9rx",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "dff33e46-4498-495f-8daa-f2fb727c1c0c",
+      "artistName": "Nabil El Houri",
+      "artistSlug": "nabil-el-houri",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a35f87bf-0952-4155-96dd-24a79968a427",
+      "artistName": "Nao",
+      "artistSlug": "nao",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "record_label_management",
+          "sourceUrl": "https://static.wixstatic.com/media/47b25b_ec9bac7780484b07957db25386f49b6d~mv2.png/v1/fill/w_2500,h_1535,al_c/47b25b_ec9bac7780484b07957db25386f49b6d~mv2.png",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/nao/cover/ygubmyd2fts9qpaotjkz.png",
+          "cloudinaryPublicId": "tunex/artists/nao/cover/ygubmyd2fts9qpaotjkz",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "f481540a-06f7-4e4a-bc81-084b2afcca3f",
+      "artistName": "Neha Kakkar",
+      "artistSlug": "neha-kakkar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "78b943ab-5e13-4d2f-a3ab-c6555299c1cb",
+      "artistName": "New Edition",
+      "artistSlug": "new-edition",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 3,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "fc272453-82f9-435e-87fd-ca58aa37fedc",
+      "artistName": "Niall Horan",
+      "artistSlug": "niall-horan",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Niall_Horan_%2820837719742%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/niall-horan/cover/uqsyl42jlepcidmuqco2.jpg",
+          "cloudinaryPublicId": "tunex/artists/niall-horan/cover/uqsyl42jlepcidmuqco2",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "29774d6d-4300-4087-82d9-e4843b646564",
+      "artistName": "Nicole Scherzinger",
+      "artistSlug": "nicole-scherzinger",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pussycat_Dolls%2C_2008.JPG",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/nicole-scherzinger/cover/u0blpdeptizpgsklkril.jpg",
+          "cloudinaryPublicId": "tunex/artists/nicole-scherzinger/cover/u0blpdeptizpgsklkril",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "3673ce06-df3f-46cb-af3f-d33041221384",
+      "artistName": "Palak Muchhal",
+      "artistSlug": "palak-muchhal",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://assets.squarespace.com/universal/images-v6/parking-page/backgrounds/img101-landscape.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/palak-muchhal/cover/qbx9miw5pmzsmvylj7ky.jpg",
+          "cloudinaryPublicId": "tunex/artists/palak-muchhal/cover/qbx9miw5pmzsmvylj7ky",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "41439f5b-113a-4adb-9d23-d8f20b268121",
+      "artistName": "Parampara Tandon",
+      "artistSlug": "parampara-tandon",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c1088630-8479-4237-8644-a8052abf86c7",
+      "artistName": "Polo G",
+      "artistSlug": "polo-g",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Polo_G_and_Einer_Bankz.jpg",
+          "provenanceUrl": "https://commons.wikimedia.org/wiki/File%3APolo_G_and_Einer_Bankz.jpg",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "Einer Bankz",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/polo-g/cover/yk5nmymenpiw0mlsaqnk.jpg",
+          "cloudinaryPublicId": "tunex/artists/polo-g/cover/yk5nmymenpiw0mlsaqnk",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ed749483-f933-4dca-ac8a-b1fad41a088a",
+      "artistName": "Prakriti Kakar",
+      "artistSlug": "prakriti-kakar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/rX2HZRWL7AlAD8iTUJ9pKbvlJ31oAgusJ2MOxQPBKiawTZF9lmGBI2gjEZQ0IOdWL_knccH8=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/prakriti-kakar/banner/g0b2mt3t3ix3vp6myvtx.jpg",
+          "cloudinaryPublicId": "tunex/artists/prakriti-kakar/banner/g0b2mt3t3ix3vp6myvtx",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "2a0be58c-56f1-44d6-945b-3ceec4174410",
+      "artistName": "Raftaar",
+      "artistSlug": "raftaar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "1ad8ef47-f400-42ee-9f5f-3db60e5d9714",
+      "artistName": "Raghav Chaitanya",
+      "artistSlug": "raghav-chaitanya",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "Reverted generic news trophy photo (news18 Filmfare-award.jpg)"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "72fb802d-e475-492f-abfa-9a14b79a6e56",
+      "artistName": "Rakshita Suresh",
+      "artistSlug": "rakshita-suresh",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c3bdf4a9-60df-41a2-a1cb-74a2c036caed",
+      "artistName": "Rashmi Virag",
+      "artistSlug": "rashmi-virag",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "6c56f923-7f28-4ff4-b6fd-7de09140bf23",
+      "artistName": "Rito Riba",
+      "artistSlug": "rito-riba",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/oQ0VEX4cvvAQbwkTIhFFbenoI23jDAA_eo6UjiMnNxZb5Q-PHbi21GShWfEMonO3s-HmBFNd=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/rito-riba/cover/potlkpytnrpst0q1mknb.jpg",
+          "cloudinaryPublicId": "tunex/artists/rito-riba/cover/potlkpytnrpst0q1mknb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "753c426e-6729-483b-b9cf-c6010866df96",
+      "artistName": "Ritu Pathak",
+      "artistSlug": "ritu-pathak",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "941eb53b-35c5-4333-85b3-5474df544dd8",
+      "artistName": "Robert Palmer",
+      "artistSlug": "robert-palmer",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "1660f4bd-a18a-41d0-8052-0791665c0099",
+      "artistName": "Roddy Ricch",
+      "artistSlug": "roddy-ricch",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.roddyricchofficial.com/sites/g/files/g2000023631/files/2026-08/HeaderThumbnailfghj-mn5j8q6e_feaao7mb.webp",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/roddy-ricch/cover/ucmmubclx969jln1ay3f.webp",
+          "cloudinaryPublicId": "tunex/artists/roddy-ricch/cover/ucmmubclx969jln1ay3f",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "77783c3f-5996-470c-8f8a-5ea0567947ab",
+      "artistName": "Ruel",
+      "artistSlug": "ruel",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://cdn.prod.website-files.com/67f49dd2309c98e05379aaf0/6a55adb858b476b4c65f3c4d_maxresdefault.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ruel/banner/b4dxyc9wkbq6l7jrjstx.jpg",
+          "cloudinaryPublicId": "tunex/artists/ruel/banner/b4dxyc9wkbq6l7jrjstx",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ruel_%2844766536300%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/ruel/cover/fjyemphpplb1pimwjynd.jpg",
+          "cloudinaryPublicId": "tunex/artists/ruel/cover/fjyemphpplb1pimwjynd",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "68845696-622d-4cd3-b085-30b9e540e4b3",
+      "artistName": "S. D. Burman",
+      "artistSlug": "sd-burman",
+      "missingSlotsAtStart": [
+        "banner_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "f5f1d7c3-9d34-4bc9-b821-92cb5579ba28",
+      "artistName": "Saaj Bhatt",
+      "artistSlug": "saaj-bhatt",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "d2241018-4c71-4f13-b9fe-380b014a5735",
+      "artistName": "Sachet Tandon",
+      "artistSlug": "sachet-tandon",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "9702c457-6954-40e7-822e-f9bd89622251",
+      "artistName": "Salim Merchant",
+      "artistSlug": "salim-merchant",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/aPLvfrmOSuWSFIaDSz9GAN6gD6rWJJEOlJsze887sJxxFN-nJiwCzZuQT-M_3NWXMJoNld8r=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/salim-merchant/banner/yjtboltpkiuglljaobhv.jpg",
+          "cloudinaryPublicId": "tunex/artists/salim-merchant/banner/yjtboltpkiuglljaobhv",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "1d0ded83-ff71-4cdb-896d-5fbe012ff6f9",
+      "artistName": "Sam Cooke",
+      "artistSlug": "sam-cooke",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/673f55bcf46ce149b82d32ce/6fcd789b-45dc-439f-ae8b-c8bbfac25cd8/Newsletter+bg.jpg?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/sam-cooke/cover/k5rlnrjds24vs8sruj65.webp",
+          "cloudinaryPublicId": "tunex/artists/sam-cooke/cover/k5rlnrjds24vs8sruj65",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "c84f57d5-e994-4464-b6cf-a37d764bcdea",
+      "artistName": "Sapna Mukherjee",
+      "artistSlug": "sapna-mukherjee",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "29a7fc53-475b-4d16-b6fa-b84d8f4f164e",
+      "artistName": "Sara Bareilles",
+      "artistSlug": "sara-bareilles",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sara_Bareilles_10_24_2013_-3_%2810471149266%29.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/sara-bareilles/cover/uhakczrvt13imnvl60ym.jpg",
+          "cloudinaryPublicId": "tunex/artists/sara-bareilles/cover/uhakczrvt13imnvl60ym",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "b578bfbe-0692-4931-a500-8a2c1fe4d2e5",
+      "artistName": "Savage Garden",
+      "artistSlug": "savage-garden",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "0ed01934-0c25-423d-9f4d-6ce9ab94f5ea",
+      "artistName": "Sayeed Quadri",
+      "artistSlug": "sayeed-quadri",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/KvIhoPuXvhYPZVvxwxdO-UBXfY-GOxR8pH0-zb8mjB-y5TaqTRYZOZk4j5CxyrbOIYPmWcO45Vw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/sayeed-quadri/cover/zb12c4n8fd64dvd9zkya.jpg",
+          "cloudinaryPublicId": "tunex/artists/sayeed-quadri/cover/zb12c4n8fd64dvd9zkya",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "cccd922d-9ff5-4418-8a7d-6541db5d2a86",
+      "artistName": "Shahid Mallya",
+      "artistSlug": "shahid-mallya",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/H7c1GapF6_Sa1AsB9-Ip6v4S_gcHpjCtw3EM5qdpyXkGxbYlsS-jsx4rHpgUOwnEVsoyGjvn=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/shahid-mallya/cover/ssue8xbczvjycqq5er1s.jpg",
+          "cloudinaryPublicId": "tunex/artists/shahid-mallya/cover/ssue8xbczvjycqq5er1s",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "352706b6-658d-47f4-94a0-5e3431facb09",
+      "artistName": "Shalmali Kholgade",
+      "artistSlug": "shalmali-kholgade",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://voiceroulette.io/wp-content/plugins/seo2-suite/assets/frontend/popup/images/g8/content.png",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/shalmali-kholgade/banner/r2rheggj16uplhjnh8i9.png",
+          "cloudinaryPublicId": "tunex/artists/shalmali-kholgade/banner/r2rheggj16uplhjnh8i9",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://voiceroulette.io/wp-content/plugins/seo2-suite/assets/frontend/popup/images/n8/Group1.png",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/shalmali-kholgade/cover/qyoimaa210sc1hflvfvj.png",
+          "cloudinaryPublicId": "tunex/artists/shalmali-kholgade/cover/qyoimaa210sc1hflvfvj",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ed7fc07e-e492-4658-81aa-823f8d7d312e",
+      "artistName": "Shankar-Ehsaan-Loy",
+      "artistSlug": "shankar-ehsaan-loy",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/LE0HuiHwY-QlM1ioUT0KcGuFZEwqgJ5Wo84bX0PpQnWjKL5HvYODveMQL3jThvRGMLM5-aOPfNU=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/shankar-ehsaan-loy/cover/mojalfdzscm6wveuyhf4.jpg",
+          "cloudinaryPublicId": "tunex/artists/shankar-ehsaan-loy/cover/mojalfdzscm6wveuyhf4",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "2007ff30-c41f-42be-a357-6cbbfbae224b",
+      "artistName": "Shashaa Tirupati",
+      "artistSlug": "shashaa-tirupati",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "dd9206cf-2609-4af2-9296-ebb8cb5636b9",
+      "artistName": "Shweta Pandit",
+      "artistSlug": "shweta-pandit",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shri_A.K._Bir%2C_Ms._Shweta_Pandit_and_Mr._Daniel_Raim_at_Talkathon%2C_during_the_46th_International_Film_Festival_of_India_%28IFFI-2015%29%2C_in_Panaji%2C_Goa_on_November_25%2C_2015.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/shweta-pandit/banner/rfq91zad9jimedqvow0x.jpg",
+          "cloudinaryPublicId": "tunex/artists/shweta-pandit/banner/rfq91zad9jimedqvow0x",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 3,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "348440c7-7985-42fd-85d9-37424c9ae0ec",
+      "artistName": "Sid Sriram",
+      "artistSlug": "sid-sriram",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a8018d67-dfdd-4e4c-807e-7c6a581d25b0",
+      "artistName": "SlowCheeta",
+      "artistSlug": "slowcheeta",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/62ExZRWuzkoTOrOLT6vscSJntVInCr8rNlxcbCgNgHmaSw_g2qmmBYPDCLBKUmquIGZ9KXcxmw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/slowcheeta/cover/qcupsucsxot0anbyh6vi.jpg",
+          "cloudinaryPublicId": "tunex/artists/slowcheeta/cover/qcupsucsxot0anbyh6vi",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "25b4d684-9b9e-49e7-8108-5abd0ebf957b",
+      "artistName": "Sona Mohapatra",
+      "artistSlug": "sona-mohapatra",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/2dPaD_I3jsdV4D7X43EH3dIbEQ4eJS6mpNLXOEA9I6wHB57x9nrh1u6tllS4wwktmvCD101Ebg=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/sona-mohapatra/cover/hxsggv1dgovfbinxltrz.jpg",
+          "cloudinaryPublicId": "tunex/artists/sona-mohapatra/cover/hxsggv1dgovfbinxltrz",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "031c3333-ec43-4107-9594-e88b8ecf41e9",
+      "artistName": "Sons of Yusuf",
+      "artistSlug": "sons-of-yusuf",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5bf0bd072487fd867a2c2f39/a034df2a-0c9d-4556-8740-9fb8e6ba3660/ChatGPT+Image+May+29%2C+2026+at+02_57_09+PM+%282%29.png?format=2500w",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/sons-of-yusuf/cover/mq7dmt1v4ydx0yetxsaa.webp",
+          "cloudinaryPublicId": "tunex/artists/sons-of-yusuf/cover/mq7dmt1v4ydx0yetxsaa",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ab0cc390-e23b-4aa5-8b64-96243355a1ed",
+      "artistName": "Sonu Kakkar",
+      "artistSlug": "sonu-kakkar",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c72c15a5-c967-4010-ba1b-29f22e47826b",
+      "artistName": "Sooraj Cherukat",
+      "artistSlug": "hanumankind-1",
+      "missingSlotsAtStart": [
+        "banner_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/FBvm0MUAkXAZkiObQst9536t_8cgxRC_yFmaX8oI_mYVU3PJ04EOL9hb31OmB0T-dx1xhVjrsA=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/hanumankind-1/banner/jwn6junufqvedgdguxhd.jpg",
+          "cloudinaryPublicId": "tunex/artists/hanumankind-1/banner/jwn6junufqvedgdguxhd",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "afa55b38-3ebd-4ee4-a8c1-82cd66073585",
+      "artistName": "Stars",
+      "artistSlug": "stars",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Amy_Millan_Live_in_Milwaukee.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/stars/banner/bou1uc90tjn8wnnqfdxw.jpg",
+          "cloudinaryPublicId": "tunex/artists/stars/banner/bou1uc90tjn8wnnqfdxw",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Stars_in_concert%2C_November_2012%2C_Winnipeg%2C_MB.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/stars/cover/grrnfw1f471duoytnfvt.jpg",
+          "cloudinaryPublicId": "tunex/artists/stars/cover/grrnfw1f471duoytnfvt",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 6,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "419afe98-b7d8-4ed2-8c6b-53c7676438ef",
+      "artistName": "Stebin Ben",
+      "artistSlug": "stebin-ben",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "8b40c984-4e5e-4374-b142-699c79becae1",
+      "artistName": "Subodhh Sharma",
+      "artistSlug": "subodhh-sharma",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "a44a6956-372b-47a7-b0c4-5a9a6ea8d46b",
+      "artistName": "Sukriti Kakar",
+      "artistSlug": "sukriti-kakar",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "ec82fbcd-bb2b-4025-9f23-f8338ac355e3",
+      "artistName": "Suzanne D’Mello",
+      "artistSlug": "suzanne-d-mello",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "4c0a89a5-8fc2-405f-8766-21a6ce38b52f",
+      "artistName": "SWV",
+      "artistSlug": "swv",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.swvmusic.com/wp-content/uploads/2020/02/hero-bg-2.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/swv/banner/l9bauhlaps4rcxgcrvcg.jpg",
+          "cloudinaryPublicId": "tunex/artists/swv/banner/l9bauhlaps4rcxgcrvcg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/1HPlEODvZfe75I6xiCYw-fmegvu_RgDud8rjBCaZtV85IU87hRTt7u32Rb7Sc7GV1qPiwXf_o78=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/swv/cover/z9o0tpdebuwj9eypii9j.jpg",
+          "cloudinaryPublicId": "tunex/artists/swv/cover/z9o0tpdebuwj9eypii9j",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 2,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "69adab83-ced3-4010-a429-7557e415532c",
+      "artistName": "The Cardigans",
+      "artistSlug": "the-cardigans",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/CardigansPrimFauna20151114_184025.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/the-cardigans/cover/pacsjfs5dwy7iidbzjhv.jpg",
+          "cloudinaryPublicId": "tunex/artists/the-cardigans/cover/pacsjfs5dwy7iidbzjhv",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "1885439d-784d-48fd-8dea-9a4b5d5240d5",
+      "artistName": "TOTO",
+      "artistSlug": "toto",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://totoofficial.com/wp-content/uploads/2026/12/TOTO_2027_2028_1920x1080_V1_TourPoster01a.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/toto/cover/scrakiydqmdfydmhhtha.jpg",
+          "cloudinaryPublicId": "tunex/artists/toto/cover/scrakiydqmdfydmhhtha",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "252d10bf-9ec5-47c5-a925-725ed8dc2c84",
+      "artistName": "Vaibhav Gupta",
+      "artistSlug": "vaibhav-gupta",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "youtube_official",
+          "sourceUrl": "https://yt3.googleusercontent.com/c8gF0FYX4fmazhm_PupWEaTvspsPvvQYmSQ5VDzPEL1V2BhbSGmZNEhGsxDfGclr1UOrHBnDaw=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/vaibhav-gupta/cover/fwzgiefxijujejvcgj38.jpg",
+          "cloudinaryPublicId": "tunex/artists/vaibhav-gupta/cover/fwzgiefxijujejvcgj38",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "ce1cb193-1d4d-4e38-af78-fc72a2d92635",
+      "artistName": "Vaishali Mhade",
+      "artistSlug": "vaishali-mhade",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "f4f9227a-7ed9-42e4-ade2-0ba213ef5deb",
+      "artistName": "Vaishali Samant",
+      "artistSlug": "vaishali-samant",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "c320762f-95a1-44f4-846f-482a64f91105",
+      "artistName": "Vishal Mishra",
+      "artistSlug": "vishal-mishra",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://vishalmishra.co.in//wp-content//uploads//2026//10//FOR-VM-WEBSITE.jpg-scaled.jpeg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/vishal-mishra/cover/nryhzh1t3gimph3mtlwb.jpg",
+          "cloudinaryPublicId": "tunex/artists/vishal-mishra/cover/nryhzh1t3gimph3mtlwb",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "89282f81-e852-49d1-9bae-5eda914fa810",
+      "artistName": "Wizkid",
+      "artistSlug": "wizkid",
+      "missingSlotsAtStart": [
+        "banner_url",
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "banner_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.wizkidofficial.com/assets/video/Wizkid_Webloop_BG.webp",
+          "provenanceUrl": "https://www.wizkidofficial.com/",
+          "license": "Official artist website",
+          "author": "Wizkid",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/wizkid/banner/h4k1kswxfazjbjq9o4g0.webp",
+          "cloudinaryPublicId": "tunex/artists/wizkid/banner/h4k1kswxfazjbjq9o4g0",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "official_website",
+          "sourceUrl": "https://www.wizkidofficial.com/assets/img/og.jpg",
+          "provenanceUrl": "https://www.wizkidofficial.com/",
+          "license": "Official artist website",
+          "author": "Wizkid",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/wizkid/cover/q80nf96qfe1nfaqquxea.jpg",
+          "cloudinaryPublicId": "tunex/artists/wizkid/cover/q80nf96qfe1nfaqquxea",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "b7ffe939-b3ea-476e-a7a2-e03eb0ece84e",
+      "artistName": "YG",
+      "artistSlug": "yg",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [
+        {
+          "slot": "cover_image_url",
+          "url": "https://yt3.googleusercontent.com/57CkhDFQH_PVVsU7Csj72ulMnedr1A4qw1WaAVjZG2XgpVJvV2PX_voHUpov7TzvRBI4mKwp6Bs=w2120-fcrop64=1,00000000ffffffff-k-c0xffffffff-no-nd-rj",
+          "error": "Image too small or blank placeholder (14148 bytes)"
+        }
+      ],
+      "duplicatePreventedCount": 0,
+      "supabaseUpdated": false
+    },
+    {
+      "artistId": "26fe3e89-e631-43c2-8e43-156db644563f",
+      "artistName": "Yusuf / Cat Stevens",
+      "artistSlug": "yusuf-cat-stevens",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "added",
+          "sourceName": "wikimedia_commons",
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cat_Stevens_1974_Hawaii.jpg",
+          "cloudinaryUrl": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto:faces,w_1600,h_900,q_auto,f_auto/tunex/artists/yusuf-cat-stevens/cover/euwwsw0pys78haesmz53.jpg",
+          "cloudinaryPublicId": "tunex/artists/yusuf-cat-stevens/cover/euwwsw0pys78haesmz53",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": true
+    },
+    {
+      "artistId": "5f5e340a-cab2-4f7d-8d46-09db7a36088e",
+      "artistName": "Zach Bryan",
+      "artistSlug": "zach-bryan",
+      "missingSlotsAtStart": [
+        "cover_image_url"
+      ],
+      "results": [
+        {
+          "imageType": "cover_image_url",
+          "status": "left_blank",
+          "reason": "No verified unique >=1150x600 landscape image found"
+        }
+      ],
+      "failedAttempts": [],
+      "duplicatePreventedCount": 1,
+      "supabaseUpdated": false
+    }
+  ]
+}

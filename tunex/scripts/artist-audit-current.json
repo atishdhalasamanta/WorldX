@@ -1,0 +1,769 @@
+{
+  "total": 907,
+  "active": 907,
+  "missingPhotoId": [
+    {
+      "id": "7e5cf21a-ad12-4950-9177-e4960ba3931d",
+      "name": "Sudhir Yaduvanshi",
+      "slug": "sudhir-yaduvanshi-1",
+      "photo_url": "https://i.pinimg.com/736x/47/a1/c3/47a1c3211106b2b90e66590cb2b20e05.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "46c4bd95-5449-4b1b-8a00-a743bfa4d4c1",
+      "name": "Alisha Chinai",
+      "slug": "alisha-chinai",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbc93e04eb49c822f0079d455",
+      "photo_public_id": null
+    },
+    {
+      "id": "ce1cb193-1d4d-4e38-af78-fc72a2d92635",
+      "name": "Vaishali Mhade",
+      "slug": "vaishali-mhade",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273326e7b86837d8cf74388a818",
+      "photo_public_id": null
+    },
+    {
+      "id": "df5676d9-3c49-447f-a699-6f05e06e967f",
+      "name": "Amaal Mallik",
+      "slug": "amaal-mallik",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amaal_Mallik_at_the_pink_carpet_of_Bollywood_Hungama_OTT_India_Fest_2023_award_ceremony.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "0fc4c338-94aa-4523-9d5f-42c8dc42e8ac",
+      "name": "Roxen",
+      "slug": "roxen",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roxen.png",
+      "photo_public_id": null
+    },
+    {
+      "id": "c44ec73d-3fd5-4a9a-adf7-e960d173fc5e",
+      "name": "Charlie Puth",
+      "slug": "charlie-puth",
+      "photo_url": "https://i.pinimg.com/1200x/64/49/51/6449514ea9716c9447575a08ea49bcec.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "c1a18c20-d938-4c1e-b3f7-0ae31f0be84b",
+      "name": "Roshan",
+      "slug": "roshan-1",
+      "photo_url": "https://i.pinimg.com/736x/a5/9b/70/a59b702558cdd426c063e41bfae53326.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "f260734d-2a6a-4eed-a80e-b6bb0ced8f78",
+      "name": "Asha Bhosle",
+      "slug": "asha-bhosle",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asha_Bhosle_at_Bhubaneswar.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "0ed01934-0c25-423d-9f4d-6ce9ab94f5ea",
+      "name": "Sayeed Quadri",
+      "slug": "sayeed-quadri",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyricist_Sayeed_Quadri.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "2fde2e48-b701-4037-af21-0dd978964810",
+      "name": "Gulzar",
+      "slug": "gulzar",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb27444a2555c1538c36d54c61",
+      "photo_public_id": null
+    },
+    {
+      "id": "bff23a19-ee03-43a6-b606-71455b08abbd",
+      "name": "Anirudh Ravichander",
+      "slug": "anirudh-ravichander",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb0f0be2054fe9594026a6b843",
+      "photo_public_id": null
+    },
+    {
+      "id": "3a466314-097c-4c4a-9087-6bc34c5676b4",
+      "name": "Bappi Lahiri",
+      "slug": "bappi-lahiri",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bappi_Lahiri.png",
+      "photo_public_id": null
+    },
+    {
+      "id": "83eb665e-1d53-473d-be81-e1784236eb06",
+      "name": "Akhil Sachdeva",
+      "slug": "akhil-sachdeva",
+      "photo_url": "https://pbs.twimg.com/profile_images/1095948778576715776/ce5WFsm6.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "5aabf274-5af4-494f-b9ba-702b20f79c73",
+      "name": "Diljit Dosanjh",
+      "slug": "diljit-dosanjh-1",
+      "photo_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202506/diljit-dosanjh-30252691-1x1.jpg?VersionId=c79V4AK0QXOCwepGyqqQZ_RgeJbZkFqc",
+      "photo_public_id": null
+    },
+    {
+      "id": "5c1e6018-b36d-4518-a630-2b481404737f",
+      "name": "Jubin Nautiyal",
+      "slug": "jubin-nautiyal",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jubin_Nautiyal_graces_the_International_Customs_Day.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "d120a703-bad9-4399-ada6-41b2f272b44b",
+      "name": "Reble",
+      "slug": "reble",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reble.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "0d72b3c0-9dc7-4d72-8f8d-ceb434e04dc7",
+      "name": "Anu Malik",
+      "slug": "anu-malik",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebd7e0f6a3b721c781859ce6bc",
+      "photo_public_id": null
+    },
+    {
+      "id": "c72c15a5-c967-4010-ba1b-29f22e47826b",
+      "name": "Sooraj Cherukat",
+      "slug": "hanumankind-1",
+      "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b4/12/c2/b412c2f8-d458-3f2e-6ded-afac26a18f6c/file_cropped.png/400x400bb.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "f9d1d558-f213-44a2-8200-2cc1d4ecb445",
+      "name": "Cleo Sol",
+      "slug": "cleo-sol",
+      "photo_url": "https://i.pinimg.com/1200x/e3/a3/7e/e3a37eddfad01e5d74da545d13c0d797.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "6652624b-e9f3-42b1-8b22-af0c7fa313c9",
+      "name": "Simran Choudhary",
+      "slug": "simran-choudhary-1-1",
+      "photo_url": "https://i.pinimg.com/736x/78/5d/ab/785dabaf2e89797a553308e98e8c679e.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "80d7b108-f336-4ecb-a3ac-7dcdfae78e92",
+      "name": "Rekha Bhardwaj",
+      "slug": "rekha-bhardwaj",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1bdf1e607a65442ffbe3b7f6",
+      "photo_public_id": null
+    },
+    {
+      "id": "fc602b24-de53-443c-ac67-6df0ea967c8f",
+      "name": "Mustafa Zahid",
+      "slug": "mustafa-zahid-1",
+      "photo_url": "https://mustafazahid.com/_next/image?q=75&url=%2Fmz-pic-5.jpg&w=1080",
+      "photo_public_id": null
+    },
+    {
+      "id": "65531090-76c5-480d-afbb-a74d2bae23cb",
+      "name": "Sabrina Carpenter",
+      "slug": "sabrina-carpenter",
+      "photo_url": "https://i.pinimg.com/736x/3d/33/2e/3d332e5491bff858add9b16302735e65.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "0d67dc0e-2fb7-48cf-a68e-04f69467e3db",
+      "name": "Anuradha Sriram",
+      "slug": "anuradha-sriram",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb38b24892ba1c9fbdb1a5e050",
+      "photo_public_id": null
+    },
+    {
+      "id": "0602b242-949f-4371-bc90-bb4ac35e427d",
+      "name": "Aditi Singh Sharma",
+      "slug": "aditi-singh-sharma",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb5c1b3c0b37cd79f91ad1f0e8",
+      "photo_public_id": null
+    },
+    {
+      "id": "3cfda435-9bd4-42bc-9312-254911cdc298",
+      "name": "Arko",
+      "slug": "arko",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb37b6000b2144130f3a19df41",
+      "photo_public_id": null
+    },
+    {
+      "id": "0916a677-797b-459e-bd44-53caa0bf49a9",
+      "name": "A. R. Rahman",
+      "slug": "a-r-rahman",
+      "photo_url": "https://i.pinimg.com/736x/ed/54/d6/ed54d6f8bb721dc2ae114b46bdab147c.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "a76173a5-60d4-491f-af4f-fac719a8f907",
+      "name": "PSY",
+      "slug": "psy",
+      "photo_url": "https://i.pinimg.com/1200x/d3/67/ab/d367ab12216512643ee83882ce4af42d.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "1b598f61-99e7-449f-84a1-ad6bcc77d1e6",
+      "name": "Hariharan",
+      "slug": "hariharan",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9042ffa2a66773410eca8870",
+      "photo_public_id": null
+    },
+    {
+      "id": "5d599aed-2d76-4b2e-94b5-d9c8ab40e306",
+      "name": "Ajay-Atul",
+      "slug": "ajay-atul",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb155a680a466ced2ee6679e54",
+      "photo_public_id": null
+    },
+    {
+      "id": "23651d12-7364-4b8f-a6e5-4870bcc908fe",
+      "name": "G. V. Prakash Kumar",
+      "slug": "g-v-prakash-kumar",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273a6cffe9ab2c141b0a874d3c3",
+      "photo_public_id": null
+    },
+    {
+      "id": "50506028-f96a-4f0c-bc7c-1c7df417b994",
+      "name": "Anup Jalota",
+      "slug": "anup-jalota",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebdf7cfea3737b7e9f7f23c92d",
+      "photo_public_id": null
+    },
+    {
+      "id": "cccd922d-9ff5-4418-8a7d-6541db5d2a86",
+      "name": "Shahid Mallya",
+      "slug": "shahid-mallya",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb3bbba311625692991491eaf9",
+      "photo_public_id": null
+    },
+    {
+      "id": "bf442e52-cf31-4bd6-b173-383b126bf4fe",
+      "name": "Mukesh",
+      "slug": "mukesh",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273bddd56f20467643e36ac62bc",
+      "photo_public_id": null
+    },
+    {
+      "id": "5477ce71-df92-43f8-994d-0bd9b2a0285e",
+      "name": "Abhijeet Sawant",
+      "slug": "abhijeet-sawant",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1f092de94fdeb80bd3f8c1da",
+      "photo_public_id": null
+    },
+    {
+      "id": "8aab20a9-f7e6-496e-b59b-f09a6724f1d4",
+      "name": "Shakira",
+      "slug": "shakira",
+      "photo_url": "https://i.pinimg.com/1200x/b1/68/35/b1683548fbab5870bf5d033fd366c16d.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "d41083d5-3e71-4482-aea7-2a5be639fa62",
+      "name": "K. J. Yesudas",
+      "slug": "k-j-yesudas",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebdd746a334ae236bb7a95c1d5",
+      "photo_public_id": null
+    },
+    {
+      "id": "e887469c-51fd-4d63-af4e-29fd0fbf3e9d",
+      "name": "Daler Mehndi",
+      "slug": "daler-mehndi",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb3c149a557a0d5202b000f706",
+      "photo_public_id": null
+    },
+    {
+      "id": "1e174e95-987b-4362-ba63-782a8ceb411c",
+      "name": "Jagjit Singh",
+      "slug": "jagjit-singh",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9f40751f0a9ed5b0dca44fc3",
+      "photo_public_id": null
+    },
+    {
+      "id": "26bf9242-8f5f-4e51-8d5d-3adf703feb6d",
+      "name": "Bhupinder Singh",
+      "slug": "bhupinder-singh",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb571b94f23a73eddac5b0bb5e",
+      "photo_public_id": null
+    },
+    {
+      "id": "31e6c2ce-5879-4fcf-99f4-287d998fcb3f",
+      "name": "Abhay Jodhpurkar",
+      "slug": "abhay-jodhpurkar",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb50cf9bfd15f72bff0832d797",
+      "photo_public_id": null
+    },
+    {
+      "id": "918df4de-c0d9-4848-9341-8889dd77f7d4",
+      "name": "Kumar Sanu",
+      "slug": "kumar-sanu",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebc7d2a4212ee745b2c72298e0",
+      "photo_public_id": null
+    },
+    {
+      "id": "d42d1e57-84cd-49a3-bb07-63f072d7f83a",
+      "name": "Mohammed Irfan",
+      "slug": "mohammed-irfan",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebb074074cf866ba3b3ebc09a6",
+      "photo_public_id": null
+    },
+    {
+      "id": "48dd9f71-580f-47c7-bbf3-010da31dd4b6",
+      "name": "Sreerama Chandra",
+      "slug": "sreerama-chandra",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb307e62b4edc148df63def7e2",
+      "photo_public_id": null
+    },
+    {
+      "id": "a707327f-2823-43bd-8b1f-170d77514eb8",
+      "name": "Arjun Kanungo",
+      "slug": "arjun-kanungo",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb13506b71cee57bdcbb15db68",
+      "photo_public_id": null
+    },
+    {
+      "id": "16554a6e-5c7a-4232-9572-22888f2a1e89",
+      "name": "Debojit Saha",
+      "slug": "debojit-saha",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1796954aac867a955f607f57",
+      "photo_public_id": null
+    },
+    {
+      "id": "72bcd8c6-f4e0-4c44-ad46-153b556425aa",
+      "name": "Craig Armstrong",
+      "slug": "craig-armstrong",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/en/2/28/Craig_Armstrong_%28Composer%29.webp",
+      "photo_public_id": null
+    },
+    {
+      "id": "5ad07691-6f6c-4f67-b7cd-34e9353de515",
+      "name": "Ila Arun",
+      "slug": "ila-arun",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebe260075aacc6fa8bd8d1cb1e",
+      "photo_public_id": null
+    },
+    {
+      "id": "a082320d-58c4-4926-a709-f5a8672e596a",
+      "name": "Haricharan",
+      "slug": "haricharan",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9df963aed00f56cf34a7d7a8",
+      "photo_public_id": null
+    },
+    {
+      "id": "d4666023-8f4f-4623-808a-d56b7d2f166f",
+      "name": "Kavita Seth",
+      "slug": "kavita-seth",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbe2182ee50e1ddccbd7c2c92",
+      "photo_public_id": null
+    },
+    {
+      "id": "e664f492-5519-433c-8790-d9ce2c0e7f8e",
+      "name": "Javed Bashir",
+      "slug": "javed-bashir",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebf26b48d9bd1e735b83bf9d13",
+      "photo_public_id": null
+    },
+    {
+      "id": "a11b0cd5-d83d-41c4-bb8e-d53bc62689d1",
+      "name": "Mithoon",
+      "slug": "mithoon",
+      "photo_url": "https://m.media-amazon.com/images/M/MV5BMGY0OWM5MzItZDAwOC00NGEwLWFjYmEtMWUwODJjNjRkMDhlXkEyXkFqcGc@._V1_.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "c88ea586-6d7c-42a9-b96d-bf8bd3438c48",
+      "name": "Mahalakshmi Iyer",
+      "slug": "mahalakshmi-iyer",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb917bf7b3a0d7e8621a0bbed0",
+      "photo_public_id": null
+    },
+    {
+      "id": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+      "name": "Mohammed Salamat",
+      "slug": "mohammed-salamat",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273d9d06a042de335801e82e514",
+      "photo_public_id": null
+    },
+    {
+      "id": "0e253e6b-bf74-4b19-b455-793d5d2b40b7",
+      "name": "Muhammad Sadiq",
+      "slug": "muhammad-sadiq-1",
+      "photo_url": "https://drytickets.com.au/assets/upload/celebrities/124-muhammad-sadiq.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "346dfdda-9a66-4d4d-93e7-6fd3de6afc8f",
+      "name": "Sukhwinder Singh",
+      "slug": "sukhwinder-singh",
+      "photo_url": "https://c.saavncdn.com/artists/Sukhwinder_Singh_003_20240715112657_500x500.jpg",
+      "photo_public_id": null
+    },
+    {
+      "id": "3b2c8ba0-64a5-43d5-84ab-c426e1aee2f7",
+      "name": "Raja Hasan",
+      "slug": "raja-hasan",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbe6b8f5fdb239903be18ea70",
+      "photo_public_id": null
+    },
+    {
+      "id": "e55114bc-85ce-4c95-921a-88da64fe388b",
+      "name": "Wasif Ahmad",
+      "slug": "wasif-ahmad-1",
+      "photo_url": "https://ieamzvupamgwdreegisl.supabase.co/storage/v1/object/public/artists/profile/db64b60a-5114-42a4-a42f-233a8612ef82.jpeg",
+      "photo_public_id": null
+    },
+    {
+      "id": "65a31ca7-85ee-4696-af24-30aa4408108f",
+      "name": "Devi Sri Prasad",
+      "slug": "devi-sri-prasad",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebaa5350248841ba12e12467af",
+      "photo_public_id": null
+    },
+    {
+      "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+      "name": "Pritam",
+      "slug": "pritam",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebcb6926f44f620555ba444fca",
+      "photo_public_id": null
+    },
+    {
+      "id": "56b399d5-5269-47d7-bd3b-5c4ac905236e",
+      "name": "Anand Raj Anand",
+      "slug": "anand-raj-anand",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebd0c4050859e273477e1f2b9b",
+      "photo_public_id": null
+    },
+    {
+      "id": "94a0d601-f04c-417c-8e7b-f59822ed81dd",
+      "name": "Ami Mishra",
+      "slug": "ami-mishra",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb4e641e44de261440295e9577",
+      "photo_public_id": null
+    },
+    {
+      "id": "9379c483-31b5-475b-959a-3607515f931e",
+      "name": "Harris Jayaraj",
+      "slug": "harris-jayaraj",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1263a7722e01be16b21ab944",
+      "photo_public_id": null
+    }
+  ],
+  "missingBannerId": [
+    {
+      "id": "df5676d9-3c49-447f-a699-6f05e06e967f",
+      "name": "Amaal Mallik",
+      "slug": "amaal-mallik",
+      "banner_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amaal_Mallik_hungama.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "0fc4c338-94aa-4523-9d5f-42c8dc42e8ac",
+      "name": "Roxen",
+      "slug": "roxen",
+      "banner_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roxen_-_On_Stage.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "c44ec73d-3fd5-4a9a-adf7-e960d173fc5e",
+      "name": "Charlie Puth",
+      "slug": "charlie-puth",
+      "banner_url": "https://i.pinimg.com/736x/8d/f4/67/8df4670425199112b1592c53f69a43a2.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "c1a18c20-d938-4c1e-b3f7-0ae31f0be84b",
+      "name": "Roshan",
+      "slug": "roshan-1",
+      "banner_url": "https://assets.telegraphindia.com/abp/2025/Dec/1765111088_l2.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "f260734d-2a6a-4eed-a80e-b6bb0ced8f78",
+      "name": "Asha Bhosle",
+      "slug": "asha-bhosle",
+      "banner_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asha_Bhosle_-_still_47160_crop.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "3a466314-097c-4c4a-9087-6bc34c5676b4",
+      "name": "Bappi Lahiri",
+      "slug": "bappi-lahiri",
+      "banner_url": "https://commons.wikimedia.org/wiki/Special:FilePath/BAPPI_LAHIRI_2014.JPG",
+      "banner_public_id": null
+    },
+    {
+      "id": "5c1e6018-b36d-4518-a630-2b481404737f",
+      "name": "Jubin Nautiyal",
+      "slug": "jubin-nautiyal",
+      "banner_url": "https://i0.wp.com/liveclefs.com/wp-content/uploads/classified-listing/2024/07/Jubin-Nautiyal-booking-fees.webp?resize=580%2C560&ssl=1",
+      "banner_public_id": null
+    },
+    {
+      "id": "f9d1d558-f213-44a2-8200-2cc1d4ecb445",
+      "name": "Cleo Sol",
+      "slug": "cleo-sol",
+      "banner_url": "https://i.pinimg.com/1200x/11/3b/52/113b52703fceb2dc399329babd6fd28a.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "fc602b24-de53-443c-ac67-6df0ea967c8f",
+      "name": "Mustafa Zahid",
+      "slug": "mustafa-zahid-1",
+      "banner_url": "https://i.pinimg.com/736x/1b/30/a6/1b30a6ef0a66b131106287a90c6b0637.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "65531090-76c5-480d-afbb-a74d2bae23cb",
+      "name": "Sabrina Carpenter",
+      "slug": "sabrina-carpenter",
+      "banner_url": "https://i.pinimg.com/736x/86/0e/ea/860eeada2b3dd59ab472ba13dd79c823.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "0916a677-797b-459e-bd44-53caa0bf49a9",
+      "name": "A. R. Rahman",
+      "slug": "a-r-rahman",
+      "banner_url": "https://i.pinimg.com/1200x/a1/45/1b/a1451b2311ba7824d9be832e482852fa.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "a76173a5-60d4-491f-af4f-fac719a8f907",
+      "name": "PSY",
+      "slug": "psy",
+      "banner_url": "https://i.pinimg.com/1200x/cb/0a/ad/cb0aadd1b0f60083e4a16e8c0ada63dc.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "8aab20a9-f7e6-496e-b59b-f09a6724f1d4",
+      "name": "Shakira",
+      "slug": "shakira",
+      "banner_url": "https://i.pinimg.com/736x/f7/8b/75/f78b759151b1a0342196e1a3c4a4e8bf.jpg",
+      "banner_public_id": null
+    },
+    {
+      "id": "48dd9f71-580f-47c7-bbf3-010da31dd4b6",
+      "name": "Sreerama Chandra",
+      "slug": "sreerama-chandra",
+      "banner_url": "https://i.scdn.co/image/ab6761610000e5eb307e62b4edc148df63def7e2",
+      "banner_public_id": null
+    },
+    {
+      "id": "16554a6e-5c7a-4232-9572-22888f2a1e89",
+      "name": "Debojit Saha",
+      "slug": "debojit-saha",
+      "banner_url": "https://i.scdn.co/image/ab6761610000e5eb1796954aac867a955f607f57",
+      "banner_public_id": null
+    },
+    {
+      "id": "72bcd8c6-f4e0-4c44-ad46-153b556425aa",
+      "name": "Craig Armstrong",
+      "slug": "craig-armstrong",
+      "banner_url": "https://i.scdn.co/image/ab6761610000e5eb938a2edeb782b3467d00ac9a",
+      "banner_public_id": null
+    },
+    {
+      "id": "a11b0cd5-d83d-41c4-bb8e-d53bc62689d1",
+      "name": "Mithoon",
+      "slug": "mithoon",
+      "banner_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mithoon_at_the_4th_Gionnee_Star_Global_Indian_Music_Academy_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "banner_public_id": null
+    },
+    {
+      "id": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+      "name": "Mohammed Salamat",
+      "slug": "mohammed-salamat",
+      "banner_url": "https://i.scdn.co/image/ab67616d0000b273d9d06a042de335801e82e514",
+      "banner_public_id": null
+    },
+    {
+      "id": "e55114bc-85ce-4c95-921a-88da64fe388b",
+      "name": "Wasif Ahmad",
+      "slug": "wasif-ahmad-1",
+      "banner_url": "https://ieamzvupamgwdreegisl.supabase.co/storage/v1/object/public/artists/banner/dba6a22c-d7d1-4ae8-b8ff-31aa5c4237b2.jpeg",
+      "banner_public_id": null
+    }
+  ],
+  "missingCoverId": [
+    {
+      "id": "7e5cf21a-ad12-4950-9177-e4960ba3931d",
+      "name": "Sudhir Yaduvanshi",
+      "slug": "sudhir-yaduvanshi-1",
+      "cover_image_url": "https://www.easterneye.biz/media-library/sudhir-yaduvanshi.jpg?coordinates=0%2C51%2C0%2C51&height=600&id=55263831&width=1200",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "df5676d9-3c49-447f-a699-6f05e06e967f",
+      "name": "Amaal Mallik",
+      "slug": "amaal-mallik",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Amaal_Mallik_hungama.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "0fc4c338-94aa-4523-9d5f-42c8dc42e8ac",
+      "name": "Roxen",
+      "slug": "roxen",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roxen_-_The_Artist_Awards_2021-01.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "c44ec73d-3fd5-4a9a-adf7-e960d173fc5e",
+      "name": "Charlie Puth",
+      "slug": "charlie-puth",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Charlie_Puth.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "c1a18c20-d938-4c1e-b3f7-0ae31f0be84b",
+      "name": "Roshan",
+      "slug": "roshan-1",
+      "cover_image_url": "https://i.pinimg.com/1200x/ff/ed/70/ffed70b74446c5f79dd78159dd6f0382.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "f260734d-2a6a-4eed-a80e-b6bb0ced8f78",
+      "name": "Asha Bhosle",
+      "slug": "asha-bhosle",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asha_Bhosle_1981.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "0ed01934-0c25-423d-9f4d-6ce9ab94f5ea",
+      "name": "Sayeed Quadri",
+      "slug": "sayeed-quadri",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyricist_Sayeed_Quadri.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "3a466314-097c-4c4a-9087-6bc34c5676b4",
+      "name": "Bappi Lahiri",
+      "slug": "bappi-lahiri",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bappi_Lahiri_at_the_recording.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "83eb665e-1d53-473d-be81-e1784236eb06",
+      "name": "Akhil Sachdeva",
+      "slug": "akhil-sachdeva",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhil.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "5aabf274-5af4-494f-b9ba-702b20f79c73",
+      "name": "Diljit Dosanjh",
+      "slug": "diljit-dosanjh-1",
+      "cover_image_url": "https://i.pinimg.com/1200x/f5/c9/85/f5c9859fe02c089c5d431304fb466480.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "5c1e6018-b36d-4518-a630-2b481404737f",
+      "name": "Jubin Nautiyal",
+      "slug": "jubin-nautiyal",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jubin_Nauityal_at_the_Good_Homes_Awards_2015.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "d120a703-bad9-4399-ada6-41b2f272b44b",
+      "name": "Reble",
+      "slug": "reble",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reble_performing_in_2026.png",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "c72c15a5-c967-4010-ba1b-29f22e47826b",
+      "name": "Sooraj Cherukat",
+      "slug": "hanumankind-1",
+      "cover_image_url": "https://i.pinimg.com/736x/29/cd/59/29cd5977abf4d883aab2a67103303c09.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "f9d1d558-f213-44a2-8200-2cc1d4ecb445",
+      "name": "Cleo Sol",
+      "slug": "cleo-sol",
+      "cover_image_url": "https://i.pinimg.com/736x/42/14/1f/42141f8cfc7d88bad02a7eb1863740a9.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "6652624b-e9f3-42b1-8b22-af0c7fa313c9",
+      "name": "Simran Choudhary",
+      "slug": "simran-choudhary-1-1",
+      "cover_image_url": "https://i.pinimg.com/736x/d2/58/48/d25848e786616f7772648305cfc2ffb3.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "fc602b24-de53-443c-ac67-6df0ea967c8f",
+      "name": "Mustafa Zahid",
+      "slug": "mustafa-zahid-1",
+      "cover_image_url": "https://i.pinimg.com/736x/fc/81/3b/fc813bfa3f1e46ce32c2316d5c83b76d.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "65531090-76c5-480d-afbb-a74d2bae23cb",
+      "name": "Sabrina Carpenter",
+      "slug": "sabrina-carpenter",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sabrina_Carpenter.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "0916a677-797b-459e-bd44-53caa0bf49a9",
+      "name": "A. R. Rahman",
+      "slug": "a-r-rahman",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/AR_Rahman.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "a76173a5-60d4-491f-af4f-fac719a8f907",
+      "name": "PSY",
+      "slug": "psy",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psy_from_acrofan.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "8aab20a9-f7e6-496e-b59b-f09a6724f1d4",
+      "name": "Shakira",
+      "slug": "shakira",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Shakira.JPG",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "16554a6e-5c7a-4232-9572-22888f2a1e89",
+      "name": "Debojit Saha",
+      "slug": "debojit-saha",
+      "cover_image_url": "https://i.scdn.co/image/ab6761610000e5eb1796954aac867a955f607f57",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "72bcd8c6-f4e0-4c44-ad46-153b556425aa",
+      "name": "Craig Armstrong",
+      "slug": "craig-armstrong",
+      "cover_image_url": "https://i.pinimg.com/736x/61/b3/e7/61b3e7677d172961f7943e65fd8e9385.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "a11b0cd5-d83d-41c4-bb8e-d53bc62689d1",
+      "name": "Mithoon",
+      "slug": "mithoon",
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mithoon_at_the_4th_Gionnee_Star_Global_Indian_Music_Academy_Awards.jpg",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+      "name": "Mohammed Salamat",
+      "slug": "mohammed-salamat",
+      "cover_image_url": "https://i.scdn.co/image/ab67616d0000b273d9d06a042de335801e82e514",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "0e253e6b-bf74-4b19-b455-793d5d2b40b7",
+      "name": "Muhammad Sadiq",
+      "slug": "muhammad-sadiq-1",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Muhammad_Sadiq_%2C_Punjab_Singer.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "cover_image_public_id": null
+    },
+    {
+      "id": "e55114bc-85ce-4c95-921a-88da64fe388b",
+      "name": "Wasif Ahmad",
+      "slug": "wasif-ahmad-1",
+      "cover_image_url": "https://ieamzvupamgwdreegisl.supabase.co/storage/v1/object/public/artists/cover/b7fda237-23b6-4ef4-bd20-0196b57e8319.jpeg",
+      "cover_image_public_id": null
+    }
+  ],
+  "missingPhotoUrl": [],
+  "missingBannerUrl": [],
+  "missingCoverUrl": []
+}

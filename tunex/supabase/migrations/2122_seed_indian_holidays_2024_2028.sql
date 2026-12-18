@@ -1,0 +1,128 @@
+-- ============================================================================
+-- TuneX — Seed Indian Festival Holidays (2024-2028)
+-- ============================================================================
+-- Explicit fixed dates for major Indian holidays/festivals.
+-- Dates are stored as DATE in Asia/Kolkata calendar date.
+-- Admin can enable/disable or edit these later.
+--
+-- Run this in Supabase Dashboard > SQL Editor.
+-- ============================================================================
+
+insert into public.company_calendar_events
+  (title, description, start_date, end_date, event_type, is_full_day, is_recurring, status, blocks_company_work, created_at, updated_at)
+values
+  -- 2024
+  ('Republic Day', 'Constitution of India came into effect', '2024-01-26', '2024-01-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Maha Shivratri', 'Hindu festival dedicated to Lord Shiva', '2024-03-08', '2024-03-08', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Holi', 'Festival of Colors', '2024-03-25', '2024-03-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ram Navami', 'Birth of Lord Rama', '2024-04-17', '2024-04-17', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Mahavir Jayanti', 'Birth of Lord Mahavir', '2024-04-21', '2024-04-21', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Good Friday', 'Christian holiday', '2024-03-29', '2024-03-29', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Fitr', 'End of Ramadan', '2024-04-10', '2024-04-10', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Adha', 'Festival of Sacrifice', '2024-06-17', '2024-06-17', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Muharram', 'Islamic New Year', '2024-07-17', '2024-07-17', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Raksha Bandhan', 'Festival of sibling bond', '2024-08-19', '2024-08-19', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Janmashtami', 'Birth of Lord Krishna', '2024-08-26', '2024-08-26', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ganesh Chaturthi', 'Festival of Lord Ganesha', '2024-09-07', '2024-09-07', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Independence Day', 'India Independence Day', '2024-08-15', '2024-08-15', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Onam', 'Harvest festival of Kerala', '2024-09-15', '2024-09-15', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Milad-un-Nabi', 'Birth of Prophet Muhammad', '2024-09-16', '2024-09-16', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Gandhi Jayanti', 'Birth of Mahatma Gandhi', '2024-10-02', '2024-10-02', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Dussehra', 'Victory of good over evil', '2024-10-12', '2024-10-12', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Diwali', 'Festival of Lights', '2024-10-31', '2024-10-31', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Bhai Dooj', 'Sibling festival after Diwali', '2024-11-03', '2024-11-03', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Guru Nanak Jayanti', 'Birth of Guru Nanak', '2024-11-15', '2024-11-15', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Christmas', 'Birth of Jesus Christ', '2024-12-25', '2024-12-25', 'National Holiday', true, false, 'active', true, now(), now()),
+
+  -- 2025
+  ('Republic Day', 'Constitution of India came into effect', '2025-01-26', '2025-01-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Maha Shivratri', 'Hindu festival dedicated to Lord Shiva', '2025-02-26', '2025-02-26', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Holi', 'Festival of Colors', '2025-03-14', '2025-03-14', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ram Navami', 'Birth of Lord Rama', '2025-04-06', '2025-04-06', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Mahavir Jayanti', 'Birth of Lord Mahavir', '2025-04-10', '2025-04-10', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Good Friday', 'Christian holiday', '2025-04-18', '2025-04-18', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Fitr', 'End of Ramadan', '2025-03-30', '2025-03-30', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Adha', 'Festival of Sacrifice', '2025-06-07', '2025-06-07', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Muharram', 'Islamic New Year', '2025-07-06', '2025-07-06', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Raksha Bandhan', 'Festival of sibling bond', '2025-08-09', '2025-08-09', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Janmashtami', 'Birth of Lord Krishna', '2025-08-16', '2025-08-16', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ganesh Chaturthi', 'Festival of Lord Ganesha', '2025-08-27', '2025-08-27', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Independence Day', 'India Independence Day', '2025-08-15', '2025-08-15', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Onam', 'Harvest festival of Kerala', '2025-09-05', '2025-09-05', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Milad-un-Nabi', 'Birth of Prophet Muhammad', '2025-09-05', '2025-09-05', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Gandhi Jayanti', 'Birth of Mahatma Gandhi', '2025-10-02', '2025-10-02', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Dussehra', 'Victory of good over evil', '2025-10-02', '2025-10-02', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Diwali', 'Festival of Lights', '2025-10-20', '2025-10-20', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Bhai Dooj', 'Sibling festival after Diwali', '2025-10-23', '2025-10-23', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Guru Nanak Jayanti', 'Birth of Guru Nanak', '2025-11-05', '2025-11-05', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Christmas', 'Birth of Jesus Christ', '2025-12-25', '2025-12-25', 'National Holiday', true, false, 'active', true, now(), now()),
+
+  -- 2026
+  ('Republic Day', 'Constitution of India came into effect', '2026-01-26', '2026-01-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Maha Shivratri', 'Hindu festival dedicated to Lord Shiva', '2026-02-17', '2026-02-17', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Holi', 'Festival of Colors', '2026-03-05', '2026-03-05', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ram Navami', 'Birth of Lord Rama', '2026-03-26', '2026-03-26', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Mahavir Jayanti', 'Birth of Lord Mahavir', '2026-03-31', '2026-03-31', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Good Friday', 'Christian holiday', '2026-04-03', '2026-04-03', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Fitr', 'End of Ramadan', '2026-03-20', '2026-03-20', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Adha', 'Festival of Sacrifice', '2026-05-27', '2026-05-27', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Muharram', 'Islamic New Year', '2026-06-26', '2026-06-26', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Raksha Bandhan', 'Festival of sibling bond', '2026-07-30', '2026-07-30', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Janmashtami', 'Birth of Lord Krishna', '2026-08-04', '2026-08-04', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ganesh Chaturthi', 'Festival of Lord Ganesha', '2026-08-17', '2026-08-17', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Independence Day', 'India Independence Day', '2026-08-15', '2026-08-15', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Onam', 'Harvest festival of Kerala', '2026-08-25', '2026-08-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Milad-un-Nabi', 'Birth of Prophet Muhammad', '2026-08-25', '2026-08-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Gandhi Jayanti', 'Birth of Mahatma Gandhi', '2026-10-02', '2026-10-02', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Dussehra', 'Victory of good over evil', '2026-10-12', '2026-10-12', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Diwali', 'Festival of Lights', '2026-11-08', '2026-11-08', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Bhai Dooj', 'Sibling festival after Diwali', '2026-11-11', '2026-11-11', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Guru Nanak Jayanti', 'Birth of Guru Nanak', '2026-11-25', '2026-11-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Christmas', 'Birth of Jesus Christ', '2026-12-25', '2026-12-25', 'National Holiday', true, false, 'active', true, now(), now()),
+
+  -- 2027
+  ('Republic Day', 'Constitution of India came into effect', '2027-01-26', '2027-01-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Maha Shivratri', 'Hindu festival dedicated to Lord Shiva', '2027-02-06', '2027-02-06', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Holi', 'Festival of Colors', '2027-02-24', '2027-02-24', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ram Navami', 'Birth of Lord Rama', '2027-03-16', '2027-03-16', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Mahavir Jayanti', 'Birth of Lord Mahavir', '2027-03-20', '2027-03-20', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Good Friday', 'Christian holiday', '2027-03-26', '2027-03-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Fitr', 'End of Ramadan', '2027-03-09', '2027-03-09', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Adha', 'Festival of Sacrifice', '2027-05-18', '2027-05-18', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Muharram', 'Islamic New Year', '2027-06-16', '2027-06-16', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Raksha Bandhan', 'Festival of sibling bond', '2027-07-20', '2027-07-20', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Janmashtami', 'Birth of Lord Krishna', '2027-07-25', '2027-07-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ganesh Chaturthi', 'Festival of Lord Ganesha', '2027-09-05', '2027-09-05', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Independence Day', 'India Independence Day', '2027-08-15', '2027-08-15', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Onam', 'Harvest festival of Kerala', '2027-09-14', '2027-09-14', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Milad-un-Nabi', 'Birth of Prophet Muhammad', '2027-09-14', '2027-09-14', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Gandhi Jayanti', 'Birth of Mahatma Gandhi', '2027-10-02', '2027-10-02', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Dussehra', 'Victory of good over evil', '2027-10-02', '2027-10-02', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Diwali', 'Festival of Lights', '2027-10-27', '2027-10-27', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Bhai Dooj', 'Sibling festival after Diwali', '2027-10-30', '2027-10-30', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Guru Nanak Jayanti', 'Birth of Guru Nanak', '2027-11-14', '2027-11-14', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Christmas', 'Birth of Jesus Christ', '2027-12-25', '2027-12-25', 'National Holiday', true, false, 'active', true, now(), now()),
+
+  -- 2028
+  ('Republic Day', 'Constitution of India came into effect', '2028-01-26', '2028-01-26', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Maha Shivratri', 'Hindu festival dedicated to Lord Shiva', '2028-01-25', '2028-01-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Holi', 'Festival of Colors', '2028-03-12', '2028-03-12', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ram Navami', 'Birth of Lord Rama', '2028-04-04', '2028-04-04', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Mahavir Jayanti', 'Birth of Lord Mahavir', '2028-04-08', '2028-04-08', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Good Friday', 'Christian holiday', '2028-04-14', '2028-04-14', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Fitr', 'End of Ramadan', '2028-02-28', '2028-02-28', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Eid al-Adha', 'Festival of Sacrifice', '2028-05-06', '2028-05-06', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Muharram', 'Islamic New Year', '2028-06-04', '2028-06-04', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Raksha Bandhan', 'Festival of sibling bond', '2028-08-08', '2028-08-08', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Janmashtami', 'Birth of Lord Krishna', '2028-08-13', '2028-08-13', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Ganesh Chaturthi', 'Festival of Lord Ganesha', '2028-08-25', '2028-08-25', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Independence Day', 'India Independence Day', '2028-08-15', '2028-08-15', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Onam', 'Harvest festival of Kerala', '2028-09-02', '2028-09-02', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Milad-un-Nabi', 'Birth of Prophet Muhammad', '2028-09-02', '2028-09-02', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Gandhi Jayanti', 'Birth of Mahatma Gandhi', '2028-10-02', '2028-10-02', 'National Holiday', true, false, 'active', true, now(), now()),
+  ('Dussehra', 'Victory of good over evil', '2028-10-01', '2028-10-01', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Diwali', 'Festival of Lights', '2028-10-28', '2028-10-28', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Bhai Dooj', 'Sibling festival after Diwali', '2028-10-31', '2028-10-31', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Guru Nanak Jayanti', 'Birth of Guru Nanak', '2028-11-13', '2028-11-13', 'Festival Holiday', true, false, 'active', true, now(), now()),
+  ('Christmas', 'Birth of Jesus Christ', '2028-12-25', '2028-12-25', 'National Holiday', true, false, 'active', true, now(), now())
+on conflict (start_date, event_type, title) do nothing;

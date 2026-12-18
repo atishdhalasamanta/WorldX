@@ -1,0 +1,1082 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ========================================
+   TuneX Futuristic Theme — Neon Cyber v4
+   Deep Space / Neon Cyan / Electric Blue
+   ======================================== */
+
+@theme {
+  --color-background: #080b16;
+  --color-background-secondary: #0d1224;
+  --color-surface: #0d1224;
+  --color-surface-elevated: #17213b;
+  --color-card: #111a32;
+  --color-card-hover: #17213b;
+
+  --color-primary: #6366f1;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #06b6d4;
+  --color-secondary-foreground: #080b16;
+  --color-accent: #06b6d4;
+  --color-accent-foreground: #080b16;
+  --color-purple: #8b5cf6;
+  --color-highlight: #06b6d4;
+
+  /* TuneX Unified Futuristic Semantic Tokens */
+  --color-tx-primary: #f8fafc;
+  --color-tx-heading: #f8fafc;
+  --color-tx-secondary: #b8c4d9;
+  --color-tx-muted: #8291aa;
+  --color-tx-link: #06b6d4;
+  --color-tx-hover: #8b5cf6;
+  --color-tx-active: #6366f1;
+  --color-tx-metadata: #8291aa;
+  --color-tx-success: #22c55e;
+  --color-tx-warning: #f59e0b;
+  --color-tx-error: #ef4444;
+  --color-tx-disabled: #475569;
+
+  --color-primary-text: #f8fafc;
+  --color-secondary-text: #b8c4d9;
+  --color-muted-text: #8291aa;
+  --color-heading: #f8fafc;
+
+  --color-hover: rgba(6, 182, 212, 0.08);
+  --color-border: #263451;
+  --color-input: #263451;
+  --color-ring: #6366f1;
+
+  --color-icon: #06b6d4;
+  --color-link: #06b6d4;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  --color-gradient-start: #6366f1;
+  --color-gradient-end: #06b6d4;
+}
+
+/* ========================================
+   shadcn Theme
+   ======================================== */
+
+:root,
+.dark {
+  /* Centralized Futuristic Semantic Text Tokens */
+  --tx-text-primary: #f8fafc;
+  --tx-text-heading: #f8fafc;
+  --tx-text-secondary: #b8c4d9;
+  --tx-text-muted: #8291aa;
+  --tx-text-link: #06b6d4;
+  --tx-text-hover: #8b5cf6;
+  --tx-text-active: #6366f1;
+  --tx-text-metadata: #8291aa;
+  --tx-text-success: #22c55e;
+  --tx-text-warning: #f59e0b;
+  --tx-text-error: #ef4444;
+  --tx-text-disabled: #475569;
+
+  --background: #080b16;
+  --background-secondary: #0d1224;
+  --foreground: #f8fafc;
+  --card: #111a32;
+  --card-foreground: #f8fafc;
+  --popover: #17213b;
+  --popover-foreground: #f8fafc;
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+  --secondary: #06b6d4;
+  --secondary-foreground: #080b16;
+  --muted: #17213b;
+  --muted-foreground: #8291aa;
+  --accent: #06b6d4;
+  --accent-foreground: #080b16;
+  --destructive: #ef4444;
+  --border: #263451;
+  --input: #263451;
+  --ring: #6366f1;
+  --radius: 0.875rem;
+
+  --tx-surface: #0d1224;
+  --tx-surface-raised: #17213b;
+  --tx-glass-border: #263451;
+  --tx-gradient-primary: linear-gradient(135deg, #6366f1, #06b6d4);
+  --tx-glow-violet: 0 0 28px rgba(99, 102, 241, 0.25);
+  --tx-glow-cyan: 0 0 24px rgba(6, 182, 212, 0.22);
+  --tx-motion-fast: 160ms;
+  --tx-motion-normal: 240ms;
+
+  /* Sidebar */
+  --sidebar: #080b16;
+  --sidebar-foreground: #b8c4d9;
+  --sidebar-primary: #6366f1;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #111a32;
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: #263451;
+  --sidebar-ring: #6366f1;
+
+  /* Charts */
+  --chart-1: #6366f1;
+  --chart-2: #06b6d4;
+  --chart-3: #22c55e;
+  --chart-4: #f59e0b;
+  --chart-5: #8b5cf6;
+  --font-sans: var(--font-inter), "Inter", var(--font-fallback-sans);
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Plus Jakarta Sans", var(--font-fallback-display);
+  --font-mono: "Geist Mono", var(--font-fallback-mono);
+  /* Typography Fallbacks (including Indic scripts for multilingual support: Odia, Hindi, Bengali, Tamil, Telugu, etc.) */
+  --font-fallback-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Nirmala UI", "Kalinga", "Noto Sans", "Noto Sans Oriya", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Malayalam", "Noto Sans Kannada", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Mangal", "Vrinda", "Latha", "Gautami", sans-serif;
+  --font-fallback-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Nirmala UI", "Kalinga", "Noto Sans Oriya", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", sans-serif;
+  --font-fallback-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+/* ========================================
+   Tailwind Variable Mapping
+   ======================================== */
+
+@theme inline {
+  --font-sans: var(--font-sans), var(--font-fallback-sans);
+  --font-display: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  --font-heading: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  --font-mono: var(--font-mono), var(--font-fallback-mono);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-tx-primary: var(--tx-text-primary);
+  --color-tx-heading: var(--tx-text-heading);
+  --color-tx-secondary: var(--tx-text-secondary);
+  --color-tx-muted: var(--tx-text-muted);
+  --color-tx-link: var(--tx-text-link);
+  --color-tx-hover: var(--tx-text-hover);
+  --color-tx-active: var(--tx-text-active);
+  --color-tx-metadata: var(--tx-text-metadata);
+  --color-tx-success: var(--tx-text-success);
+  --color-tx-warning: var(--tx-text-warning);
+  --color-tx-error: var(--tx-text-error);
+  --color-tx-disabled: var(--tx-text-disabled);
+
+  --radius-sm: calc(var(--radius) * .6);
+  --radius-md: calc(var(--radius) * .8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* ========================================
+   Base
+   ======================================== */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    background: #080b16;
+    @apply font-sans;
+  }
+
+  body {
+    background:
+      radial-gradient(
+        circle at 20% 10%,
+        rgba(99, 102, 241, 0.12),
+        transparent 45%
+      ),
+      radial-gradient(
+        circle at 80% 90%,
+        rgba(6, 182, 212, 0.08),
+        transparent 45%
+      ),
+      #080b16;
+    color: var(--foreground);
+    @apply bg-background text-foreground;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Typography utilities */
+  .font-ligatures {
+    font-variant-ligatures: common-ligatures discretionary-ligatures historical-ligatures;
+    font-feature-settings: "liga", "clig", "hlig", "dlig";
+  }
+
+  .tracking-tight {
+    letter-spacing: -0.025em;
+  }
+
+  .tracking-normal {
+    letter-spacing: 0;
+  }
+
+  .tracking-wide {
+    letter-spacing: 0.025em;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(34, 211, 238, 0.85);
+    outline-offset: 3px;
+  }
+}
+
+/* ========================================
+   TuneX Futuristic Typography System
+   ======================================== */
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans), var(--font-fallback-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono), var(--font-fallback-mono);
+}
+
+/* Typography Hierarchy Scale */
+.text-display-2xl {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-display-xl {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-display-lg {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-display-md {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  color: var(--tx-text-primary, #c4b5fd);
+}
+
+.text-display-sm {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: 0.95rem;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+  color: var(--tx-text-primary, #c4b5fd);
+}
+
+/* System-Wide Semantic Typography Roles */
+.text-page-title {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-section-title {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-card-title {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: 0.875rem;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-card-subtitle {
+  font-family: var(--font-sans), var(--font-fallback-sans);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--tx-text-metadata, #93c5fd);
+}
+
+/* Eyebrows, Badges & Technical Metadata */
+.text-eyebrow {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tx-text-secondary, #67e8f9);
+}
+
+.text-numeric {
+  font-family: var(--font-mono), var(--font-fallback-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.text-timestamp {
+  font-family: var(--font-mono), var(--font-fallback-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  font-size: 0.6875rem;
+  color: var(--tx-text-metadata, #93c5fd);
+}
+
+.text-badge-label {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tx-text-active, #c084fc);
+}
+
+.text-nav-label {
+  font-family: var(--font-sans), var(--font-fallback-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--tx-text-primary, #c4b5fd);
+}
+
+/* Lyrics Typography */
+.text-lyrics-active {
+  font-family: var(--font-display), var(--font-sans), var(--font-fallback-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--tx-text-heading, #f8fafc);
+}
+
+.text-lyrics-idle {
+  font-family: var(--font-sans), var(--font-fallback-sans);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.7;
+  color: var(--tx-text-muted, #a5b4fc);
+}
+
+/* Restrained Futuristic Gradient Text */
+.gradient-text-subtle {
+  background: linear-gradient(135deg, #e879f9 0%, #c4b5fd 50%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-cyan {
+  background: linear-gradient(135deg, #e879f9 0%, #67e8f9 55%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-glow {
+  background: linear-gradient(135deg, #e879f9 10%, #67e8f9 60%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(232, 121, 249, 0.35));
+}
+
+.gradient-text-futuristic {
+  background: linear-gradient(135deg, #e879f9 0%, #c4b5fd 45%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Futuristic Semantic Utility Classes */
+.text-tx-primary { color: var(--tx-text-primary, #f8fafc); }
+.text-tx-heading { color: var(--tx-text-heading, #f8fafc); }
+.text-tx-secondary { color: var(--tx-text-secondary, #b8c4d9); }
+.text-tx-muted { color: var(--tx-text-muted, #8291aa); }
+.text-tx-link { color: var(--tx-text-link, #06b6d4); }
+.text-tx-hover { color: var(--tx-text-hover, #8b5cf6); }
+.text-tx-active { color: var(--tx-text-active, #6366f1); }
+.text-tx-metadata { color: var(--tx-text-metadata, #8291aa); }
+.text-tx-success { color: var(--tx-text-success, #22c55e); }
+.text-tx-warning { color: var(--tx-text-warning, #f59e0b); }
+.text-tx-error { color: var(--tx-text-error, #ef4444); }
+.text-tx-disabled { color: var(--tx-text-disabled, #475569); }
+
+.hover\:text-tx-hover:hover { color: var(--tx-text-hover, #f0abfc) !important; }
+.group:hover .group-hover\:text-tx-hover { color: var(--tx-text-hover, #f0abfc) !important; }
+
+/* ========================================
+   Selection
+   ======================================== */
+
+::selection {
+  background: #06b6d4;
+  color: #000000;
+}
+
+/* ========================================
+   Glass
+   ======================================== */
+
+.glass {
+  background: var(--tx-surface);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid var(--tx-glass-border);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+}
+
+.tx-gradient-border {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--tx-surface-raised), var(--tx-surface-raised)) padding-box,
+    var(--tx-gradient-primary) border-box;
+}
+
+.tx-glow-violet { box-shadow: var(--tx-glow-violet); }
+.tx-glow-cyan { box-shadow: var(--tx-glow-cyan); }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   Buttons
+   ======================================== */
+
+.btn-primary {
+  background: linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6,
+    #22d3ee
+  );
+  color: #000000;
+  transition: .3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(6,182,212,.35);
+}
+
+/* ========================================
+   Global Dark Scrollbar System (No White Scrollbars)
+   ======================================== */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(6, 182, 212, 0.3) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 9999px;
+  border: 1px solid rgba(6, 182, 212, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.6);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Hide scrollbar completely on mobile and tablet devices */
+@media (max-width: 1023px) {
+  html,
+  body,
+  main,
+  div,
+  * {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+  *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+}
+
+/* ========================================
+       Hide Scrollbar (for specific elements only - still allows scrolling)
+      ======================================== */
+
+.no-scrollbar,
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* ========================================
+      Cyber Dark Scrollbar
+      ======================================== */
+
+.cyber-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #1e293b #050b16;
+}
+
+.cyber-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.cyber-scrollbar::-webkit-scrollbar-track {
+  background: #050b16;
+  border-radius: 4px;
+}
+
+.cyber-scrollbar::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+  border: 2px solid #050b16;
+}
+
+.cyber-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #22d3ee;
+}
+
+.cyber-scrollbar::-webkit-scrollbar-corner {
+  background: #050b16;
+}
+
+/* ========================================
+      Admin Sidebar Scroll Area
+     ======================================== */
+
+.admin-sidebar-scroll [data-slot="scroll-area-scrollbar"],
+.admin-sidebar-scroll [data-slot="scroll-area-corner"] {
+  display: none;
+}
+
+.admin-sidebar-scroll [data-slot="scroll-area-viewport"] {
+  scroll-behavior: smooth;
+}
+
+[data-slot="scroll-area-scrollbar"],
+[data-slot="scroll-area-corner"] {
+  display: none !important;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ========================================
+      Create Playlist — Cinematic Aurora
+      ======================================== */
+
+@keyframes tnx-aurora-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes tnx-aurora-drift {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(4px, -6px) scale(1.08); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes tnx-gradient-sweep {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.tnx-aurora {
+  background: radial-gradient(
+    ellipse at 30% 20%,
+    rgba(6, 182, 212, 0.12),
+    transparent 55%
+  ),
+  radial-gradient(
+    ellipse at 70% 80%,
+    rgba(59, 130, 246, 0.08),
+    transparent 55%
+  ),
+  radial-gradient(
+    ellipse at 50% 50%,
+    rgba(34, 211, 238, 0.08),
+    transparent 50%
+  );
+  animation: tnx-aurora-drift 28s ease-in-out infinite;
+}
+
+.tnx-aurora-orb {
+  position: absolute;
+  filter: blur(80px);
+  animation: tnx-aurora-drift 32s ease-in-out infinite;
+}
+
+.tnx-glass-card {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(6, 182, 212, 0.12);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+}
+
+.tnx-input-focus {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ========================================
+     Cyber Aurora — World Map Dashboard
+     ======================================== */
+
+@keyframes cyber-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+@keyframes skeleton-shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes artist-shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.artist-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(6, 182, 212, 0.06) 25%,
+    rgba(6, 182, 212, 0.12) 50%,
+    rgba(6, 182, 212, 0.06) 75%
+  );
+  background-size: 200% 100%;
+  animation: artist-shimmer 1.5s infinite;
+}
+
+@keyframes ring-drift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.artist-ring-animated {
+  animation: ring-drift 6s ease-in-out infinite;
+}
+
+.cyber-aurora-bg {
+  background-color: #030712;
+  background-image:
+    radial-gradient(ellipse at 85% 10%, rgba(34,211,238,0.06) 0%, transparent 45%),
+    radial-gradient(ellipse at 15% 85%, rgba(139,92,246,0.05) 0%, transparent 45%),
+    radial-gradient(ellipse at 75% 75%, rgba(244,63,94,0.03) 0%, transparent 40%);
+  position: relative;
+}
+
+.cyber-aurora-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(56,189,248,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56,189,248,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+}
+
+.cyber-glass {
+  background: rgba(8, 15, 30, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(56, 189, 248, 0.12);
+  box-shadow: 0 0 30px rgba(34, 211, 238, 0.04);
+}
+
+.cyber-glass-strong {
+  background: rgba(5, 11, 22, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+}
+
+.cyber-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(56, 189, 248, 0.06) 25%,
+    rgba(56, 189, 248, 0.12) 50%,
+    rgba(56, 189, 248, 0.06) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s infinite;
+}
+
+.cyber-glow-cyan {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.15), 0 0 60px rgba(34, 211, 238, 0.05);
+}
+
+.cyber-glow-violet {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.15), 0 0 60px rgba(139, 92, 246, 0.05);
+}
+
+.cyber-glow-rose {
+  box-shadow: 0 0 20px rgba(244, 63, 94, 0.15), 0 0 60px rgba(244, 63, 94, 0.05);
+}
+
+.cyber-text-glow {
+  text-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+}
+
+.cyber-border-glow {
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.12), 0 0 15px rgba(34, 211, 238, 0.05);
+}
+
+.cyber-stat-icon-glow {
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+
+/* ========================================
+     Responsive helpers
+     ======================================== */
+
+@media (max-width: 640px) {
+  .cyber-aurora-bg::before {
+    background-size: 24px 24px;
+  }
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .tnx-aurora::before,
+  .tnx-aurora-orb,
+  .cyber-skeleton,
+  .artist-skeleton,
+  .artist-ring-animated,
+  .artist-card-motion,
+  .artist-card-motion * {
+    animation: none !important;
+  }
+  .cyber-skeleton {
+    background: none !important;
+  }
+  .artist-skeleton {
+    background: rgba(6, 182, 212, 0.08) !important;
+  }
+}
+
+/* ========================================
+   TimeWeatherDashboard — futuristic weather animations
+   ======================================== */
+
+@keyframes tunex-pulse {
+  0%, 100% { box-shadow: inset 0 0 0 1px rgba(34,211,238,0.20); }
+  50%      { box-shadow: inset 0 0 0 1px rgba(34,211,238,0.55); }
+}
+
+@keyframes tunex-float-cloud {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50%      { transform: translateX(8px) translateY(-2px); }
+}
+
+@keyframes tunex-rain {
+  0%   { background-position: 0 0; }
+  100% { background-position: 0 60px; }
+}
+
+@keyframes tunex-drizzle {
+  0%   { background-position: 0 0; }
+  100% { background-position: 0 40px; }
+}
+
+@keyframes tunex-snow {
+  0%   { background-position: 0 0; }
+  100% { background-position: 0 60px; }
+}
+
+@keyframes tunex-glow {
+  0%, 100% { filter: brightness(1); }
+  50%      { filter: brightness(1.15); }
+}
+
+@keyframes tunex-night {
+  0%, 100% { opacity: 0.7; }
+  50%      { opacity: 1; }
+}
+
+@keyframes tunex-fog {
+  0%, 100% { opacity: 0.6; }
+  50%      { opacity: 0.9; }
+}
+
+@keyframes tunex-lightning {
+  0%, 92%, 100% { background-color: transparent; }
+  93%, 95%      { background-color: rgba(252, 211, 77, 0.18); }
+  94%           { background-color: rgba(252, 211, 77, 0.32); }
+}
+
+.tunex-anim-clear::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 80% 20%, rgba(251,191,36,0.10), transparent 60%);
+  animation: tunex-glow 6s ease-in-out infinite;
+}
+
+.tunex-anim-cloud::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 25% 30%, rgba(148,163,184,0.10), transparent 55%),
+    radial-gradient(ellipse at 75% 60%, rgba(148,163,184,0.10), transparent 55%);
+  animation: tunex-float-cloud 14s ease-in-out infinite;
+}
+
+.tunex-anim-rain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(transparent 0%, transparent 90%, rgba(165,243,252,0.35) 95%, transparent 100%),
+    linear-gradient(120deg, transparent 0%, transparent 90%, rgba(165,243,252,0.25) 95%, transparent 100%);
+  background-size: 2px 18px, 2px 18px;
+  background-repeat: repeat;
+  animation: tunex-rain 0.9s linear infinite;
+  opacity: 0.55;
+}
+
+.tunex-anim-drizzle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(transparent 0%, transparent 92%, rgba(165,243,252,0.25) 96%, transparent 100%);
+  background-size: 1.5px 14px;
+  background-repeat: repeat;
+  animation: tunex-drizzle 1.4s linear infinite;
+  opacity: 0.45;
+}
+
+.tunex-anim-snow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255,255,255,0.6) 1px, transparent 1.2px);
+  background-size: 14px 14px;
+  animation: tunex-snow 6s linear infinite;
+  opacity: 0.5;
+}
+
+.tunex-anim-fog::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 30% 40%, rgba(203,213,225,0.18), transparent 55%),
+    radial-gradient(ellipse at 70% 60%, rgba(203,213,225,0.18), transparent 55%);
+  animation: tunex-fog 8s ease-in-out infinite;
+}
+
+.tunex-anim-night::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 70% 25%, rgba(165,180,252,0.18), transparent 55%);
+  animation: tunex-night 8s ease-in-out infinite;
+}
+
+.tunex-anim-thunder {
+  animation: tunex-lightning 5.5s ease-in-out infinite;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .tunex-anim-clear::before,
+  .tunex-anim-cloud::before,
+  .tunex-anim-rain::before,
+  .tunex-anim-drizzle::before,
+  .tunex-anim-snow::before,
+  .tunex-anim-fog::before,
+  .tunex-anim-night::before,
+  .tunex-anim-thunder {
+    animation: none !important;
+    background: none !important;
+  }
+  .tunex-dashboard [style*="animation"] {
+    animation: none !important;
+  }
+}
+
+/* TuneX Listening Party Animations */
+@keyframes float-up {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    transform: translateY(-20px) scale(1.15);
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-180px) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-float-up {
+  animation: float-up 3.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+/* ========================================
+   TuneX Real-Time Word-by-Word Karaoke
+   ======================================== */
+.karaoke-word-active {
+  --kw-p: 100%;
+  padding-top: 0.06em;
+  padding-bottom: 0.08em;
+  margin-top: -0.06em;
+  margin-bottom: -0.08em;
+  background-image: linear-gradient(
+    90deg,
+    #22d3ee 0%,
+    #e0f2fe calc(var(--kw-p) * 0.55),
+    #6366f1 var(--kw-p),
+    rgba(203, 213, 225, 0.58) calc(var(--kw-p) + 2%)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  will-change: transform, filter;
+}
+
+.karaoke-word-glow {
+  filter:
+    drop-shadow(0 0 12px rgba(34, 211, 238, 0.78))
+    drop-shadow(0 0 26px rgba(99, 102, 241, 0.5));
+}

@@ -1,0 +1,26 @@
+export const CUSTOM_THEME = {
+  pageBackground: "#080B16",
+  secondaryBackground: "#0D1224",
+  cardBackground: "#111A32",
+  surfaceColor: "#17213B",
+  primaryText: "#F8FAFC",
+  secondaryText: "#B8C4D9",
+  mutedText: "#8291AA",
+  accentColor: "#6366F1",
+  secondaryAccent: "#06B6D4",
+  buttonBackground: "#6366F1",
+  buttonText: "#F8FAFC",
+  borderColor: "#263451",
+  iconColor: "#06B6D4",
+  inputBackground: "#0D1224",
+  inputText: "#F8FAFC",
+  placeholderColor: "#8291AA",
+  activeColor: "#06B6D4",
+  hoverColor: "#6366F1",
+  playButtonColor: "#06B6D4",
+  progressColor: "#06B6D4",
+  badgeColor: "#6366F1",
+  overlayColor: "rgba(8, 11, 22, 0.85)",
+} as const;
+
+export type CustomTheme = typeof CUSTOM_THEME;

@@ -1,0 +1,719 @@
+{
+  "totalActiveArtistsAudited": 944,
+  "inScopeActiveArtists": 943,
+  "verifiedLinksAddedCount": 12,
+  "verifiedLinksAdded": [
+    {
+      "artist_id": "103867a3-093a-46b3-9feb-7447995a5579",
+      "artist_name": "Tupac Shakur",
+      "field": "youtube_url",
+      "old_value": null,
+      "new_value": "https://www.youtube.com/@2pac",
+      "timestamp": "2026-11-23T10:03:13.934Z"
+    },
+    {
+      "artist_id": "103867a3-093a-46b3-9feb-7447995a5579",
+      "artist_name": "Tupac Shakur",
+      "field": "facebook_url",
+      "old_value": null,
+      "new_value": "https://www.facebook.com/tupacshakur",
+      "timestamp": "2026-11-23T10:03:13.934Z"
+    },
+    {
+      "artist_id": "21f8c975-1c5c-4ef9-a62a-73a26e589b58",
+      "artist_name": "Daft Punk",
+      "field": "facebook_url",
+      "old_value": null,
+      "new_value": "https://www.facebook.com/daftpunk",
+      "timestamp": "2026-11-23T10:03:15.333Z"
+    },
+    {
+      "artist_id": "21f8c975-1c5c-4ef9-a62a-73a26e589b58",
+      "artist_name": "Daft Punk",
+      "field": "twitter_url",
+      "old_value": null,
+      "new_value": "https://x.com/daftpunk",
+      "timestamp": "2026-11-23T10:03:15.333Z"
+    },
+    {
+      "artist_id": "aa076076-37ed-4dc7-8fcf-b1fce291fd14",
+      "artist_name": "Lucky Ali",
+      "field": "twitter_url",
+      "old_value": null,
+      "new_value": "https://x.com/luckyali",
+      "timestamp": "2026-11-23T10:03:15.991Z"
+    },
+    {
+      "artist_id": "2dfa01e6-6926-45cd-bf12-5ab884e21ae1",
+      "artist_name": "Prateek Kuhad",
+      "field": "website_url",
+      "old_value": null,
+      "new_value": "https://www.prateekkuhad.com/",
+      "timestamp": "2026-11-23T10:03:16.681Z"
+    },
+    {
+      "artist_id": "58d9d210-198d-4cec-b41f-c95b47e527d0",
+      "artist_name": "KR$NA",
+      "field": "website_url",
+      "old_value": null,
+      "new_value": "https://realkrsna.com/",
+      "timestamp": "2026-11-23T10:03:17.347Z"
+    },
+    {
+      "artist_id": "fee70a6d-9ea6-4c1c-be61-47cc4d8073d1",
+      "artist_name": "Manoj Muntashir",
+      "field": "website_url",
+      "old_value": null,
+      "new_value": "https://manojmuntashir.com/",
+      "timestamp": "2026-11-23T10:03:18.177Z"
+    },
+    {
+      "artist_id": "2c4c6279-bf15-4068-86cf-9d11a10357f1",
+      "artist_name": "Sameer Anjaan",
+      "field": "youtube_url",
+      "old_value": null,
+      "new_value": "https://www.youtube.com/@sameeranjaan",
+      "timestamp": "2026-11-23T10:03:18.750Z"
+    },
+    {
+      "artist_id": "2c4c6279-bf15-4068-86cf-9d11a10357f1",
+      "artist_name": "Sameer Anjaan",
+      "field": "facebook_url",
+      "old_value": null,
+      "new_value": "https://www.facebook.com/lyricistsameeranjaan",
+      "timestamp": "2026-11-23T10:03:18.750Z"
+    },
+    {
+      "artist_id": "80243758-1cb0-43c1-b8d1-b3ac45d560e7",
+      "artist_name": "Sharda Sinha",
+      "field": "facebook_url",
+      "old_value": null,
+      "new_value": "https://www.facebook.com/biharkokila",
+      "timestamp": "2026-11-23T10:03:19.362Z"
+    },
+    {
+      "artist_id": "63d9fa6f-cf57-4020-82f6-c9b65d9d89b1",
+      "artist_name": "Sapna Awasthi",
+      "field": "instagram_url",
+      "old_value": null,
+      "new_value": "https://www.instagram.com/singer_sapna_awasthi/",
+      "timestamp": "2026-11-23T10:03:19.963Z"
+    }
+  ],
+  "duplicateLinksPreventedCount": 16,
+  "invalidLinksDetectedCount": 0,
+  "invalidUrls": [],
+  "platformWiseMissingCounts": {
+    "instagram_url": 7,
+    "youtube_url": 5,
+    "facebook_url": 12,
+    "twitter_url": 14,
+    "website_url": 15
+  },
+  "totalArtistsWithMissingFields": 20,
+  "artistWiseMissingReport": [
+    {
+      "id": "6c56f923-7f28-4ff4-b6fd-7de09140bf23",
+      "name": "Rito Riba",
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "420cd9a2-8f63-4b89-b299-0b77f8eeecdb",
+      "name": "Mohammed Aziz",
+      "missingFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "4a49a5f7-e699-46b2-8372-1c1727eda2b9",
+      "name": "Manhar Udhas",
+      "missingFields": [
+        "youtube_url",
+        "twitter_url"
+      ]
+    },
+    {
+      "id": "343331a6-5303-425b-a2d2-4d572e787344",
+      "name": "Nitin Mukesh",
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "3b220f63-94dc-446d-a275-f0a70c6d4789",
+      "name": "Poornima",
+      "missingFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "50f1270f-418b-4d0f-8299-e4692a530c96",
+      "name": "Talwiinder",
+      "missingFields": [
+        "facebook_url"
+      ]
+    },
+    {
+      "id": "a08cac8d-9e9f-4dde-bd31-11de6c0ae86c",
+      "name": "Vinod Rathod",
+      "missingFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url"
+      ]
+    },
+    {
+      "id": "85e0e678-3e72-4486-9061-3e7bbb10f425",
+      "name": "Laxmikant-Pyarelal",
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "68845696-622d-4cd3-b085-30b9e540e4b3",
+      "name": "S. D. Burman",
+      "missingFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "9c69d601-2aa2-478f-92b1-30d8b6aeca05",
+      "name": "Anand-Milind",
+      "missingFields": [
+        "instagram_url",
+        "youtube_url",
+        "twitter_url"
+      ]
+    },
+    {
+      "id": "cfffc735-ffea-4ff7-96e5-7c0d5f13e22c",
+      "name": "Jaspinder Narula",
+      "missingFields": [
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "80243758-1cb0-43c1-b8d1-b3ac45d560e7",
+      "name": "Sharda Sinha",
+      "missingFields": [
+        "website_url"
+      ]
+    },
+    {
+      "id": "06550522-1c1b-4ad9-b223-b65de762bceb",
+      "name": "Tanishk Bagchi",
+      "missingFields": [
+        "website_url"
+      ]
+    },
+    {
+      "id": "253c0455-cc36-4396-ad83-e91981b1a0f6",
+      "name": "Suresh Wadkar",
+      "missingFields": [
+        "website_url"
+      ]
+    },
+    {
+      "id": "63d9fa6f-cf57-4020-82f6-c9b65d9d89b1",
+      "name": "Sapna Awasthi",
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "350dcfc6-a185-411d-a705-61232436dc15",
+      "name": "Mohammed Rafi",
+      "missingFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url"
+      ]
+    },
+    {
+      "id": "ecd34a5e-dba2-4ce3-9737-870873d809b9",
+      "name": "Sajid-Wajid",
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "9d2c6550-8f1a-4086-b9ed-d16f4ff5695c",
+      "name": "Nadeem-Shravan",
+      "missingFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ]
+    },
+    {
+      "id": "4f937d55-7bd4-4a83-8678-7daf04754e59",
+      "name": "Falguni Pathak",
+      "missingFields": [
+        "website_url"
+      ]
+    },
+    {
+      "id": "b6d3eb1f-e14f-456c-86c6-44da121922db",
+      "name": "AP Dhillon",
+      "missingFields": [
+        "website_url"
+      ]
+    }
+  ],
+  "fieldsIntentionallyLeftBlank": [
+    {
+      "name": "Rito Riba",
+      "blankFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Mohammed Aziz",
+      "blankFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Manhar Udhas",
+      "blankFields": [
+        "youtube_url",
+        "twitter_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Nitin Mukesh",
+      "blankFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Poornima",
+      "blankFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Talwiinder",
+      "blankFields": [
+        "facebook_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Vinod Rathod",
+      "blankFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Laxmikant-Pyarelal",
+      "blankFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "S. D. Burman",
+      "blankFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Anand-Milind",
+      "blankFields": [
+        "instagram_url",
+        "youtube_url",
+        "twitter_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Jaspinder Narula",
+      "blankFields": [
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Sharda Sinha",
+      "blankFields": [
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Tanishk Bagchi",
+      "blankFields": [
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Suresh Wadkar",
+      "blankFields": [
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Sapna Awasthi",
+      "blankFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Mohammed Rafi",
+      "blankFields": [
+        "instagram_url",
+        "youtube_url",
+        "facebook_url",
+        "twitter_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Sajid-Wajid",
+      "blankFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Nadeem-Shravan",
+      "blankFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "Falguni Pathak",
+      "blankFields": [
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    },
+    {
+      "name": "AP Dhillon",
+      "blankFields": [
+        "website_url"
+      ],
+      "reason": "No official, verified artist-controlled account exists; placeholder and guessed links rejected per rules."
+    }
+  ],
+  "duplicatesAcrossArtists": [
+    {
+      "normUrl": "facebook.com/wolfalicemusic",
+      "occurrences": [
+        {
+          "id": "7adc71ce-90e3-448e-b69b-86661efe488a",
+          "name": "Ellie Rowsell",
+          "field": "facebook_url"
+        },
+        {
+          "id": "dcd7701d-0a13-461b-a060-5551aca0d9f2",
+          "name": "Wolf Alice",
+          "field": "facebook_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "wolfalice.co.uk",
+      "occurrences": [
+        {
+          "id": "7adc71ce-90e3-448e-b69b-86661efe488a",
+          "name": "Ellie Rowsell",
+          "field": "website_url"
+        },
+        {
+          "id": "dcd7701d-0a13-461b-a060-5551aca0d9f2",
+          "name": "Wolf Alice",
+          "field": "website_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "instagram.com/ipritamofficial",
+      "occurrences": [
+        {
+          "id": "37230851-f249-44d0-8b4e-99729f2101d7",
+          "name": "Pritam Chakraborty",
+          "field": "instagram_url"
+        },
+        {
+          "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+          "name": "Pritam",
+          "field": "instagram_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "facebook.com/Pritam",
+      "occurrences": [
+        {
+          "id": "37230851-f249-44d0-8b4e-99729f2101d7",
+          "name": "Pritam Chakraborty",
+          "field": "facebook_url"
+        },
+        {
+          "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+          "name": "Pritam",
+          "field": "facebook_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "x.com/ipritamofficial",
+      "occurrences": [
+        {
+          "id": "37230851-f249-44d0-8b4e-99729f2101d7",
+          "name": "Pritam Chakraborty",
+          "field": "twitter_url"
+        },
+        {
+          "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+          "name": "Pritam",
+          "field": "twitter_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "facebook.com/florenceandthemachine",
+      "occurrences": [
+        {
+          "id": "f5be4215-b2a2-4a2e-b71d-91c6f2b4f6fa",
+          "name": "Florence Welch",
+          "field": "facebook_url"
+        },
+        {
+          "id": "87f7f6a3-f0be-469b-83cb-1051bf5972c3",
+          "name": "Florence + The Machine",
+          "field": "facebook_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "x.com/florencemachine",
+      "occurrences": [
+        {
+          "id": "f5be4215-b2a2-4a2e-b71d-91c6f2b4f6fa",
+          "name": "Florence Welch",
+          "field": "twitter_url"
+        },
+        {
+          "id": "87f7f6a3-f0be-469b-83cb-1051bf5972c3",
+          "name": "Florence + The Machine",
+          "field": "twitter_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "florenceandthemachine.net",
+      "occurrences": [
+        {
+          "id": "f5be4215-b2a2-4a2e-b71d-91c6f2b4f6fa",
+          "name": "Florence Welch",
+          "field": "website_url"
+        },
+        {
+          "id": "87f7f6a3-f0be-469b-83cb-1051bf5972c3",
+          "name": "Florence + The Machine",
+          "field": "website_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "instagram.com/jayz",
+      "occurrences": [
+        {
+          "id": "d5ba014b-8fcb-4b8c-bf34-d048baba87cc",
+          "name": "Jay-Z",
+          "field": "instagram_url"
+        },
+        {
+          "id": "1d8b4e90-f460-4f1a-a230-80ca4f862fb8",
+          "name": "JAŸ-Z",
+          "field": "instagram_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "youtube.com/@jayzslifeandtimes",
+      "occurrences": [
+        {
+          "id": "d5ba014b-8fcb-4b8c-bf34-d048baba87cc",
+          "name": "Jay-Z",
+          "field": "youtube_url"
+        },
+        {
+          "id": "1d8b4e90-f460-4f1a-a230-80ca4f862fb8",
+          "name": "JAŸ-Z",
+          "field": "youtube_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "facebook.com/JAYZ",
+      "occurrences": [
+        {
+          "id": "d5ba014b-8fcb-4b8c-bf34-d048baba87cc",
+          "name": "Jay-Z",
+          "field": "facebook_url"
+        },
+        {
+          "id": "1d8b4e90-f460-4f1a-a230-80ca4f862fb8",
+          "name": "JAŸ-Z",
+          "field": "facebook_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "jay-z.com",
+      "occurrences": [
+        {
+          "id": "d5ba014b-8fcb-4b8c-bf34-d048baba87cc",
+          "name": "Jay-Z",
+          "field": "website_url"
+        },
+        {
+          "id": "1d8b4e90-f460-4f1a-a230-80ca4f862fb8",
+          "name": "JAŸ-Z",
+          "field": "website_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "instagram.com/celinedion",
+      "occurrences": [
+        {
+          "id": "ff004ddd-d8fe-4855-86a2-3e54ddd7f6c1",
+          "name": "Céline Dion",
+          "field": "instagram_url"
+        },
+        {
+          "id": "4ca84f30-72bd-4719-9a92-d96e7e5cffa2",
+          "name": "Celine Dion",
+          "field": "instagram_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "facebook.com/celinedion",
+      "occurrences": [
+        {
+          "id": "ff004ddd-d8fe-4855-86a2-3e54ddd7f6c1",
+          "name": "Céline Dion",
+          "field": "facebook_url"
+        },
+        {
+          "id": "4ca84f30-72bd-4719-9a92-d96e7e5cffa2",
+          "name": "Celine Dion",
+          "field": "facebook_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "x.com/celinedion",
+      "occurrences": [
+        {
+          "id": "ff004ddd-d8fe-4855-86a2-3e54ddd7f6c1",
+          "name": "Céline Dion",
+          "field": "twitter_url"
+        },
+        {
+          "id": "4ca84f30-72bd-4719-9a92-d96e7e5cffa2",
+          "name": "Celine Dion",
+          "field": "twitter_url"
+        }
+      ]
+    },
+    {
+      "normUrl": "celinedion.com",
+      "occurrences": [
+        {
+          "id": "ff004ddd-d8fe-4855-86a2-3e54ddd7f6c1",
+          "name": "Céline Dion",
+          "field": "website_url"
+        },
+        {
+          "id": "4ca84f30-72bd-4719-9a92-d96e7e5cffa2",
+          "name": "Celine Dion",
+          "field": "website_url"
+        }
+      ]
+    }
+  ],
+  "excludedArtistsReport": [
+    {
+      "id": "70622708-9a9b-4e82-b10a-f1bfbf2d53cd",
+      "name": "King",
+      "instagram_url": null,
+      "youtube_url": null,
+      "facebook_url": null,
+      "twitter_url": null,
+      "website_url": null,
+      "updated_at": "2026-11-23T06:31:00.882536+00:00"
+    }
+  ],
+  "existingValidLinksPreserved": true
+}

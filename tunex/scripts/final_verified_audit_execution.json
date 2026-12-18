@@ -1,0 +1,783 @@
+{
+  "totalArtistsChecked": 33,
+  "totalFieldsPopulated": 353,
+  "maxPossibleFields": 396,
+  "uniqueCloudinaryImages": 96,
+  "imageDuplicatesFound": 0,
+  "brokenImagesFound": 0,
+  "duplicateArtistRecords": 0,
+  "nonTargetArtistsUntouched": 949,
+  "artistDetails": [
+    {
+      "id": "6c69cac8-3a52-42a6-aaf3-f731081a67a0",
+      "name": "Akasa Singh",
+      "slug": "akasa-singh",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "website_url"
+      ],
+      "completedCount": 11,
+      "missingCount": 1,
+      "status": "Completed"
+    },
+    {
+      "id": "38698a6a-fe10-48c6-886d-aad0ef123073",
+      "name": "Kushagra Thakur",
+      "slug": "kushagra-thakur",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 10,
+      "missingCount": 2,
+      "status": "Completed"
+    },
+    {
+      "id": "88ff0f9d-7f8b-4f9b-ba64-2bc4db8fb6bb",
+      "name": "Maahi Mukherjee",
+      "slug": "maahi-mukherjee",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 9,
+      "missingCount": 3,
+      "status": "Completed"
+    },
+    {
+      "id": "2d7067f3-9922-4cf0-871e-48b75f329c0c",
+      "name": "Tanya Kakkar",
+      "slug": "tanya-kakkar",
+      "completedFields": [],
+      "missingFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "completedCount": 0,
+      "missingCount": 12,
+      "status": "Intentionally Blank (Unverified Artist Identity per Rule 2.7)"
+    },
+    {
+      "id": "28ddae6f-2762-4891-bfff-7d16ec9e43ae",
+      "name": "Jelly Roll",
+      "slug": "jelly-roll",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "67528424-3553-4d64-867b-55321cdc7f20",
+      "name": "Hansika Pareek",
+      "slug": "hansika-pareek",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 9,
+      "missingCount": 3,
+      "status": "Completed"
+    },
+    {
+      "id": "4f415fa1-a0f5-4ec1-b6b0-d11d57b172a0",
+      "name": "Mitraz",
+      "slug": "mitraz",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 9,
+      "missingCount": 3,
+      "status": "Completed"
+    },
+    {
+      "id": "0bbb8f78-ff32-4094-816e-d414217f5579",
+      "name": "Payal Dev",
+      "slug": "payal-dev",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "3e47a13b-303e-458c-aa2d-21c58167596e",
+      "name": "Ritviz",
+      "slug": "ritviz",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "954b38ff-d281-438c-adec-5390624f2afc",
+      "name": "Sultana Nooran",
+      "slug": "sultana-nooran",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres"
+      ],
+      "missingFields": [
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "completedCount": 6,
+      "missingCount": 6,
+      "status": "Completed"
+    },
+    {
+      "id": "77802c4b-5081-4b54-a03b-ee5e45f4f1a1",
+      "name": "Varun Jain",
+      "slug": "varun-jain",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 9,
+      "missingCount": 3,
+      "status": "Completed"
+    },
+    {
+      "id": "aee96ec0-080f-4530-84c2-05f73ec76488",
+      "name": "Yasser Desai",
+      "slug": "yasser-desai",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "website_url"
+      ],
+      "completedCount": 11,
+      "missingCount": 1,
+      "status": "Completed"
+    },
+    {
+      "id": "9779988b-5075-4fa2-968e-4e14423b1b16",
+      "name": "Latto",
+      "slug": "latto",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "656fddcf-2954-4fac-9590-180e38dcf4a4",
+      "name": "Sleep Token",
+      "slug": "sleep-token",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "b442504a-50ed-4f4b-a158-0186c52925b1",
+      "name": "Tems",
+      "slug": "tems",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "e6e16498-ef0f-46c7-b7ad-cbd742e72d06",
+      "name": "Sujatha Mohan",
+      "slug": "sujatha-mohan",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "57279334-a960-43ef-9928-117eb98ca837",
+      "name": "Aditya Rikhari",
+      "slug": "aditya-rikhari",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "twitter_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "website_url"
+      ],
+      "completedCount": 10,
+      "missingCount": 2,
+      "status": "Completed"
+    },
+    {
+      "id": "6269c4fd-d55f-4cbc-b078-1ceceaadd921",
+      "name": "Faheem Abdullah",
+      "slug": "faheem-abdullah",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url"
+      ],
+      "completedCount": 10,
+      "missingCount": 2,
+      "status": "Completed"
+    },
+    {
+      "id": "c61943f0-a321-4441-af93-d86cbe5ecf1e",
+      "name": "Ronkini Gupta",
+      "slug": "ronkini-gupta",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "b7014fdb-d85f-48c5-9a00-d1e6f4e8cca2",
+      "name": "Enrique Iglesias",
+      "slug": "enrique-iglesias",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "672e9b04-39ff-4d3d-991b-44fef282815c",
+      "name": "Aditya G Nair",
+      "slug": "aditya-g-nair",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url",
+        "website_url"
+      ],
+      "completedCount": 9,
+      "missingCount": 3,
+      "status": "Completed"
+    },
+    {
+      "id": "65fe0a37-9622-4308-9d54-3de17baf1cd1",
+      "name": "Noor Chahal",
+      "slug": "noor-chahal",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [
+        "facebook_url",
+        "twitter_url"
+      ],
+      "completedCount": 10,
+      "missingCount": 2,
+      "status": "Completed"
+    },
+    {
+      "id": "7474786e-ed56-49ef-a935-dd0ff8a5cccb",
+      "name": "Bring Me The Horizon",
+      "slug": "bring-me-the-horizon",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "2d2b88e8-e790-4e2b-8b94-fabf0443de3c",
+      "name": "Dave",
+      "slug": "dave",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "9ce2b669-0a76-42c2-882b-4e8af75b98ef",
+      "name": "Pharrell Williams",
+      "slug": "pharrell-williams",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "3d8e1bb7-e972-46cb-aa8a-a02bcf37a4ab",
+      "name": "Pierce The Veil",
+      "slug": "pierce-the-veil",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "228cfc61-cbe3-4259-9d5c-7acf3b41cf08",
+      "name": "Ricky Martin",
+      "slug": "ricky-martin",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "a1b2d59e-f29e-48eb-984d-f3356fbc92da",
+      "name": "Stormzy",
+      "slug": "stormzy",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "643cf348-1387-4e45-95aa-bf9ac7d4a675",
+      "name": "The Kid LAROI",
+      "slug": "the-kid-laroi",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "fa5a72c5-c0ff-4dfb-ae75-fcee9a5375ba",
+      "name": "Chinmayi Sripada",
+      "slug": "chinmayi-sripada",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "b3042c25-5c5c-42c8-a720-1b32a383c537",
+      "name": "K.S. Chithra",
+      "slug": "ks-chithra",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "b8b728c9-8731-4539-be60-572233ebf830",
+      "name": "Shweta Mohan",
+      "slug": "shweta-mohan",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    },
+    {
+      "id": "d0e87e1d-2e58-4ccf-ae6b-30bc63f1c095",
+      "name": "Zaeden",
+      "slug": "zaeden",
+      "completedFields": [
+        "photo_url",
+        "banner_url",
+        "cover_image_url",
+        "bio",
+        "country",
+        "genres",
+        "instagram_url",
+        "facebook_url",
+        "twitter_url",
+        "youtube_url",
+        "website_url",
+        "threads_url"
+      ],
+      "missingFields": [],
+      "completedCount": 12,
+      "missingCount": 0,
+      "status": "Completed"
+    }
+  ]
+}

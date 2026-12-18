@@ -1,0 +1,1615 @@
+[
+  {
+    "id": "346dfdda-9a66-4d4d-93e7-6fd3de6afc8f",
+    "name": "Sukhwinder Singh",
+    "slug": "sukhwinder-singh",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url"
+    ],
+    "record": {
+      "id": "346dfdda-9a66-4d4d-93e7-6fd3de6afc8f",
+      "name": "Sukhwinder Singh",
+      "slug": "sukhwinder-singh",
+      "photo_public_id": "tunex/artists/sukhwinder-singh/profile",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792177857/tunex/artists/sukhwinder-singh/profile.jpg",
+      "banner_public_id": "tunex/artists/sukhwinder-singh/banner",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792177857/tunex/artists/sukhwinder-singh/banner.jpg",
+      "cover_image_public_id": "tunex/artists/sukhwinder-singh/cover",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792178009/tunex/artists/sukhwinder-singh/cover.jpg"
+    },
+    "auditNotes": [
+      "Linked photo_public_id to verified existing Cloudinary profile: tunex/artists/sukhwinder-singh/profile"
+    ]
+  },
+  {
+    "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+    "name": "Pritam",
+    "slug": "pritam",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url"
+    ],
+    "record": {
+      "id": "d7ff3923-dd8a-446d-a43a-755e68e7c930",
+      "name": "Pritam",
+      "slug": "pritam",
+      "photo_public_id": "tunex/artists/pritam/profile",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792177857/tunex/artists/pritam/profile.jpg",
+      "banner_public_id": "tunex/artists/pritam/pritam-live-commons",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1600,h_600,g_auto/v1794653193/tunex/artists/pritam/tunex/artists/pritam/pritam-live-commons.jpg",
+      "cover_image_public_id": "tunex/artists/pritam/pritam-live-commons",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1000,h_1400,g_auto/v1794653193/tunex/artists/pritam/tunex/artists/pritam/pritam-live-commons.jpg"
+    },
+    "auditNotes": [
+      "Linked photo_public_id to verified existing Cloudinary profile: tunex/artists/pritam/profile"
+    ]
+  },
+  {
+    "id": "7e5cf21a-ad12-4950-9177-e4960ba3931d",
+    "name": "Sudhir Yaduvanshi",
+    "slug": "sudhir-yaduvanshi-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "7e5cf21a-ad12-4950-9177-e4960ba3931d",
+      "name": "Sudhir Yaduvanshi",
+      "slug": "sudhir-yaduvanshi-1",
+      "photo_public_id": "tunex/artists/sudhir-yaduvanshi-1/profile/dtrcbzahf7e3kbxcwfhp",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277775/tunex/artists/sudhir-yaduvanshi-1/profile/dtrcbzahf7e3kbxcwfhp.jpg",
+      "banner_public_id": "tunex/artists/sudhir-yaduvanshi-1/banner-source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1800,h_600,q_auto,f_auto/v1794218134/tunex/artists/sudhir-yaduvanshi-1/banner-source.jpg",
+      "cover_image_public_id": "tunex/artists/sudhir-yaduvanshi-1/cover/idsi2xakdswzd94ek8hk",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278052/tunex/artists/sudhir-yaduvanshi-1/cover/idsi2xakdswzd94ek8hk.webp"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/sudhir-yaduvanshi-1/profile/dtrcbzahf7e3kbxcwfhp",
+      "Migrated cover to Cloudinary: tunex/artists/sudhir-yaduvanshi-1/cover/idsi2xakdswzd94ek8hk"
+    ]
+  },
+  {
+    "id": "46c4bd95-5449-4b1b-8a00-a743bfa4d4c1",
+    "name": "Alisha Chinai",
+    "slug": "alisha-chinai",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "46c4bd95-5449-4b1b-8a00-a743bfa4d4c1",
+      "name": "Alisha Chinai",
+      "slug": "alisha-chinai",
+      "photo_public_id": "tunex/artists/alisha-chinai/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbc93e04eb49c822f0079d455",
+      "banner_public_id": "tunex/artists/alisha-chinai/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794637280/tunex/artists/alisha-chinai/source.jpg",
+      "cover_image_public_id": "tunex/artists/alisha-chinai/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794637280/tunex/artists/alisha-chinai/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/alisha-chinai/source"
+    ]
+  },
+  {
+    "id": "ce1cb193-1d4d-4e38-af78-fc72a2d92635",
+    "name": "Vaishali Mhade",
+    "slug": "vaishali-mhade",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "ce1cb193-1d4d-4e38-af78-fc72a2d92635",
+      "name": "Vaishali Mhade",
+      "slug": "vaishali-mhade",
+      "photo_public_id": "tunex/artists/vaishali-mhade/source",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273326e7b86837d8cf74388a818",
+      "banner_public_id": "tunex/artists/vaishali-mhade/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760101/tunex/artists/vaishali-mhade/source.jpg",
+      "cover_image_public_id": "tunex/artists/vaishali-mhade/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760101/tunex/artists/vaishali-mhade/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/vaishali-mhade/source"
+    ]
+  },
+  {
+    "id": "df5676d9-3c49-447f-a699-6f05e06e967f",
+    "name": "Amaal Mallik",
+    "slug": "amaal-mallik",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "df5676d9-3c49-447f-a699-6f05e06e967f",
+      "name": "Amaal Mallik",
+      "slug": "amaal-mallik",
+      "photo_public_id": "tunex/artists/amaal-mallik/profile/jjs4yswl26rfprnapyzp",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277981/tunex/artists/amaal-mallik/profile/jjs4yswl26rfprnapyzp.jpg",
+      "banner_public_id": "tunex/artists/amaal-mallik/banner/p5k6q58quwwrismixhlc",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278023/tunex/artists/amaal-mallik/banner/p5k6q58quwwrismixhlc.jpg",
+      "cover_image_public_id": "tunex/artists/amaal-mallik/cover/rollp5fmv7oa0c1elkmj",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278053/tunex/artists/amaal-mallik/cover/rollp5fmv7oa0c1elkmj.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/amaal-mallik/profile/jjs4yswl26rfprnapyzp",
+      "Migrated banner to Cloudinary: tunex/artists/amaal-mallik/banner/p5k6q58quwwrismixhlc",
+      "Migrated cover to Cloudinary: tunex/artists/amaal-mallik/cover/rollp5fmv7oa0c1elkmj"
+    ]
+  },
+  {
+    "id": "0fc4c338-94aa-4523-9d5f-42c8dc42e8ac",
+    "name": "Roxen",
+    "slug": "roxen",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "0fc4c338-94aa-4523-9d5f-42c8dc42e8ac",
+      "name": "Roxen",
+      "slug": "roxen",
+      "photo_public_id": "tunex/artists/roxen/profile/hvvnrsgnhehxvb43xn1s",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277983/tunex/artists/roxen/profile/hvvnrsgnhehxvb43xn1s.png",
+      "banner_public_id": "tunex/artists/roxen/banner/sxb0pst9uignvh2lkzxl",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278027/tunex/artists/roxen/banner/sxb0pst9uignvh2lkzxl.jpg",
+      "cover_image_public_id": "tunex/artists/roxen/cover/eoq9h7gelhprgwesorew",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278056/tunex/artists/roxen/cover/eoq9h7gelhprgwesorew.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/roxen/profile/hvvnrsgnhehxvb43xn1s",
+      "Migrated banner to Cloudinary: tunex/artists/roxen/banner/sxb0pst9uignvh2lkzxl",
+      "Migrated cover to Cloudinary: tunex/artists/roxen/cover/eoq9h7gelhprgwesorew"
+    ]
+  },
+  {
+    "id": "c44ec73d-3fd5-4a9a-adf7-e960d173fc5e",
+    "name": "Charlie Puth",
+    "slug": "charlie-puth",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url"
+    ],
+    "record": {
+      "id": "c44ec73d-3fd5-4a9a-adf7-e960d173fc5e",
+      "name": "Charlie Puth",
+      "slug": "charlie-puth",
+      "photo_public_id": "tunex/artists/charlie-puth/profile/ju6uvks4aiu41dgxsvmm",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277984/tunex/artists/charlie-puth/profile/ju6uvks4aiu41dgxsvmm.jpg",
+      "banner_public_id": "tunex/artists/charlie-puth/banner/u2jjqikgrw6mhaovputu",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278028/tunex/artists/charlie-puth/banner/u2jjqikgrw6mhaovputu.jpg",
+      "cover_image_public_id": null,
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Charlie_Puth.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/charlie-puth/profile/ju6uvks4aiu41dgxsvmm",
+      "Migrated banner to Cloudinary: tunex/artists/charlie-puth/banner/u2jjqikgrw6mhaovputu",
+      "FAILED cover migration: Cloudinary upload failed: File size too large. Got 34303998. Maximum is 10485760."
+    ]
+  },
+  {
+    "id": "c1a18c20-d938-4c1e-b3f7-0ae31f0be84b",
+    "name": "Roshan",
+    "slug": "roshan-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "c1a18c20-d938-4c1e-b3f7-0ae31f0be84b",
+      "name": "Roshan",
+      "slug": "roshan-1",
+      "photo_public_id": "tunex/artists/roshan-1/profile/sp5nzfyexw3juhfnbxld",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277985/tunex/artists/roshan-1/profile/sp5nzfyexw3juhfnbxld.jpg",
+      "banner_public_id": "tunex/artists/roshan-1/banner/n5siplupeqxvrnsioihm",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278029/tunex/artists/roshan-1/banner/n5siplupeqxvrnsioihm.jpg",
+      "cover_image_public_id": "tunex/artists/roshan-1/cover/wyusgyyzgf9omwsu3o6y",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278089/tunex/artists/roshan-1/cover/wyusgyyzgf9omwsu3o6y.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/roshan-1/profile/sp5nzfyexw3juhfnbxld",
+      "Migrated banner to Cloudinary: tunex/artists/roshan-1/banner/n5siplupeqxvrnsioihm",
+      "Migrated cover to Cloudinary: tunex/artists/roshan-1/cover/wyusgyyzgf9omwsu3o6y"
+    ]
+  },
+  {
+    "id": "f260734d-2a6a-4eed-a80e-b6bb0ced8f78",
+    "name": "Asha Bhosle",
+    "slug": "asha-bhosle",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "f260734d-2a6a-4eed-a80e-b6bb0ced8f78",
+      "name": "Asha Bhosle",
+      "slug": "asha-bhosle",
+      "photo_public_id": "tunex/artists/asha-bhosle/profile/uvkp6hmiqxjyl8fpeb4k",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277990/tunex/artists/asha-bhosle/profile/uvkp6hmiqxjyl8fpeb4k.jpg",
+      "banner_public_id": "tunex/artists/asha-bhosle/banner/cpqq7tw7kgt59h9095rs",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278032/tunex/artists/asha-bhosle/banner/cpqq7tw7kgt59h9095rs.jpg",
+      "cover_image_public_id": "tunex/artists/asha-bhosle/cover/djglvspla78ds8zusbjy",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278091/tunex/artists/asha-bhosle/cover/djglvspla78ds8zusbjy.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/asha-bhosle/profile/uvkp6hmiqxjyl8fpeb4k",
+      "Migrated banner to Cloudinary: tunex/artists/asha-bhosle/banner/cpqq7tw7kgt59h9095rs",
+      "Migrated cover to Cloudinary: tunex/artists/asha-bhosle/cover/djglvspla78ds8zusbjy"
+    ]
+  },
+  {
+    "id": "0ed01934-0c25-423d-9f4d-6ce9ab94f5ea",
+    "name": "Sayeed Quadri",
+    "slug": "sayeed-quadri",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "0ed01934-0c25-423d-9f4d-6ce9ab94f5ea",
+      "name": "Sayeed Quadri",
+      "slug": "sayeed-quadri",
+      "photo_public_id": "tunex/artists/sayeed-quadri/profile/u5ywm8vyj9wvd3pn2w2x",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277992/tunex/artists/sayeed-quadri/profile/u5ywm8vyj9wvd3pn2w2x.jpg",
+      "banner_public_id": "tunex/artists/sayeed_quadri/sayeed_quadri_banner",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1794750178/tunex/artists/sayeed_quadri/sayeed_quadri_banner.jpg",
+      "cover_image_public_id": "tunex/artists/sayeed-quadri/cover/i845mzgclrtnjdilgpw5",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278093/tunex/artists/sayeed-quadri/cover/i845mzgclrtnjdilgpw5.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/sayeed-quadri/profile/u5ywm8vyj9wvd3pn2w2x",
+      "Migrated cover to Cloudinary: tunex/artists/sayeed-quadri/cover/i845mzgclrtnjdilgpw5"
+    ]
+  },
+  {
+    "id": "2fde2e48-b701-4037-af21-0dd978964810",
+    "name": "Gulzar",
+    "slug": "gulzar",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "2fde2e48-b701-4037-af21-0dd978964810",
+      "name": "Gulzar",
+      "slug": "gulzar",
+      "photo_public_id": "tunex/artists/gulzar/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb27444a2555c1538c36d54c61",
+      "banner_public_id": "tunex/artists/gulzar/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794649944/tunex/artists/gulzar/source.jpg",
+      "cover_image_public_id": "tunex/artists/gulzar/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794649944/tunex/artists/gulzar/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/gulzar/source"
+    ]
+  },
+  {
+    "id": "bff23a19-ee03-43a6-b606-71455b08abbd",
+    "name": "Anirudh Ravichander",
+    "slug": "anirudh-ravichander",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "bff23a19-ee03-43a6-b606-71455b08abbd",
+      "name": "Anirudh Ravichander",
+      "slug": "anirudh-ravichander",
+      "photo_public_id": "tunex/artists/anirudh-ravichander/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb0f0be2054fe9594026a6b843",
+      "banner_public_id": "tunex/artists/anirudh-ravichander/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794637285/tunex/artists/anirudh-ravichander/source.jpg",
+      "cover_image_public_id": "tunex/artists/anirudh-ravichander/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794637285/tunex/artists/anirudh-ravichander/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/anirudh-ravichander/source"
+    ]
+  },
+  {
+    "id": "3a466314-097c-4c4a-9087-6bc34c5676b4",
+    "name": "Bappi Lahiri",
+    "slug": "bappi-lahiri",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "3a466314-097c-4c4a-9087-6bc34c5676b4",
+      "name": "Bappi Lahiri",
+      "slug": "bappi-lahiri",
+      "photo_public_id": "tunex/artists/bappi-lahiri/profile/jm9mdhxbdjgilwo8arnj",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277995/tunex/artists/bappi-lahiri/profile/jm9mdhxbdjgilwo8arnj.png",
+      "banner_public_id": "tunex/artists/bappi-lahiri/banner/vivudpdpjhna0tkn9rix",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278039/tunex/artists/bappi-lahiri/banner/vivudpdpjhna0tkn9rix.jpg",
+      "cover_image_public_id": "tunex/artists/bappi-lahiri/cover/qmhwiwme5gzeeo7ootuq",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278095/tunex/artists/bappi-lahiri/cover/qmhwiwme5gzeeo7ootuq.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/bappi-lahiri/profile/jm9mdhxbdjgilwo8arnj",
+      "Migrated banner to Cloudinary: tunex/artists/bappi-lahiri/banner/vivudpdpjhna0tkn9rix",
+      "Migrated cover to Cloudinary: tunex/artists/bappi-lahiri/cover/qmhwiwme5gzeeo7ootuq"
+    ]
+  },
+  {
+    "id": "83eb665e-1d53-473d-be81-e1784236eb06",
+    "name": "Akhil Sachdeva",
+    "slug": "akhil-sachdeva",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "83eb665e-1d53-473d-be81-e1784236eb06",
+      "name": "Akhil Sachdeva",
+      "slug": "akhil-sachdeva",
+      "photo_public_id": "tunex/artists/akhil-sachdeva/profile/ojlstaumx6dhzraxmu9s",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277996/tunex/artists/akhil-sachdeva/profile/ojlstaumx6dhzraxmu9s.jpg",
+      "banner_public_id": "tunex/artists/akhil_sachdeva/akhil_sachdeva_banner",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1794750169/tunex/artists/akhil_sachdeva/akhil_sachdeva_banner.jpg",
+      "cover_image_public_id": "tunex/artists/akhil-sachdeva/cover/t4yelbtxymtkhkkvff6o",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278096/tunex/artists/akhil-sachdeva/cover/t4yelbtxymtkhkkvff6o.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/akhil-sachdeva/profile/ojlstaumx6dhzraxmu9s",
+      "Migrated cover to Cloudinary: tunex/artists/akhil-sachdeva/cover/t4yelbtxymtkhkkvff6o"
+    ]
+  },
+  {
+    "id": "5aabf274-5af4-494f-b9ba-702b20f79c73",
+    "name": "Diljit Dosanjh",
+    "slug": "diljit-dosanjh-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "5aabf274-5af4-494f-b9ba-702b20f79c73",
+      "name": "Diljit Dosanjh",
+      "slug": "diljit-dosanjh-1",
+      "photo_public_id": "tunex/artists/diljit-dosanjh-1/profile/g1fdpk6agwshqeg7xj7x",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277997/tunex/artists/diljit-dosanjh-1/profile/g1fdpk6agwshqeg7xj7x.webp",
+      "banner_public_id": "tunex/artists/diljit-dosanjh-1/banner-source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1800,h_600,q_auto,f_auto/v1794218101/tunex/artists/diljit-dosanjh-1/banner-source.jpg",
+      "cover_image_public_id": "tunex/artists/diljit-dosanjh-1/cover/yppkqb1kqvgx9qipxrei",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278097/tunex/artists/diljit-dosanjh-1/cover/yppkqb1kqvgx9qipxrei.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/diljit-dosanjh-1/profile/g1fdpk6agwshqeg7xj7x",
+      "Migrated cover to Cloudinary: tunex/artists/diljit-dosanjh-1/cover/yppkqb1kqvgx9qipxrei"
+    ]
+  },
+  {
+    "id": "5c1e6018-b36d-4518-a630-2b481404737f",
+    "name": "Jubin Nautiyal",
+    "slug": "jubin-nautiyal",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "5c1e6018-b36d-4518-a630-2b481404737f",
+      "name": "Jubin Nautiyal",
+      "slug": "jubin-nautiyal",
+      "photo_public_id": "tunex/artists/jubin-nautiyal/profile/gwxjloewjdgaa2juadd5",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795277999/tunex/artists/jubin-nautiyal/profile/gwxjloewjdgaa2juadd5.jpg",
+      "banner_public_id": "tunex/artists/jubin-nautiyal/banner/afbobhurhprkbcy3rgxp",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278040/tunex/artists/jubin-nautiyal/banner/afbobhurhprkbcy3rgxp.webp",
+      "cover_image_public_id": "tunex/artists/jubin-nautiyal/cover/gxmiscstaxc9z5v8f473",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278098/tunex/artists/jubin-nautiyal/cover/gxmiscstaxc9z5v8f473.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/jubin-nautiyal/profile/gwxjloewjdgaa2juadd5",
+      "Migrated banner to Cloudinary: tunex/artists/jubin-nautiyal/banner/afbobhurhprkbcy3rgxp",
+      "Migrated cover to Cloudinary: tunex/artists/jubin-nautiyal/cover/gxmiscstaxc9z5v8f473"
+    ]
+  },
+  {
+    "id": "d120a703-bad9-4399-ada6-41b2f272b44b",
+    "name": "Reble",
+    "slug": "reble",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "d120a703-bad9-4399-ada6-41b2f272b44b",
+      "name": "Reble",
+      "slug": "reble",
+      "photo_public_id": "tunex/artists/reble/profile/oqqh9b7h09rimn63qysq",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278000/tunex/artists/reble/profile/oqqh9b7h09rimn63qysq.jpg",
+      "banner_public_id": "tunex/artists/reble/reble_banner",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1794750183/tunex/artists/reble/reble_banner.jpg",
+      "cover_image_public_id": "tunex/artists/reble/cover/abw46ew8nrlh0giehqzy",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278100/tunex/artists/reble/cover/abw46ew8nrlh0giehqzy.png"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/reble/profile/oqqh9b7h09rimn63qysq",
+      "Migrated cover to Cloudinary: tunex/artists/reble/cover/abw46ew8nrlh0giehqzy"
+    ]
+  },
+  {
+    "id": "0d72b3c0-9dc7-4d72-8f8d-ceb434e04dc7",
+    "name": "Anu Malik",
+    "slug": "anu-malik",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "0d72b3c0-9dc7-4d72-8f8d-ceb434e04dc7",
+      "name": "Anu Malik",
+      "slug": "anu-malik",
+      "photo_public_id": "tunex/artists/anu-malik/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebd7e0f6a3b721c781859ce6bc",
+      "banner_public_id": "tunex/artists/anu-malik/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794583468/tunex/artists/anu-malik/source.jpg",
+      "cover_image_public_id": "tunex/artists/anu-malik/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794583468/tunex/artists/anu-malik/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/anu-malik/source"
+    ]
+  },
+  {
+    "id": "c72c15a5-c967-4010-ba1b-29f22e47826b",
+    "name": "Sooraj Cherukat",
+    "slug": "hanumankind-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "c72c15a5-c967-4010-ba1b-29f22e47826b",
+      "name": "Sooraj Cherukat",
+      "slug": "hanumankind-1",
+      "photo_public_id": "tunex/artists/hanumankind-1/profile/c5sg354suokfwh8xyxlr",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278001/tunex/artists/hanumankind-1/profile/c5sg354suokfwh8xyxlr.jpg",
+      "banner_public_id": "tunex/artists/hanumankind-1/banner-source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1800,h_600,q_auto,f_auto/v1794218128/tunex/artists/hanumankind-1/banner-source.jpg",
+      "cover_image_public_id": "tunex/artists/hanumankind-1/cover/cs0lqlgzexpcidabuo0z",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278101/tunex/artists/hanumankind-1/cover/cs0lqlgzexpcidabuo0z.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/hanumankind-1/profile/c5sg354suokfwh8xyxlr",
+      "Migrated cover to Cloudinary: tunex/artists/hanumankind-1/cover/cs0lqlgzexpcidabuo0z"
+    ]
+  },
+  {
+    "id": "f9d1d558-f213-44a2-8200-2cc1d4ecb445",
+    "name": "Cleo Sol",
+    "slug": "cleo-sol",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "f9d1d558-f213-44a2-8200-2cc1d4ecb445",
+      "name": "Cleo Sol",
+      "slug": "cleo-sol",
+      "photo_public_id": "tunex/artists/cleo-sol/profile/ne40p6phjrixuz9dk3bb",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278003/tunex/artists/cleo-sol/profile/ne40p6phjrixuz9dk3bb.jpg",
+      "banner_public_id": "tunex/artists/cleo-sol/banner/ace0i64q6iromukp8dio",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278041/tunex/artists/cleo-sol/banner/ace0i64q6iromukp8dio.jpg",
+      "cover_image_public_id": "tunex/artists/cleo-sol/cover/w7ijjkkfcwfntisl1ldu",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278102/tunex/artists/cleo-sol/cover/w7ijjkkfcwfntisl1ldu.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/cleo-sol/profile/ne40p6phjrixuz9dk3bb",
+      "Migrated banner to Cloudinary: tunex/artists/cleo-sol/banner/ace0i64q6iromukp8dio",
+      "Migrated cover to Cloudinary: tunex/artists/cleo-sol/cover/w7ijjkkfcwfntisl1ldu"
+    ]
+  },
+  {
+    "id": "6652624b-e9f3-42b1-8b22-af0c7fa313c9",
+    "name": "Simran Choudhary",
+    "slug": "simran-choudhary-1-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "6652624b-e9f3-42b1-8b22-af0c7fa313c9",
+      "name": "Simran Choudhary",
+      "slug": "simran-choudhary-1-1",
+      "photo_public_id": "tunex/artists/simran-choudhary-1-1/profile/p47ydz1aw85hptiuxo1o",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278004/tunex/artists/simran-choudhary-1-1/profile/p47ydz1aw85hptiuxo1o.jpg",
+      "banner_public_id": "tunex/artists/simran-choudhary-1-1/banner-source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1800,h_600,q_auto,f_auto/v1794218120/tunex/artists/simran-choudhary-1-1/banner-source.jpg",
+      "cover_image_public_id": "tunex/artists/simran-choudhary-1-1/cover/fickkxequsyb4j45wvyn",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278103/tunex/artists/simran-choudhary-1-1/cover/fickkxequsyb4j45wvyn.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/simran-choudhary-1-1/profile/p47ydz1aw85hptiuxo1o",
+      "Migrated cover to Cloudinary: tunex/artists/simran-choudhary-1-1/cover/fickkxequsyb4j45wvyn"
+    ]
+  },
+  {
+    "id": "80d7b108-f336-4ecb-a3ac-7dcdfae78e92",
+    "name": "Rekha Bhardwaj",
+    "slug": "rekha-bhardwaj",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "80d7b108-f336-4ecb-a3ac-7dcdfae78e92",
+      "name": "Rekha Bhardwaj",
+      "slug": "rekha-bhardwaj",
+      "photo_public_id": "tunex/artists/rekha-bhardwaj/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1bdf1e607a65442ffbe3b7f6",
+      "banner_public_id": "tunex/artists/rekha-bhardwaj/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,h_600,w_1600/f_auto/q_auto/v1794760090/tunex/artists/rekha-bhardwaj/source.jpg",
+      "cover_image_public_id": "tunex/artists/rekha-bhardwaj/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,h_1400,w_1000/f_auto/q_auto/v1794760090/tunex/artists/rekha-bhardwaj/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/rekha-bhardwaj/source"
+    ]
+  },
+  {
+    "id": "fc602b24-de53-443c-ac67-6df0ea967c8f",
+    "name": "Mustafa Zahid",
+    "slug": "mustafa-zahid-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "fc602b24-de53-443c-ac67-6df0ea967c8f",
+      "name": "Mustafa Zahid",
+      "slug": "mustafa-zahid-1",
+      "photo_public_id": "tunex/artists/mustafa-zahid-1/profile/yx0p71xzs0t58sdecpzm",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278005/tunex/artists/mustafa-zahid-1/profile/yx0p71xzs0t58sdecpzm.avif",
+      "banner_public_id": "tunex/artists/mustafa-zahid-1/banner/fpoecgy7cj2wrmlwxode",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278042/tunex/artists/mustafa-zahid-1/banner/fpoecgy7cj2wrmlwxode.jpg",
+      "cover_image_public_id": "tunex/artists/mustafa-zahid-1/cover/cuefu5tvdwud9fyfbfgc",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278104/tunex/artists/mustafa-zahid-1/cover/cuefu5tvdwud9fyfbfgc.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/mustafa-zahid-1/profile/yx0p71xzs0t58sdecpzm",
+      "Migrated banner to Cloudinary: tunex/artists/mustafa-zahid-1/banner/fpoecgy7cj2wrmlwxode",
+      "Migrated cover to Cloudinary: tunex/artists/mustafa-zahid-1/cover/cuefu5tvdwud9fyfbfgc"
+    ]
+  },
+  {
+    "id": "65531090-76c5-480d-afbb-a74d2bae23cb",
+    "name": "Sabrina Carpenter",
+    "slug": "sabrina-carpenter",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "65531090-76c5-480d-afbb-a74d2bae23cb",
+      "name": "Sabrina Carpenter",
+      "slug": "sabrina-carpenter",
+      "photo_public_id": "tunex/artists/sabrina-carpenter/profile/c9b0w80cik8art6fhpf5",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278006/tunex/artists/sabrina-carpenter/profile/c9b0w80cik8art6fhpf5.jpg",
+      "banner_public_id": "tunex/artists/sabrina-carpenter/banner/ji67wwujquaxxnarjels",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278043/tunex/artists/sabrina-carpenter/banner/ji67wwujquaxxnarjels.jpg",
+      "cover_image_public_id": "tunex/artists/sabrina-carpenter/cover/wd7lezvhbgne36oumprm",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278108/tunex/artists/sabrina-carpenter/cover/wd7lezvhbgne36oumprm.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/sabrina-carpenter/profile/c9b0w80cik8art6fhpf5",
+      "Migrated banner to Cloudinary: tunex/artists/sabrina-carpenter/banner/ji67wwujquaxxnarjels",
+      "Migrated cover to Cloudinary: tunex/artists/sabrina-carpenter/cover/wd7lezvhbgne36oumprm"
+    ]
+  },
+  {
+    "id": "0d67dc0e-2fb7-48cf-a68e-04f69467e3db",
+    "name": "Anuradha Sriram",
+    "slug": "anuradha-sriram",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "0d67dc0e-2fb7-48cf-a68e-04f69467e3db",
+      "name": "Anuradha Sriram",
+      "slug": "anuradha-sriram",
+      "photo_public_id": "tunex/artists/anuradha-sriram/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb38b24892ba1c9fbdb1a5e050",
+      "banner_public_id": "tunex/artists/anuradha-sriram/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794647322/tunex/artists/anuradha-sriram/source.jpg",
+      "cover_image_public_id": "tunex/artists/anuradha-sriram/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794647322/tunex/artists/anuradha-sriram/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/anuradha-sriram/source"
+    ]
+  },
+  {
+    "id": "0602b242-949f-4371-bc90-bb4ac35e427d",
+    "name": "Aditi Singh Sharma",
+    "slug": "aditi-singh-sharma",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "0602b242-949f-4371-bc90-bb4ac35e427d",
+      "name": "Aditi Singh Sharma",
+      "slug": "aditi-singh-sharma",
+      "photo_public_id": "tunex/artists/aditi-singh-sharma/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb5c1b3c0b37cd79f91ad1f0e8",
+      "banner_public_id": "tunex/artists/aditi-singh-sharma/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794637337/tunex/artists/aditi-singh-sharma/source.jpg",
+      "cover_image_public_id": "tunex/artists/aditi-singh-sharma/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794637337/tunex/artists/aditi-singh-sharma/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/aditi-singh-sharma/source"
+    ]
+  },
+  {
+    "id": "3cfda435-9bd4-42bc-9312-254911cdc298",
+    "name": "Arko",
+    "slug": "arko",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url"
+    ],
+    "record": {
+      "id": "3cfda435-9bd4-42bc-9312-254911cdc298",
+      "name": "Arko",
+      "slug": "arko",
+      "photo_public_id": "tunex/artists/arko/profile/sccpund6yjxqlnytwhsk",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278007/tunex/artists/arko/profile/sccpund6yjxqlnytwhsk.jpg",
+      "banner_public_id": "tunex/artists/arko/arko-mukherjee-kolkata-book-fair-2020",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1600,h_600,g_auto/v1794653850/tunex/artists/arko/tunex/artists/arko/arko-mukherjee-kolkata-book-fair-2020.jpg",
+      "cover_image_public_id": "tunex/artists/arko/arko-mukherjee-kolkata-book-fair-2020",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1000,h_1400,g_auto/v1794653850/tunex/artists/arko/tunex/artists/arko/arko-mukherjee-kolkata-book-fair-2020.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/arko/profile/sccpund6yjxqlnytwhsk"
+    ]
+  },
+  {
+    "id": "0916a677-797b-459e-bd44-53caa0bf49a9",
+    "name": "A. R. Rahman",
+    "slug": "a-r-rahman",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "0916a677-797b-459e-bd44-53caa0bf49a9",
+      "name": "A. R. Rahman",
+      "slug": "a-r-rahman",
+      "photo_public_id": "tunex/artists/a-r-rahman/profile/daqbt6fq60mnshar75fz",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278008/tunex/artists/a-r-rahman/profile/daqbt6fq60mnshar75fz.jpg",
+      "banner_public_id": "tunex/artists/a-r-rahman/banner/govdtartfi1r5jnlkx3z",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278044/tunex/artists/a-r-rahman/banner/govdtartfi1r5jnlkx3z.jpg",
+      "cover_image_public_id": "tunex/artists/a-r-rahman/cover/nemrhznt7qbiraicvh8l",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278109/tunex/artists/a-r-rahman/cover/nemrhznt7qbiraicvh8l.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/a-r-rahman/profile/daqbt6fq60mnshar75fz",
+      "Migrated banner to Cloudinary: tunex/artists/a-r-rahman/banner/govdtartfi1r5jnlkx3z",
+      "Migrated cover to Cloudinary: tunex/artists/a-r-rahman/cover/nemrhznt7qbiraicvh8l"
+    ]
+  },
+  {
+    "id": "a76173a5-60d4-491f-af4f-fac719a8f907",
+    "name": "PSY",
+    "slug": "psy",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "a76173a5-60d4-491f-af4f-fac719a8f907",
+      "name": "PSY",
+      "slug": "psy",
+      "photo_public_id": "tunex/artists/psy/profile/qmfudlpymjp3qnkpt4vo",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278009/tunex/artists/psy/profile/qmfudlpymjp3qnkpt4vo.jpg",
+      "banner_public_id": "tunex/artists/psy/banner/fymnctysq3onmxgc2d6o",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278045/tunex/artists/psy/banner/fymnctysq3onmxgc2d6o.jpg",
+      "cover_image_public_id": "tunex/artists/psy/cover/itmh5qvj9k5obqt03xnh",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278111/tunex/artists/psy/cover/itmh5qvj9k5obqt03xnh.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/psy/profile/qmfudlpymjp3qnkpt4vo",
+      "Migrated banner to Cloudinary: tunex/artists/psy/banner/fymnctysq3onmxgc2d6o",
+      "Migrated cover to Cloudinary: tunex/artists/psy/cover/itmh5qvj9k5obqt03xnh"
+    ]
+  },
+  {
+    "id": "1b598f61-99e7-449f-84a1-ad6bcc77d1e6",
+    "name": "Hariharan",
+    "slug": "hariharan",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "1b598f61-99e7-449f-84a1-ad6bcc77d1e6",
+      "name": "Hariharan",
+      "slug": "hariharan",
+      "photo_public_id": "tunex/artists/hariharan/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9042ffa2a66773410eca8870",
+      "banner_public_id": "tunex/artists/hariharan/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794647315/tunex/artists/hariharan/source.jpg",
+      "cover_image_public_id": "tunex/artists/hariharan/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794647315/tunex/artists/hariharan/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/hariharan/source"
+    ]
+  },
+  {
+    "id": "5d599aed-2d76-4b2e-94b5-d9c8ab40e306",
+    "name": "Ajay-Atul",
+    "slug": "ajay-atul",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "5d599aed-2d76-4b2e-94b5-d9c8ab40e306",
+      "name": "Ajay-Atul",
+      "slug": "ajay-atul",
+      "photo_public_id": "tunex/artists/ajay-atul/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb155a680a466ced2ee6679e54",
+      "banner_public_id": "tunex/artists/ajay-atul/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794583462/tunex/artists/ajay-atul/source.jpg",
+      "cover_image_public_id": "tunex/artists/ajay-atul/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794583462/tunex/artists/ajay-atul/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/ajay-atul/source"
+    ]
+  },
+  {
+    "id": "23651d12-7364-4b8f-a6e5-4870bcc908fe",
+    "name": "G. V. Prakash Kumar",
+    "slug": "g-v-prakash-kumar",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "23651d12-7364-4b8f-a6e5-4870bcc908fe",
+      "name": "G. V. Prakash Kumar",
+      "slug": "g-v-prakash-kumar",
+      "photo_public_id": "tunex/artists/g-v-prakash-kumar/source",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273a6cffe9ab2c141b0a874d3c3",
+      "banner_public_id": "tunex/artists/g-v-prakash-kumar/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794642722/tunex/artists/g-v-prakash-kumar/source.webp",
+      "cover_image_public_id": "tunex/artists/g-v-prakash-kumar/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794642722/tunex/artists/g-v-prakash-kumar/source.webp"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/g-v-prakash-kumar/source"
+    ]
+  },
+  {
+    "id": "50506028-f96a-4f0c-bc7c-1c7df417b994",
+    "name": "Anup Jalota",
+    "slug": "anup-jalota",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "50506028-f96a-4f0c-bc7c-1c7df417b994",
+      "name": "Anup Jalota",
+      "slug": "anup-jalota",
+      "photo_public_id": "tunex/artists/anup-jalota/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebdf7cfea3737b7e9f7f23c92d",
+      "banner_public_id": "tunex/artists/anup-jalota/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646101/tunex/artists/anup-jalota/source.jpg",
+      "cover_image_public_id": "tunex/artists/anup-jalota/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646101/tunex/artists/anup-jalota/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/anup-jalota/source"
+    ]
+  },
+  {
+    "id": "cccd922d-9ff5-4418-8a7d-6541db5d2a86",
+    "name": "Shahid Mallya",
+    "slug": "shahid-mallya",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "cccd922d-9ff5-4418-8a7d-6541db5d2a86",
+      "name": "Shahid Mallya",
+      "slug": "shahid-mallya",
+      "photo_public_id": "tunex/artists/shahid-mallya/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb3bbba311625692991491eaf9",
+      "banner_public_id": "tunex/artists/shahid-mallya/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760096/tunex/artists/shahid-mallya/source.jpg",
+      "cover_image_public_id": "tunex/artists/shahid-mallya/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760096/tunex/artists/shahid-mallya/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/shahid-mallya/source"
+    ]
+  },
+  {
+    "id": "bf442e52-cf31-4bd6-b173-383b126bf4fe",
+    "name": "Mukesh",
+    "slug": "mukesh",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "bf442e52-cf31-4bd6-b173-383b126bf4fe",
+      "name": "Mukesh",
+      "slug": "mukesh",
+      "photo_public_id": "tunex/artists/mukesh/source",
+      "photo_url": "https://i.scdn.co/image/ab67616d0000b273bddd56f20467643e36ac62bc",
+      "banner_public_id": "tunex/artists/mukesh/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794650000/tunex/artists/mukesh/source.jpg",
+      "cover_image_public_id": "tunex/artists/mukesh/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794650000/tunex/artists/mukesh/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/mukesh/source"
+    ]
+  },
+  {
+    "id": "5477ce71-df92-43f8-994d-0bd9b2a0285e",
+    "name": "Abhijeet Sawant",
+    "slug": "abhijeet-sawant",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "5477ce71-df92-43f8-994d-0bd9b2a0285e",
+      "name": "Abhijeet Sawant",
+      "slug": "abhijeet-sawant",
+      "photo_public_id": "tunex/artists/abhijeet-sawant/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb1f092de94fdeb80bd3f8c1da",
+      "banner_public_id": "tunex/artists/abhijeet-sawant/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794636656/tunex/artists/abhijeet-sawant/source.jpg",
+      "cover_image_public_id": "tunex/artists/abhijeet-sawant/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794636656/tunex/artists/abhijeet-sawant/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/abhijeet-sawant/source"
+    ]
+  },
+  {
+    "id": "8aab20a9-f7e6-496e-b59b-f09a6724f1d4",
+    "name": "Shakira",
+    "slug": "shakira",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "8aab20a9-f7e6-496e-b59b-f09a6724f1d4",
+      "name": "Shakira",
+      "slug": "shakira",
+      "photo_public_id": "tunex/artists/shakira/profile/z7zendrjjmhqru7rdc7e",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278010/tunex/artists/shakira/profile/z7zendrjjmhqru7rdc7e.jpg",
+      "banner_public_id": "tunex/artists/shakira/banner/gll1h3c0ctuxkl3pzvsd",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278046/tunex/artists/shakira/banner/gll1h3c0ctuxkl3pzvsd.jpg",
+      "cover_image_public_id": "tunex/artists/shakira/cover/elqicktquwncqw9s0yux",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278121/tunex/artists/shakira/cover/elqicktquwncqw9s0yux.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/shakira/profile/z7zendrjjmhqru7rdc7e",
+      "Migrated banner to Cloudinary: tunex/artists/shakira/banner/gll1h3c0ctuxkl3pzvsd",
+      "Migrated cover to Cloudinary: tunex/artists/shakira/cover/elqicktquwncqw9s0yux"
+    ]
+  },
+  {
+    "id": "d41083d5-3e71-4482-aea7-2a5be639fa62",
+    "name": "K. J. Yesudas",
+    "slug": "k-j-yesudas",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "d41083d5-3e71-4482-aea7-2a5be639fa62",
+      "name": "K. J. Yesudas",
+      "slug": "k-j-yesudas",
+      "photo_public_id": "tunex/artists/k-j-yesudas/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebdd746a334ae236bb7a95c1d5",
+      "banner_public_id": "tunex/artists/k-j-yesudas/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646500/tunex/artists/k-j-yesudas/source.jpg",
+      "cover_image_public_id": "tunex/artists/k-j-yesudas/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646500/tunex/artists/k-j-yesudas/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/k-j-yesudas/source"
+    ]
+  },
+  {
+    "id": "e887469c-51fd-4d63-af4e-29fd0fbf3e9d",
+    "name": "Daler Mehndi",
+    "slug": "daler-mehndi",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "e887469c-51fd-4d63-af4e-29fd0fbf3e9d",
+      "name": "Daler Mehndi",
+      "slug": "daler-mehndi",
+      "photo_public_id": "tunex/artists/daler-mehndi/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb3c149a557a0d5202b000f706",
+      "banner_public_id": "tunex/artists/daler-mehndi/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794640656/tunex/artists/daler-mehndi/source.jpg",
+      "cover_image_public_id": "tunex/artists/daler-mehndi/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794640656/tunex/artists/daler-mehndi/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/daler-mehndi/source"
+    ]
+  },
+  {
+    "id": "1e174e95-987b-4362-ba63-782a8ceb411c",
+    "name": "Jagjit Singh",
+    "slug": "jagjit-singh",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "1e174e95-987b-4362-ba63-782a8ceb411c",
+      "name": "Jagjit Singh",
+      "slug": "jagjit-singh",
+      "photo_public_id": "tunex/artists/jagjit-singh/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9f40751f0a9ed5b0dca44fc3",
+      "banner_public_id": "tunex/artists/jagjit-singh/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794649600/tunex/artists/jagjit-singh/source.jpg",
+      "cover_image_public_id": "tunex/artists/jagjit-singh/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794649600/tunex/artists/jagjit-singh/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/jagjit-singh/source"
+    ]
+  },
+  {
+    "id": "26bf9242-8f5f-4e51-8d5d-3adf703feb6d",
+    "name": "Bhupinder Singh",
+    "slug": "bhupinder-singh",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "26bf9242-8f5f-4e51-8d5d-3adf703feb6d",
+      "name": "Bhupinder Singh",
+      "slug": "bhupinder-singh",
+      "photo_public_id": "tunex/artists/bhupinder-singh/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb571b94f23a73eddac5b0bb5e",
+      "banner_public_id": "tunex/artists/bhupinder-singh/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646205/tunex/artists/bhupinder-singh/source.jpg",
+      "cover_image_public_id": "tunex/artists/bhupinder-singh/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646205/tunex/artists/bhupinder-singh/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/bhupinder-singh/source"
+    ]
+  },
+  {
+    "id": "31e6c2ce-5879-4fcf-99f4-287d998fcb3f",
+    "name": "Abhay Jodhpurkar",
+    "slug": "abhay-jodhpurkar",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "31e6c2ce-5879-4fcf-99f4-287d998fcb3f",
+      "name": "Abhay Jodhpurkar",
+      "slug": "abhay-jodhpurkar",
+      "photo_public_id": "tunex/artists/abhay-jodhpurkar/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb50cf9bfd15f72bff0832d797",
+      "banner_public_id": "tunex/artists/abhay-jodhpurkar/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794637274/tunex/artists/abhay-jodhpurkar/source.jpg",
+      "cover_image_public_id": "tunex/artists/abhay-jodhpurkar/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794637274/tunex/artists/abhay-jodhpurkar/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/abhay-jodhpurkar/source"
+    ]
+  },
+  {
+    "id": "918df4de-c0d9-4848-9341-8889dd77f7d4",
+    "name": "Kumar Sanu",
+    "slug": "kumar-sanu",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "918df4de-c0d9-4848-9341-8889dd77f7d4",
+      "name": "Kumar Sanu",
+      "slug": "kumar-sanu",
+      "photo_public_id": "tunex/artists/kumar-sanu/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebc7d2a4212ee745b2c72298e0",
+      "banner_public_id": "tunex/artists/kumar-sanu/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794649615/tunex/artists/kumar-sanu/source.jpg",
+      "cover_image_public_id": "tunex/artists/kumar-sanu/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794649615/tunex/artists/kumar-sanu/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/kumar-sanu/source"
+    ]
+  },
+  {
+    "id": "d42d1e57-84cd-49a3-bb07-63f072d7f83a",
+    "name": "Mohammed Irfan",
+    "slug": "mohammed-irfan",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "d42d1e57-84cd-49a3-bb07-63f072d7f83a",
+      "name": "Mohammed Irfan",
+      "slug": "mohammed-irfan",
+      "photo_public_id": "tunex/artists/mohammed-irfan/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebb074074cf866ba3b3ebc09a6",
+      "banner_public_id": "tunex/artists/mohammed-irfan/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760079/tunex/artists/mohammed-irfan/source.jpg",
+      "cover_image_public_id": "tunex/artists/mohammed-irfan/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760079/tunex/artists/mohammed-irfan/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/mohammed-irfan/source"
+    ]
+  },
+  {
+    "id": "48dd9f71-580f-47c7-bbf3-010da31dd4b6",
+    "name": "Sreerama Chandra",
+    "slug": "sreerama-chandra",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url"
+    ],
+    "record": {
+      "id": "48dd9f71-580f-47c7-bbf3-010da31dd4b6",
+      "name": "Sreerama Chandra",
+      "slug": "sreerama-chandra",
+      "photo_public_id": "tunex/artists/sreerama-chandra/profile/ydtuliuyuhirlk3crocu",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278011/tunex/artists/sreerama-chandra/profile/ydtuliuyuhirlk3crocu.jpg",
+      "banner_public_id": "tunex/artists/sreerama-chandra/banner/aellv08f7ohzy1oikaao",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278046/tunex/artists/sreerama-chandra/banner/aellv08f7ohzy1oikaao.jpg",
+      "cover_image_public_id": "tunex/artists/sreerama-chandra/commons-public-domain-source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,h_1400,w_1000/f_auto/q_auto/v1794761936/tunex/artists/sreerama-chandra/commons-public-domain-source.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/sreerama-chandra/profile/ydtuliuyuhirlk3crocu",
+      "Migrated banner to Cloudinary: tunex/artists/sreerama-chandra/banner/aellv08f7ohzy1oikaao"
+    ]
+  },
+  {
+    "id": "a707327f-2823-43bd-8b1f-170d77514eb8",
+    "name": "Arjun Kanungo",
+    "slug": "arjun-kanungo",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "a707327f-2823-43bd-8b1f-170d77514eb8",
+      "name": "Arjun Kanungo",
+      "slug": "arjun-kanungo",
+      "photo_public_id": "tunex/artists/arjun-kanungo/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb13506b71cee57bdcbb15db68",
+      "banner_public_id": "tunex/artists/arjun-kanungo/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760045/tunex/artists/arjun-kanungo/source.jpg",
+      "cover_image_public_id": "tunex/artists/arjun-kanungo/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760045/tunex/artists/arjun-kanungo/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/arjun-kanungo/source"
+    ]
+  },
+  {
+    "id": "16554a6e-5c7a-4232-9572-22888f2a1e89",
+    "name": "Debojit Saha",
+    "slug": "debojit-saha",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "16554a6e-5c7a-4232-9572-22888f2a1e89",
+      "name": "Debojit Saha",
+      "slug": "debojit-saha",
+      "photo_public_id": "tunex/artists/debojit-saha/profile/jrzrq6gthbso0qjdkdvk",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278012/tunex/artists/debojit-saha/profile/jrzrq6gthbso0qjdkdvk.jpg",
+      "banner_public_id": "tunex/artists/debojit-saha/banner/y5ddp6wjcklzf7bkae0p",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278047/tunex/artists/debojit-saha/banner/y5ddp6wjcklzf7bkae0p.jpg",
+      "cover_image_public_id": "tunex/artists/debojit-saha/cover/ltnztmv0btmfrphzm9y2",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278122/tunex/artists/debojit-saha/cover/ltnztmv0btmfrphzm9y2.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/debojit-saha/profile/jrzrq6gthbso0qjdkdvk",
+      "Migrated banner to Cloudinary: tunex/artists/debojit-saha/banner/y5ddp6wjcklzf7bkae0p",
+      "Migrated cover to Cloudinary: tunex/artists/debojit-saha/cover/ltnztmv0btmfrphzm9y2"
+    ]
+  },
+  {
+    "id": "72bcd8c6-f4e0-4c44-ad46-153b556425aa",
+    "name": "Craig Armstrong",
+    "slug": "craig-armstrong",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "72bcd8c6-f4e0-4c44-ad46-153b556425aa",
+      "name": "Craig Armstrong",
+      "slug": "craig-armstrong",
+      "photo_public_id": "tunex/artists/craig-armstrong/profile/maeqtjccrswdulyrm7fk",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278013/tunex/artists/craig-armstrong/profile/maeqtjccrswdulyrm7fk.webp",
+      "banner_public_id": "tunex/artists/craig-armstrong/banner/f6gaefobkjeammzbbb0f",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278048/tunex/artists/craig-armstrong/banner/f6gaefobkjeammzbbb0f.jpg",
+      "cover_image_public_id": "tunex/artists/craig-armstrong/cover/bzjh4bkvcvh16ycd4oa4",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278123/tunex/artists/craig-armstrong/cover/bzjh4bkvcvh16ycd4oa4.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/craig-armstrong/profile/maeqtjccrswdulyrm7fk",
+      "Migrated banner to Cloudinary: tunex/artists/craig-armstrong/banner/f6gaefobkjeammzbbb0f",
+      "Migrated cover to Cloudinary: tunex/artists/craig-armstrong/cover/bzjh4bkvcvh16ycd4oa4"
+    ]
+  },
+  {
+    "id": "5ad07691-6f6c-4f67-b7cd-34e9353de515",
+    "name": "Ila Arun",
+    "slug": "ila-arun",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "5ad07691-6f6c-4f67-b7cd-34e9353de515",
+      "name": "Ila Arun",
+      "slug": "ila-arun",
+      "photo_public_id": "tunex/artists/ila-arun/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebe260075aacc6fa8bd8d1cb1e",
+      "banner_public_id": "tunex/artists/ila-arun/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,h_600,w_1600/f_auto/q_auto/v1794760057/tunex/artists/ila-arun/source.jpg",
+      "cover_image_public_id": "tunex/artists/ila-arun/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,h_1400,w_1000/f_auto/q_auto/v1794760057/tunex/artists/ila-arun/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/ila-arun/source"
+    ]
+  },
+  {
+    "id": "a082320d-58c4-4926-a709-f5a8672e596a",
+    "name": "Haricharan",
+    "slug": "haricharan",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "a082320d-58c4-4926-a709-f5a8672e596a",
+      "name": "Haricharan",
+      "slug": "haricharan",
+      "photo_public_id": "tunex/artists/haricharan/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb9df963aed00f56cf34a7d7a8",
+      "banner_public_id": "tunex/artists/haricharan/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646095/tunex/artists/haricharan/source.jpg",
+      "cover_image_public_id": "tunex/artists/haricharan/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646095/tunex/artists/haricharan/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/haricharan/source"
+    ]
+  },
+  {
+    "id": "d4666023-8f4f-4623-808a-d56b7d2f166f",
+    "name": "Kavita Seth",
+    "slug": "kavita-seth",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "d4666023-8f4f-4623-808a-d56b7d2f166f",
+      "name": "Kavita Seth",
+      "slug": "kavita-seth",
+      "photo_public_id": "tunex/artists/kavita-seth/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbe2182ee50e1ddccbd7c2c92",
+      "banner_public_id": "tunex/artists/kavita-seth/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760068/tunex/artists/kavita-seth/source.jpg",
+      "cover_image_public_id": "tunex/artists/kavita-seth/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760068/tunex/artists/kavita-seth/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/kavita-seth/source"
+    ]
+  },
+  {
+    "id": "e664f492-5519-433c-8790-d9ce2c0e7f8e",
+    "name": "Javed Bashir",
+    "slug": "javed-bashir",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "e664f492-5519-433c-8790-d9ce2c0e7f8e",
+      "name": "Javed Bashir",
+      "slug": "javed-bashir",
+      "photo_public_id": "tunex/artists/javed-bashir/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebf26b48d9bd1e735b83bf9d13",
+      "banner_public_id": "tunex/artists/javed-bashir/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760146/tunex/artists/javed-bashir/source.jpg",
+      "cover_image_public_id": "tunex/artists/javed-bashir/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760146/tunex/artists/javed-bashir/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/javed-bashir/source"
+    ]
+  },
+  {
+    "id": "a11b0cd5-d83d-41c4-bb8e-d53bc62689d1",
+    "name": "Mithoon",
+    "slug": "mithoon",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "a11b0cd5-d83d-41c4-bb8e-d53bc62689d1",
+      "name": "Mithoon",
+      "slug": "mithoon",
+      "photo_public_id": "tunex/artists/mithoon/profile/jjrm15suumupzq7bxuqy",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278014/tunex/artists/mithoon/profile/jjrm15suumupzq7bxuqy.jpg",
+      "banner_public_id": "tunex/artists/mithoon/banner/mdkdfgo5no50vteaxwtj",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278049/tunex/artists/mithoon/banner/mdkdfgo5no50vteaxwtj.jpg",
+      "cover_image_public_id": "tunex/artists/mithoon/cover/twc830yppvjalna72she",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278125/tunex/artists/mithoon/cover/twc830yppvjalna72she.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/mithoon/profile/jjrm15suumupzq7bxuqy",
+      "Migrated banner to Cloudinary: tunex/artists/mithoon/banner/mdkdfgo5no50vteaxwtj",
+      "Migrated cover to Cloudinary: tunex/artists/mithoon/cover/twc830yppvjalna72she"
+    ]
+  },
+  {
+    "id": "c88ea586-6d7c-42a9-b96d-bf8bd3438c48",
+    "name": "Mahalakshmi Iyer",
+    "slug": "mahalakshmi-iyer",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "c88ea586-6d7c-42a9-b96d-bf8bd3438c48",
+      "name": "Mahalakshmi Iyer",
+      "slug": "mahalakshmi-iyer",
+      "photo_public_id": "tunex/artists/mahalakshmi-iyer/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb917bf7b3a0d7e8621a0bbed0",
+      "banner_public_id": "tunex/artists/mahalakshmi-iyer/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760073/tunex/artists/mahalakshmi-iyer/source.jpg",
+      "cover_image_public_id": "tunex/artists/mahalakshmi-iyer/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760073/tunex/artists/mahalakshmi-iyer/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/mahalakshmi-iyer/source"
+    ]
+  },
+  {
+    "id": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+    "name": "Mohammed Salamat",
+    "slug": "mohammed-salamat",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "f28f1af2-7db7-47bb-a2dd-9541c41eb4bb",
+      "name": "Mohammed Salamat",
+      "slug": "mohammed-salamat",
+      "photo_public_id": "tunex/artists/mohammed-salamat/profile/zozwdu8grhkpjczmoiax",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278015/tunex/artists/mohammed-salamat/profile/zozwdu8grhkpjczmoiax.jpg",
+      "banner_public_id": "tunex/artists/mohammed-salamat/banner/reooqqbb6f2ijwx6no1g",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278050/tunex/artists/mohammed-salamat/banner/reooqqbb6f2ijwx6no1g.jpg",
+      "cover_image_public_id": "tunex/artists/mohammed-salamat/cover/dqd95zklkjrj6fnzbjf8",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278127/tunex/artists/mohammed-salamat/cover/dqd95zklkjrj6fnzbjf8.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/mohammed-salamat/profile/zozwdu8grhkpjczmoiax",
+      "Migrated banner to Cloudinary: tunex/artists/mohammed-salamat/banner/reooqqbb6f2ijwx6no1g",
+      "Migrated cover to Cloudinary: tunex/artists/mohammed-salamat/cover/dqd95zklkjrj6fnzbjf8"
+    ]
+  },
+  {
+    "id": "0e253e6b-bf74-4b19-b455-793d5d2b40b7",
+    "name": "Muhammad Sadiq",
+    "slug": "muhammad-sadiq-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "0e253e6b-bf74-4b19-b455-793d5d2b40b7",
+      "name": "Muhammad Sadiq",
+      "slug": "muhammad-sadiq-1",
+      "photo_public_id": "tunex/artists/muhammad-sadiq-1/profile/nta8cgj4nuuj4zcqmhcu",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278017/tunex/artists/muhammad-sadiq-1/profile/nta8cgj4nuuj4zcqmhcu.jpg",
+      "banner_public_id": "tunex/artists/muhammad-sadiq-1/banner-source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1800,h_600,q_auto,f_auto/v1794218108/tunex/artists/muhammad-sadiq-1/banner-source.jpg",
+      "cover_image_public_id": "tunex/artists/muhammad-sadiq-1/cover/up5xevi79gu4doxqdf6t",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278130/tunex/artists/muhammad-sadiq-1/cover/up5xevi79gu4doxqdf6t.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/muhammad-sadiq-1/profile/nta8cgj4nuuj4zcqmhcu",
+      "Migrated cover to Cloudinary: tunex/artists/muhammad-sadiq-1/cover/up5xevi79gu4doxqdf6t"
+    ]
+  },
+  {
+    "id": "3b2c8ba0-64a5-43d5-84ab-c426e1aee2f7",
+    "name": "Raja Hasan",
+    "slug": "raja-hasan",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "3b2c8ba0-64a5-43d5-84ab-c426e1aee2f7",
+      "name": "Raja Hasan",
+      "slug": "raja-hasan",
+      "photo_public_id": "tunex/artists/raja-hasan/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebbe6b8f5fdb239903be18ea70",
+      "banner_public_id": "tunex/artists/raja-hasan/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794760084/tunex/artists/raja-hasan/source.jpg",
+      "cover_image_public_id": "tunex/artists/raja-hasan/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794760084/tunex/artists/raja-hasan/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/raja-hasan/source"
+    ]
+  },
+  {
+    "id": "e55114bc-85ce-4c95-921a-88da64fe388b",
+    "name": "Wasif Ahmad",
+    "slug": "wasif-ahmad-1",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url",
+      "banner_public_id",
+      "banner_url",
+      "cover_image_public_id",
+      "cover_image_url"
+    ],
+    "record": {
+      "id": "e55114bc-85ce-4c95-921a-88da64fe388b",
+      "name": "Wasif Ahmad",
+      "slug": "wasif-ahmad-1",
+      "photo_public_id": "tunex/artists/wasif-ahmad-1/profile/rys6se8vb9aaassnphi2",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278019/tunex/artists/wasif-ahmad-1/profile/rys6se8vb9aaassnphi2.jpg",
+      "banner_public_id": "tunex/artists/wasif-ahmad-1/banner/gxxd4ybrtskwodbquyx8",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278051/tunex/artists/wasif-ahmad-1/banner/gxxd4ybrtskwodbquyx8.jpg",
+      "cover_image_public_id": "tunex/artists/wasif-ahmad-1/cover/wxegsucpaeabo1kgoexg",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278132/tunex/artists/wasif-ahmad-1/cover/wxegsucpaeabo1kgoexg.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/wasif-ahmad-1/profile/rys6se8vb9aaassnphi2",
+      "Migrated banner to Cloudinary: tunex/artists/wasif-ahmad-1/banner/gxxd4ybrtskwodbquyx8",
+      "Migrated cover to Cloudinary: tunex/artists/wasif-ahmad-1/cover/wxegsucpaeabo1kgoexg"
+    ]
+  },
+  {
+    "id": "65a31ca7-85ee-4696-af24-30aa4408108f",
+    "name": "Devi Sri Prasad",
+    "slug": "devi-sri-prasad",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "65a31ca7-85ee-4696-af24-30aa4408108f",
+      "name": "Devi Sri Prasad",
+      "slug": "devi-sri-prasad",
+      "photo_public_id": "tunex/artists/devi-sri-prasad/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebaa5350248841ba12e12467af",
+      "banner_public_id": "tunex/artists/devi-sri-prasad/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794642728/tunex/artists/devi-sri-prasad/source.jpg",
+      "cover_image_public_id": "tunex/artists/devi-sri-prasad/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794642728/tunex/artists/devi-sri-prasad/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/devi-sri-prasad/source"
+    ]
+  },
+  {
+    "id": "56b399d5-5269-47d7-bd3b-5c4ac905236e",
+    "name": "Anand Raj Anand",
+    "slug": "anand-raj-anand",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "56b399d5-5269-47d7-bd3b-5c4ac905236e",
+      "name": "Anand Raj Anand",
+      "slug": "anand-raj-anand",
+      "photo_public_id": "tunex/artists/anand-raj-anand/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5ebd0c4050859e273477e1f2b9b",
+      "banner_public_id": "tunex/artists/anand-raj-anand/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646247/tunex/artists/anand-raj-anand/source.jpg",
+      "cover_image_public_id": "tunex/artists/anand-raj-anand/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646247/tunex/artists/anand-raj-anand/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/anand-raj-anand/source"
+    ]
+  },
+  {
+    "id": "94a0d601-f04c-417c-8e7b-f59822ed81dd",
+    "name": "Ami Mishra",
+    "slug": "ami-mishra",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id"
+    ],
+    "record": {
+      "id": "94a0d601-f04c-417c-8e7b-f59822ed81dd",
+      "name": "Ami Mishra",
+      "slug": "ami-mishra",
+      "photo_public_id": "tunex/artists/ami-mishra/source",
+      "photo_url": "https://i.scdn.co/image/ab6761610000e5eb4e641e44de261440295e9577",
+      "banner_public_id": "tunex/artists/ami-mishra/source",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794646857/tunex/artists/ami-mishra/source.jpg",
+      "cover_image_public_id": "tunex/artists/ami-mishra/source",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794646857/tunex/artists/ami-mishra/source.jpg"
+    },
+    "auditNotes": [
+      "Recovered photo_public_id matching existing Cloudinary asset: tunex/artists/ami-mishra/source"
+    ]
+  },
+  {
+    "id": "9379c483-31b5-475b-959a-3607515f931e",
+    "name": "Harris Jayaraj",
+    "slug": "harris-jayaraj",
+    "status": "SUCCESS",
+    "updatedFields": [
+      "photo_public_id",
+      "photo_url"
+    ],
+    "record": {
+      "id": "9379c483-31b5-475b-959a-3607515f931e",
+      "name": "Harris Jayaraj",
+      "slug": "harris-jayaraj",
+      "photo_public_id": "tunex/artists/harris-jayaraj/profile/hk7szq2lirfq7foemfp4",
+      "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278020/tunex/artists/harris-jayaraj/profile/hk7szq2lirfq7foemfp4.jpg",
+      "banner_public_id": "tunex/artists/harris-jayaraj/harris-jayaraj-gethu-audio-launch-2015",
+      "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1600,h_600,g_auto/v1794653339/tunex/artists/harris-jayaraj/harris-jayaraj-gethu-audio-launch-2015.jpg",
+      "cover_image_public_id": "tunex/artists/harris-jayaraj/harris-jayaraj-gethu-audio-launch-2015",
+      "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_1000,h_1400,g_auto/v1794653339/tunex/artists/harris-jayaraj/harris-jayaraj-gethu-audio-launch-2015.jpg"
+    },
+    "auditNotes": [
+      "Migrated photo to Cloudinary: tunex/artists/harris-jayaraj/profile/hk7szq2lirfq7foemfp4"
+    ]
+  }
+]

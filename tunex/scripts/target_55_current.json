@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "2d7067f3-9922-4cf0-871e-48b75f329c0c",
+    "name": "Tanya Kakkar",
+    "slug": "tanya-kakkar",
+    "photo_url": null,
+    "banner_url": null,
+    "cover_image_url": null,
+    "bio": null,
+    "country": null,
+    "genres": null,
+    "instagram_url": null,
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": null,
+    "website_url": null,
+    "threads_url": null,
+    "social_links": null
+  },
+  {
+    "id": "81fafd45-95aa-4259-912c-e51c1b95150b",
+    "name": "Aditya A",
+    "slug": "aditya-a",
+    "photo_url": "https://images.hindustantimes.com/img/2022/03/04/550x688/39faef34-9baf-11ec-82cf-231c0ab4e0db_1646393951745.jpg",
+    "banner_url": "https://cf-images.assettype.com/newindianexpress/2026-05-10/zh058aq5/WhatsApp-Image-2026-05-07-at-3.10.13-PM.jpeg?auto=format%2Ccompress&fit=max&rect=0%2C0%2C1600%2C900&w=1200",
+    "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/ec/07/aeec0753-d844-e782-1820-06921e8f8294/1968713584150101.jpg/1200x630mv.jpg",
+    "bio": "Indian singer, songwriter, composer and music producer known for the indie-pop song Chaand Baaliyan.",
+    "country": "India",
+    "genres": [
+      "Indian Pop",
+      "Indie Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/aditya.sirsa/",
+    "facebook_url": "https://www.facebook.com/Aditya.A.Music",
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@adityaa007",
+    "website_url": null,
+    "threads_url": null,
+    "social_links": {
+      "youtube": "https://www.youtube.com/@adityaa007",
+      "facebook": "https://www.facebook.com/Aditya.A.Music",
+      "instagram": "https://www.instagram.com/aditya.sirsa/"
+    }
+  },
+  {
+    "id": "672e9b04-39ff-4d3d-991b-44fef282815c",
+    "name": "Aditya G Nair",
+    "slug": "aditya-g-nair",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504426/tunex/artists/aditya-g-nair/profile/tzvl8z8cuec5vljt6nxt.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504436/tunex/artists/aditya-g-nair/banner/rjngyulwpsm34dpskzse.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504438/tunex/artists/aditya-g-nair/cover/q3s5u7jhtpjgtbydotyb.jpg",
+    "bio": "Aditya G Nair is an Indian devotional and spiritual singer and child prodigy, recognized for his soulful renditions of traditional hymns, Sanskrit stotras, and devotional singles including 'Shree Ganpati Atharvashirsha' and 'Bal Varkari'.",
+    "country": "India",
+    "genres": [
+      "Devotional",
+      "Spiritual",
+      "Traditional",
+      "Indian Classical"
+    ],
+    "instagram_url": "https://www.instagram.com/adityanairproduction",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@Adityanairproduction",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@adityanairproduction",
+    "social_links": {
+      "threads": "https://www.threads.net/@adityanairproduction",
+      "youtube": "https://www.youtube.com/@Adityanairproduction",
+      "instagram": "https://www.instagram.com/adityanairproduction"
+    }
+  },
+  {
+    "id": "57279334-a960-43ef-9928-117eb98ca837",
+    "name": "Aditya Rikhari",
+    "slug": "aditya-rikhari",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504439/tunex/artists/aditya-rikhari/profile/w6edqkqkfc4u4ymvgwbf.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504450/tunex/artists/aditya-rikhari/banner/outwlfgc4hz48elftvji.png",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504452/tunex/artists/aditya-rikhari/cover/pjhifmhf9clroxnij65c.jpg",
+    "bio": "Aditya Rikhari is an Indian indie-pop singer-songwriter and composer from New Delhi known for heartfelt hits such as 'Samjho Na', 'Faasle', 'Sidekick', 'Teri Yaad', and 'Kya Karein'.",
+    "country": "India",
+    "genres": [
+      "Indie Pop",
+      "Singer-Songwriter",
+      "Romantic Pop",
+      "Acoustic"
+    ],
+    "instagram_url": "https://www.instagram.com/adityarikhari",
+    "facebook_url": null,
+    "twitter_url": "https://x.com/AdityaRikhariii",
+    "youtube_url": "https://www.youtube.com/@adityarikhari",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@adityarikhari",
+    "social_links": {
+      "threads": "https://www.threads.net/@adityarikhari",
+      "youtube": "https://www.youtube.com/@adityarikhari",
+      "instagram": "https://www.instagram.com/adityarikhari"
+    }
+  },
+  {
+    "id": "6c69cac8-3a52-42a6-aaf3-f731081a67a0",
+    "name": "Akasa Singh",
+    "slug": "akasa-singh",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504453/tunex/artists/akasa-singh/profile/dzd67ckhmvxxara8ksms.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504454/tunex/artists/akasa-singh/banner/ycf22gh9lwpthhlt9apa.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504456/tunex/artists/akasa-singh/cover/dl7ocvuieqlvzbhrf4pp.jpg",
+    "bio": "Akasa Singh, known mononymously as Akasa, is an Indian pop singer and performer renowned for breakthrough tracks like 'Kheech Meri Photo', 'Naagin', 'Thug Ranjha', and 'Shola'.",
+    "country": "India",
+    "genres": [
+      "Bollywood",
+      "Indian Pop",
+      "Dance-Pop",
+      "Playback"
+    ],
+    "instagram_url": "https://www.instagram.com/akasasingh",
+    "facebook_url": "https://www.facebook.com/AkasaSing",
+    "twitter_url": "https://twitter.com/AkasaSinghh",
+    "youtube_url": "https://www.youtube.com/@AKASAsingofficial",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@akasasingh",
+    "social_links": {
+      "x": "https://twitter.com/AkasaSinghh",
+      "threads": "https://www.threads.net/@akasasingh",
+      "twitter": "https://twitter.com/AkasaSinghh",
+      "youtube": "https://www.youtube.com/@AKASAsingofficial",
+      "facebook": "https://www.facebook.com/AkasaSing",
+      "instagram": "https://www.instagram.com/akasasingh"
+    }
+  },
+  {
+    "id": "9c69d601-2aa2-478f-92b1-30d8b6aeca05",
+    "name": "Anand-Milind",
+    "slug": "anand-milind",
+    "photo_url": "https://m.media-amazon.com/images/I/71EmjrrTJbL.jpg",
+    "banner_url": "https://anandmilind.neocities.org/images/gallery/4.jpg",
+    "cover_image_url": "https://mcai.in/upload/blog/1594057216-AnandMilind1-1.jpg",
+    "bio": "Indian film music composer duo.",
+    "country": "India",
+    "genres": [
+      "Composer",
+      "Film Score"
+    ],
+    "instagram_url": "https://www.instagram.com/anandmilindofficial/",
+    "facebook_url": "https://www.facebook.com/Anand-Milinds-Academy-of-Music-181684038976482/",
+    "twitter_url": "https://x.com/anandmilind",
+    "youtube_url": "https://www.youtube.com/@AnandMilindOfficial",
+    "website_url": "https://www.anandmilindacademyofmusic.com/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/anandmilind",
+      "twitter": "https://x.com/anandmilind",
+      "youtube": "https://www.youtube.com/@AnandMilindOfficial",
+      "instagram": "https://www.instagram.com/anandmilindofficial/"
+    }
+  },
+  {
+    "id": "8d250348-386c-4360-aa9a-071819e2af0d",
+    "name": "Anuv Jain",
+    "slug": "anuv-jain",
+    "photo_url": "https://fkpscorpio.de/fileadmin/_processed_/5/3/csm_Photo_Anuv_Jain_Credit_tbc_ae91341fae.jpg",
+    "banner_url": "https://www.thedailystar.net/sites/default/files/images/2023/05/18/313441168_531515145460503_5130507435104665005_n.jpg",
+    "cover_image_url": "https://lastfm.freetls.fastly.net/i/u/ar0/300d459aa0590c86fc6a017a08b89cb4.jpg",
+    "bio": "Indian singer-songwriter known for Hindi indie-pop music.",
+    "country": "India",
+    "genres": [
+      "Hindi Indie",
+      "Indie Pop",
+      "Singer-Songwriter"
+    ],
+    "instagram_url": "https://www.instagram.com/anuvjain/",
+    "facebook_url": "https://www.facebook.com/AnuvJain95",
+    "twitter_url": "https://x.com/AnuvJain",
+    "youtube_url": "https://www.youtube.com/@anuvjain",
+    "website_url": "https://anuvjain.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "b6d3eb1f-e14f-456c-86c6-44da121922db",
+    "name": "AP Dhillon",
+    "slug": "ap-dhillon",
+    "photo_url": "https://resources.tidal.com/images/36037aee/6132/406a/86c9/4ec5f5086ab1/750x750.jpg",
+    "banner_url": "https://media.indulgexpress.com/indulgexpress%2F2025-01-22%2F4mwjgy5z%2FPhoto-2025-01-21-12-35-57-PM-1.jpg?rect=0%2C1701%2C3648%2C2052",
+    "cover_image_url": "https://felixonline.co.uk/content/images/51128d2b-41b5-458e-b40d-f1e2f7f54933/screenshot-2022-02-09-at-153030.png",
+    "bio": "Indian singer and rapper known for Punjabi pop.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Punjabi Hip-Hop",
+      "Indian Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/ap.dhillxn/",
+    "facebook_url": "https://www.facebook.com/officialapdhillon",
+    "twitter_url": "https://x.com/apdhillxn",
+    "youtube_url": "https://www.youtube.com/@apdhillon",
+    "website_url": "https://www.apdhillonmusic.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://www.apdhillonmusic.com/"
+    }
+  },
+  {
+    "id": "8563d63a-ebae-4f02-bcce-4b5e0197f91e",
+    "name": "BLACKPINK",
+    "slug": "blackpink",
+    "photo_url": "https://kenh14cdn.com/2019/12/13/tieu-su-blackpink-3161-1571242994012664257281-15762540532801934439583.jpg",
+    "banner_url": "https://koreajoongangdaily.joins.com/data/photo/2020/10/12/c4135095-d4a0-4cbd-9842-3ccc26eba2cc.jpg",
+    "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Blackpink.jpg",
+    "bio": "South Korean girl group known for global K-pop releases.",
+    "country": "South Korea",
+    "genres": [
+      "K-pop",
+      "Pop",
+      "Dance-pop"
+    ],
+    "instagram_url": "https://www.instagram.com/blackpinkofficial/",
+    "facebook_url": "https://www.facebook.com/BLACKPINKOFFICIAL",
+    "twitter_url": "https://x.com/blackpink",
+    "youtube_url": "https://www.youtube.com/@BLACKPINK",
+    "website_url": "https://ygex.jp/blackpink/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "925f0bf3-076a-4ca3-8940-64a75930e5c6",
+    "name": "BTS",
+    "slug": "bts",
+    "photo_url": "https://wimg.mk.co.kr/news/cms/202604/01/news-p.v1.20260401.ef5d320b4136455cb63a42c70ed89fc8_P1.jpg",
+    "banner_url": "https://storage.googleapis.com/crossing-cms-cwg-tw/article/202206/article-62b280f11a7a2.jpeg",
+    "cover_image_url": "https://utaten.com/uploads/images/artist/33671/8d49ffd431aa67335be73eab9c7be89798974991.jpeg",
+    "bio": "South Korean group known for pop and hip-hop music.",
+    "country": "South Korea",
+    "genres": [
+      "K-pop",
+      "Pop",
+      "Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/bts.bighitofficial/",
+    "facebook_url": "https://www.facebook.com/bangtan.official",
+    "twitter_url": "https://x.com/BTS_twt",
+    "youtube_url": "https://www.youtube.com/@BANGTANTV",
+    "website_url": "https://ibighit.com/bts/eng/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "21f8c975-1c5c-4ef9-a62a-73a26e589b58",
+    "name": "Daft Punk",
+    "slug": "daft-punk",
+    "photo_url": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2014/01/31/20/daft-punk-gt.jpg?fit=crop&height=1200&width=1200",
+    "banner_url": "https://backstage.officialcharts.com/sites/default/files/legacy_images/media/663486/daft-punk.jpg",
+    "cover_image_url": "https://ra.co/images/profiles/square/daftpunk.jpg?dateUpdated=1598391379000",
+    "bio": "French electronic music duo.",
+    "country": "France",
+    "genres": [
+      "Electronic",
+      "House"
+    ],
+    "instagram_url": "https://www.instagram.com/daftpunk/",
+    "facebook_url": "https://www.facebook.com/daftpunk",
+    "twitter_url": "https://x.com/daftpunk",
+    "youtube_url": "https://www.youtube.com/@daftpunk",
+    "website_url": "https://www.daftpunk.com/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/daftpunk",
+      "facebook": "https://www.facebook.com/daftpunk"
+    }
+  },
+  {
+    "id": "6269c4fd-d55f-4cbc-b078-1ceceaadd921",
+    "name": "Faheem Abdullah",
+    "slug": "faheem-abdullah",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504463/tunex/artists/faheem-abdullah/profile/fyjzzjtcece9zoakfabw.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504464/tunex/artists/faheem-abdullah/banner/tsuvpqpxwn73dyk9zj4c.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504466/tunex/artists/faheem-abdullah/cover/x2sulsvirazxsnmnvvyk.jpg",
+    "bio": "Faheem Abdullah is an independent Kashmiri singer-songwriter and composer widely acclaimed for his emotive melodies including the chart-topping Kashmiri-Urdu track 'Ishq', 'Jhelum', and 'Waav'.",
+    "country": "India",
+    "genres": [
+      "Kashmiri Folk",
+      "Indie Folk",
+      "Sufi Pop",
+      "Acoustic"
+    ],
+    "instagram_url": "https://www.instagram.com/faheemabdullahworld",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@faheemabdullahworld",
+    "website_url": "https://id-id.app/faheem-abdullah",
+    "threads_url": "https://www.threads.net/@faheemabdullahworld",
+    "social_links": {
+      "threads": "https://www.threads.net/@faheemabdullahworld",
+      "website": "https://id-id.app/faheem-abdullah",
+      "youtube": "https://www.youtube.com/@faheemabdullahworld",
+      "instagram": "https://www.instagram.com/faheemabdullahworld"
+    }
+  },
+  {
+    "id": "4f937d55-7bd4-4a83-8678-7daf04754e59",
+    "name": "Falguni Pathak",
+    "slug": "falguni-pathak",
+    "photo_url": "https://mxp-media.ilnmedia.com/media/content/2022/Sep/Falguni-Pathak-Now-Says-Her-Songs-Can-Be-Recreated1200_6332aee5d352a.jpeg",
+    "banner_url": "https://images.mid-day.com/images/images/2025/sep/Navratri2025FalguniPathakDay4.jpg",
+    "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/3d/97/983d97a1-27e9-2920-b545-a409b347acef/21UMGIM50035.rgb.jpg/600x600bf-60.jpg",
+    "bio": "Indian singer and performer known for pop and Garba music.",
+    "country": "India",
+    "genres": [
+      "Hindi Pop",
+      "Indian Pop",
+      "Garba"
+    ],
+    "instagram_url": "https://www.instagram.com/falgunipathak12/",
+    "facebook_url": "https://www.facebook.com/RealFalguniPathak/",
+    "twitter_url": "https://twitter.com/FalguniPathak12",
+    "youtube_url": "https://www.youtube.com/@falgunipathaknavratri",
+    "website_url": "https://linktr.ee/falgunipathak12",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://linktr.ee/falgunipathak12"
+    }
+  },
+  {
+    "id": "f5be4215-b2a2-4a2e-b71d-91c6f2b4f6fa",
+    "name": "Florence Welch",
+    "slug": "florence-welch",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_600,h_600/v1794418543/tunex/artists/florence-welch/source.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1600,h_600/v1794418543/tunex/artists/florence-welch/source.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,g_auto,w_1000,h_1400/v1794418543/tunex/artists/florence-welch/source.jpg",
+    "bio": "English singer and songwriter, lead vocalist and principal songwriter of Florence + the Machine.",
+    "country": "United Kingdom",
+    "genres": [
+      "Indie Rock",
+      "Indie Pop",
+      "Art Pop",
+      "Baroque Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/florence/",
+    "facebook_url": "https://www.facebook.com/florenceandthemachine/",
+    "twitter_url": "https://x.com/florencemachine",
+    "youtube_url": "https://www.youtube.com/@florencemachine",
+    "website_url": "https://florenceandthemachine.net/",
+    "threads_url": null,
+    "social_links": {
+      "spotify": "https://open.spotify.com/artist/0IROOdQ2fQUcoaEPqt1Isg?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=8a0a46d6-f947-4586-aa16-fc771e966dbd",
+      "instagram": "https://www.instagram.com/florence/"
+    }
+  },
+  {
+    "id": "67528424-3553-4d64-867b-55321cdc7f20",
+    "name": "Hansika Pareek",
+    "slug": "hansika-pareek",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504467/tunex/artists/hansika-pareek/profile/fgcncwu9vj7jo6wgh3mn.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504468/tunex/artists/hansika-pareek/banner/wp2tk7jphpzh4z3sffs2.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504469/tunex/artists/hansika-pareek/cover/qau6rqsfhrp6pgxobebx.jpg",
+    "bio": "Hansika Pareek is an Indian singer-songwriter known for her soulful acoustic renditions and independent originals such as 'Ratiyaan', 'Kaise Ab Kahein', and 'Galat Fehmai'.",
+    "country": "India",
+    "genres": [
+      "Indie Pop",
+      "Acoustic",
+      "Singer-Songwriter",
+      "Soul"
+    ],
+    "instagram_url": "https://www.instagram.com/hansikapareek",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@hansikaapareek",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@hansikapareek",
+    "social_links": {
+      "threads": "https://www.threads.net/@hansikapareek",
+      "youtube": "https://www.youtube.com/@hansikaapareek",
+      "instagram": "https://www.instagram.com/hansikapareek"
+    }
+  },
+  {
+    "id": "cfffc735-ffea-4ff7-96e5-7c0d5f13e22c",
+    "name": "Jaspinder Narula",
+    "slug": "jaspinder-narula",
+    "photo_url": "https://v1-images.sikhnet.io/cdn-cgi/image/quality%3D75/gurbani/artists/images/Jaspinder-Narula-1.jpg",
+    "banner_url": "https://images.hindustantimes.com/rf/image_size_800x600/HT/p2/2016/11/02/Pictures/hindustan-amritsar-november-celebrations-jaspinder-november-performing_a7aee700-a061-11e6-93ed-ab826829dd0b.JPG",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498000/tunex/artists/jaspinder-narula/cover-distinct-v2.jpg",
+    "bio": "Indian playback singer active in Hindi and Punjabi music.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Punjabi Music"
+    ],
+    "instagram_url": "https://www.instagram.com/jaspindernarulaofficial/",
+    "facebook_url": "https://www.facebook.com/drjaspindernarula",
+    "twitter_url": "https://x.com/jaspindernarula",
+    "youtube_url": "https://www.youtube.com/@jaspindernarulamusic5799",
+    "website_url": "https://linktr.ee/jaspindernarula",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/jaspindernarula",
+      "twitter": "https://x.com/jaspindernarula",
+      "website": "https://linktr.ee/jaspindernarula"
+    }
+  },
+  {
+    "id": "2384214e-a812-41f3-b6c4-f198dd38c786",
+    "name": "Karan Aujla",
+    "slug": "karan-aujla",
+    "photo_url": "https://hamariweb.com/profiles/images/profile/5992-172-21083.jpg",
+    "banner_url": "https://m.economictimes.com/thumb/msid-129162659%2Cwidth-1200%2Cheight-900%2Cresizemode-4%2Cimgsize-49762/karan-aujla.jpg",
+    "cover_image_url": "https://media.giphy.com/channel_assets/KaranAujlaMusic/RDvMHLsQ1Qa4.jpg",
+    "bio": "Indian singer-songwriter and rapper known for Punjabi music.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Punjabi Hip-Hop",
+      "Indian Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/karanaujla/",
+    "facebook_url": "https://www.facebook.com/KaranAujjla",
+    "twitter_url": "https://twitter.com/itskaranaujla",
+    "youtube_url": "https://www.youtube.com/@KaranAujlaOfficial",
+    "website_url": "https://www.karanaujlamusic.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "58d9d210-198d-4cec-b41f-c95b47e527d0",
+    "name": "KR$NA",
+    "slug": "kr-na",
+    "photo_url": "https://media.indulgexpress.com/indulgexpress%2F2024-07%2Fc4d8f531-7355-422b-9de4-ed31fff946b9%2FKRSNA%20-%204.jpg",
+    "banner_url": "https://d12d6l12s3d372.cloudfront.net/Untitled_design_39_70970263d4.png",
+    "cover_image_url": "https://rollingstoneindia.com/wp-content/uploads/2024/07/KRSNA-4-scaled-e1719899143192.jpg",
+    "bio": "Indian rapper known for Hindi and English-language hip-hop.",
+    "country": "India",
+    "genres": [
+      "Hindi Rap",
+      "Indian Hip-Hop",
+      "Desi Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/realkrsna/",
+    "facebook_url": "https://www.facebook.com/krsnamusic",
+    "twitter_url": "https://twitter.com/realkrsna",
+    "youtube_url": "https://www.youtube.com/@KRSNAOfficial",
+    "website_url": "https://realkrsna.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://realkrsna.com/"
+    }
+  },
+  {
+    "id": "38698a6a-fe10-48c6-886d-aad0ef123073",
+    "name": "Kushagra Thakur",
+    "slug": "kushagra-thakur",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504474/tunex/artists/kushagra-thakur/profile/iueagv7zyrawzc8dllb1.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504476/tunex/artists/kushagra-thakur/banner/mx1jkfjkn3fer3tgze0m.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504477/tunex/artists/kushagra-thakur/cover/yxfkyyoe1fwlgebryysg.jpg",
+    "bio": "Kushagra Thakur is an Indian independent singer, songwriter, and composer recognized for his emotive pop ballads and acoustic singles including 'Finding Her', 'Dard', and 'Better With You'.",
+    "country": "India",
+    "genres": [
+      "Indie Pop",
+      "Acoustic Pop",
+      "Singer-Songwriter",
+      "Hindi Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/kushagra_thakur",
+    "facebook_url": "https://www.facebook.com/Kushagra-Thakur-1714413755344442",
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@HindustaniSingerKushagra",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@kushagra_thakur",
+    "social_links": {
+      "threads": "https://www.threads.net/@kushagra_thakur",
+      "youtube": "https://www.youtube.com/@HindustaniSingerKushagra",
+      "facebook": "https://www.facebook.com/Kushagra-Thakur-1714413755344442",
+      "instagram": "https://www.instagram.com/kushagra_thakur"
+    }
+  },
+  {
+    "id": "85e0e678-3e72-4486-9061-3e7bbb10f425",
+    "name": "Laxmikant-Pyarelal",
+    "slug": "laxmikant-pyarelal",
+    "photo_url": "https://indianfilmhistory.com/admin_panel_new_dev/media1/files_i/155729669768221or91vxu8.jpeg",
+    "banner_url": "https://im.rediff.com/movies/2025/nov/06composers3.jpg?h=450&w=450",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498007/tunex/artists/laxmikant-pyarelal/cover-distinct-v2.jpg",
+    "bio": "Indian film music composer duo.",
+    "country": "India",
+    "genres": [
+      "Composer",
+      "Film Score"
+    ],
+    "instagram_url": "https://www.instagram.com/laxmikantpyarelal.official/",
+    "facebook_url": "https://www.facebook.com/pyarelalsharma.official",
+    "twitter_url": "https://x.com/pyarelal_lp",
+    "youtube_url": "https://www.youtube.com/@pyarelalsharma.officialChannel",
+    "website_url": "https://linktr.ee/laxmikantpyarelal",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/pyarelal_lp",
+      "twitter": "https://x.com/pyarelal_lp",
+      "website": "https://linktr.ee/laxmikantpyarelal",
+      "facebook": "https://www.facebook.com/pyarelalsharma.official"
+    }
+  },
+  {
+    "id": "aa076076-37ed-4dc7-8fcf-b1fce291fd14",
+    "name": "Lucky Ali",
+    "slug": "lucky-ali",
+    "photo_url": "https://m.media-amazon.com/images/I/41-05B9%2B1yL.jpg",
+    "banner_url": "https://media.assettype.com/deccanherald%2F2024-06%2F3d17f649-4d42-4f3e-98ae-101cbfe33e1f%2Flucky_ali_pti_1168600_1670261398_1208872_1681307974.jpg?auto=format%2Ccompress&fit=max&w=undefined",
+    "cover_image_url": "https://media.assettype.com/outlookindia/2026-02-16/ydcd6kfx/Lucky-Ali-Sunoh.png?auto=format%2Ccompress&dpr=1.0&fit=max&format=webp&w=801",
+    "bio": "Indian singer-songwriter known for Hindi pop and folk-influenced songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Pop",
+      "Indian Pop",
+      "Folk Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/officialluckyali/",
+    "facebook_url": "https://www.facebook.com/officialluckyali/",
+    "twitter_url": "https://x.com/luckyali",
+    "youtube_url": "https://www.youtube.com/@LuckyAliOfficial",
+    "website_url": "http://www.luckyali.me/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/luckyali"
+    }
+  },
+  {
+    "id": "88ff0f9d-7f8b-4f9b-ba64-2bc4db8fb6bb",
+    "name": "Maahi Mukherjee",
+    "slug": "maahi-mukherjee",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504478/tunex/artists/maahi-mukherjee/profile/zpau0vvfquyrj1tzjufr.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504480/tunex/artists/maahi-mukherjee/banner/mf9mvyjvmgtwgkqf8qxx.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504481/tunex/artists/maahi-mukherjee/cover/rr9vusctnugo3nyibbib.jpg",
+    "bio": "Maahi (Maahi Mukherjee) is an emerging Indian singer and songwriter, son of renowned playback singer Shaan, known for his vibrant pop singles such as 'Sorry' and 'Jaadugari'.",
+    "country": "India",
+    "genres": [
+      "Indian Pop",
+      "Pop Rock",
+      "Singer-Songwriter"
+    ],
+    "instagram_url": "https://www.instagram.com/maahiforyou",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@Maahi_Official",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@maahiforyou",
+    "social_links": {
+      "threads": "https://www.threads.net/@maahiforyou",
+      "youtube": "https://www.youtube.com/@Maahi_Official",
+      "instagram": "https://www.instagram.com/maahiforyou"
+    }
+  },
+  {
+    "id": "4a49a5f7-e699-46b2-8372-1c1727eda2b9",
+    "name": "Manhar Udhas",
+    "slug": "manhar-udhas",
+    "photo_url": "https://lastfm.freetls.fastly.net/i/u/ar0/481c47ddbc424266c21fba2c59470afc.jpg",
+    "banner_url": "https://seatgeek.com/images/performers-landscape/manhar-udhas-8dfc02/460279/600x600.jpg",
+    "cover_image_url": "https://i.scdn.co/image/ab6761610000e5ebe71eab869f2c8fac5b7e7cec",
+    "bio": "Indian playback singer and ghazal performer.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Ghazal",
+      "Playback Singing"
+    ],
+    "instagram_url": "https://www.instagram.com/manharudhas/",
+    "facebook_url": "https://www.facebook.com/manharudhasofficial",
+    "twitter_url": "https://x.com/manhar_udhas",
+    "youtube_url": "https://www.youtube.com/@ManharUdhasOfficial",
+    "website_url": "https://indianclassical.net/a/manhar-udhas",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/manhar_udhas",
+      "twitter": "https://x.com/manhar_udhas",
+      "youtube": "https://www.youtube.com/@ManharUdhasOfficial"
+    }
+  },
+  {
+    "id": "fee70a6d-9ea6-4c1c-be61-47cc4d8073d1",
+    "name": "Manoj Muntashir",
+    "slug": "manoj-muntashir",
+    "photo_url": "https://www.filmiforest.com/img/profile_image/manoj-muntashir-129065616.jpg",
+    "banner_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2023/06/02/5972ee9e864425d496d478208f48a5911685691045522584_original.jpg?impolicy=abp_cdn&imwidth=1200",
+    "cover_image_url": "https://static.toiimg.com/photo/69955307.cms",
+    "bio": "Indian lyricist and poet known for Hindi film songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Lyricist",
+      "Poetry"
+    ],
+    "instagram_url": "https://www.instagram.com/manojmuntashir/",
+    "facebook_url": "https://www.facebook.com/manojmuntashir",
+    "twitter_url": "https://twitter.com/manojmuntashir",
+    "youtube_url": "https://www.youtube.com/@ManojMuntashirShukla",
+    "website_url": "https://manojmuntashir.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://manojmuntashir.com/"
+    }
+  },
+  {
+    "id": "4f415fa1-a0f5-4ec1-b6b0-d11d57b172a0",
+    "name": "Mitraz",
+    "slug": "mitraz",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504482/tunex/artists/mitraz/profile/ix5pkddy7tefp5kozsfi.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504484/tunex/artists/mitraz/banner/svgg80hefslqzijqxsaa.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504485/tunex/artists/mitraz/cover/dstqvirvdbnaalbsauip.jpg",
+    "bio": "Mitraz is an Indian independent music duo formed by Pratik and Sahil, acclaimed for their viral fusion of pop, R&B, and electronic music in hits like 'Akhiyaan', 'Muskurahat', and 'Gulaab'.",
+    "country": "India",
+    "genres": [
+      "Indie Pop",
+      "R&B",
+      "Electro Pop",
+      "Lo-Fi"
+    ],
+    "instagram_url": "https://www.instagram.com/mitrazmusic",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@MITRAZ",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@mitrazmusic",
+    "social_links": {
+      "threads": "https://www.threads.net/@mitrazmusic",
+      "youtube": "https://www.youtube.com/@MITRAZ",
+      "instagram": "https://www.instagram.com/mitrazmusic"
+    }
+  },
+  {
+    "id": "420cd9a2-8f63-4b89-b299-0b77f8eeecdb",
+    "name": "Mohammed Aziz",
+    "slug": "mohammed-aziz",
+    "photo_url": "https://assets.telegraphindia.com/abp/2023/Mar/1677991955_10.jpg",
+    "banner_url": "https://images.assettype.com/nationalherald%2F2018-11%2F67ef56bf-91c0-47fa-ad7a-485e13b72de3%2Ff5968699_8144_45ad_91fe_427e9deb1d7c.jpg?auto=format%2Ccompress&ogImage=true&rect=0%2C0%2C700%2C368&w=1200",
+    "cover_image_url": "https://media.newindianexpress.com/TNIE/import/2018/11/27/original/Mohammad_Aziz.JPG?auto=format%2Ccompress&enlarge=true&fit=max&h=900&w=1200",
+    "bio": "Indian playback singer known for Hindi and regional film music.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing"
+    ],
+    "instagram_url": "https://www.instagram.com/mohammedazizofficial/",
+    "facebook_url": "https://www.facebook.com/MohammedAzizOfficial/",
+    "twitter_url": "https://x.com/mohammedaziz_",
+    "youtube_url": "https://www.youtube.com/@MohammedAzizyt",
+    "website_url": "https://linktr.ee/mohammedazizofficial",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/mohammedaziz_",
+      "twitter": "https://x.com/mohammedaziz_",
+      "website": "https://linktr.ee/mohammedazizofficial",
+      "facebook": "https://www.facebook.com/MohammedAzizOfficial/",
+      "instagram": "https://www.instagram.com/mohammedazizofficial/"
+    }
+  },
+  {
+    "id": "350dcfc6-a185-411d-a705-61232436dc15",
+    "name": "Mohammed Rafi",
+    "slug": "mohammed-rafi",
+    "photo_url": "https://akamai.sscdn.co/letras/500x500/fotos/9/9/6/b/996bd6ecc4ef661e3b5a733a8b55f679.jpg",
+    "banner_url": "https://images.mid-day.com/images/images/2021/dec/rafi-performing_d.jpg",
+    "cover_image_url": "https://www.therevolverclub.com/cdn/shop/files/The_Best_of_Mohd._Rafi_e5ca1fbd-28b5-42ff-a2b7-ce94691d4b36.png?v=1771081001&width=1200",
+    "bio": "Indian playback singer celebrated for Hindi film music.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Classical"
+    ],
+    "instagram_url": "https://www.instagram.com/mohammedrafiofficial/",
+    "facebook_url": "https://www.facebook.com/MohammedRafiOfficial/",
+    "twitter_url": "https://x.com/mohdrafiofc",
+    "youtube_url": "https://www.youtube.com/@MohammedRafiOfficial",
+    "website_url": "https://www.mohdrafi.com/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/mohdrafiofc",
+      "twitter": "https://x.com/mohdrafiofc",
+      "youtube": "https://www.youtube.com/@MohammedRafiOfficial",
+      "facebook": "https://www.facebook.com/MohammedRafiOfficial/",
+      "instagram": "https://www.instagram.com/mohammedrafiofficial/"
+    }
+  },
+  {
+    "id": "9d2c6550-8f1a-4086-b9ed-d16f4ff5695c",
+    "name": "Nadeem-Shravan",
+    "slug": "nadeem-shravan",
+    "photo_url": "https://media.assettype.com/gulfnews%2Fimport%2F2021%2F04%2F19%2FBollywood-music-composers-Nadeem-Saifi-and-Shravan-Rathod_178e966b7a6_medium.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498051/tunex/artists/nadeem-shravan/banner-distinct-v2.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498012/tunex/artists/nadeem-shravan/cover-distinct-v2.jpg",
+    "bio": "Indian film music composer duo.",
+    "country": "India",
+    "genres": [
+      "Composer",
+      "Film Score"
+    ],
+    "instagram_url": "https://www.instagram.com/nadeemshravanofficial/",
+    "facebook_url": "https://www.facebook.com/NadeemShravanMusic/",
+    "twitter_url": "https://x.com/nadeemshravan",
+    "youtube_url": "https://www.youtube.com/@Nadeem-Shravan-Official",
+    "website_url": "https://linktr.ee/nadeemshravan",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/nadeemshravan",
+      "twitter": "https://x.com/nadeemshravan",
+      "website": "https://linktr.ee/nadeemshravan",
+      "facebook": "https://www.facebook.com/NadeemShravanMusic/",
+      "instagram": "https://www.instagram.com/nadeemshravanofficial/"
+    }
+  },
+  {
+    "id": "343331a6-5303-425b-a2d2-4d572e787344",
+    "name": "Nitin Mukesh",
+    "slug": "nitin-mukesh",
+    "photo_url": "https://feeds.abplive.com/onecms/images/uploaded-images/2023/06/27/54285ed505542f7ac99e1dd7270645971687835077240656_original.jpg?impolicy=abp_cdn&imwidth=1200",
+    "banner_url": "https://nation-press.s3.ap-south-1.amazonaws.com/pita_mukesh_ke_nidhan_ke_baad_jab_lata_mangeshkar_ne_diya_nitin_mukesh_ko_bada_mauka_jisne_badal_di_poori_zindagi_20260626143544_banner_c45b0e18_9b8e_4748_b88c_f175be21f1a3_333fe4dd0a.webp",
+    "cover_image_url": "https://static.qobuz.com/images/covers/91/78/8903284547891_600.jpg",
+    "bio": "Indian playback singer known for Hindi film and devotional music.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Devotional"
+    ],
+    "instagram_url": "https://www.instagram.com/nitinmukesh9/",
+    "facebook_url": "https://www.facebook.com/NitinMukeshOfficial/",
+    "twitter_url": "https://x.com/nitinmukesh9",
+    "youtube_url": "https://www.youtube.com/@nitinmukeshofficial5209",
+    "website_url": "https://linktr.ee/nitinmukesh",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/nitinmukesh9",
+      "twitter": "https://x.com/nitinmukesh9",
+      "website": "https://linktr.ee/nitinmukesh",
+      "facebook": "https://www.facebook.com/NitinMukeshOfficial/"
+    }
+  },
+  {
+    "id": "65fe0a37-9622-4308-9d54-3de17baf1cd1",
+    "name": "Noor Chahal",
+    "slug": "noor-chahal",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504486/tunex/artists/noor-chahal/profile/rodb0bfancoxlcyj8wq2.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504487/tunex/artists/noor-chahal/banner/jpegjgt65gswnbc7pw3c.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504488/tunex/artists/noor-chahal/cover/cba73txdarz1a2xqppac.jpg",
+    "bio": "Noor Chahal is a Punjabi singer, songwriter, and actress who rose to prominence through popular tracks like 'Ik Kahani', 'Malang', 'Suitan Wale', and 'Ranjha'.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Folk",
+      "Indie Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/noorchahal_",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@noorchahal_",
+    "website_url": "https://linktr.ee/noorchahal_",
+    "threads_url": "https://www.threads.net/@noorchahal_",
+    "social_links": {
+      "threads": "https://www.threads.net/@noorchahal_",
+      "website": "https://linktr.ee/noorchahal_",
+      "youtube": "https://www.youtube.com/@noorchahal_",
+      "instagram": "https://www.instagram.com/noorchahal_"
+    }
+  },
+  {
+    "id": "69d6cbab-0be3-4fe9-927f-3f3a3ea93c57",
+    "name": "Pankaj Udhas",
+    "slug": "pankaj-udhas",
+    "photo_url": "https://staticimg.amarujala.com/assets/images/2024/02/26/sahitya_1708961275.jpeg",
+    "banner_url": "https://i.scdn.co/image/ab6761610000e5ebbc3ff4dfdb9158fe85e51c3e",
+    "cover_image_url": "https://assets.telegraphindia.com/telegraph/pannkaj.jpg",
+    "bio": "Indian ghazal singer known for his work in Hindi and Urdu music.",
+    "country": "India",
+    "genres": [
+      "Ghazal",
+      "Indian Classical",
+      "Bollywood"
+    ],
+    "instagram_url": null,
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": null,
+    "website_url": null,
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "3b220f63-94dc-446d-a275-f0a70c6d4789",
+    "name": "Poornima",
+    "slug": "poornima",
+    "photo_url": "https://xnepali.net/wp-content/uploads/2020/09/poornima-shrestha-current-photo.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497862/tunex/artists/poornima/banner-distinct.jpg",
+    "cover_image_url": "https://indianfilmhistory.com/admin_panel_new_dev/media1/files_i/1660027623463261f5i88cg.jpeg",
+    "bio": "Indian playback singer known for Hindi film and pop songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Indian Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/poornimashresthaofficial/",
+    "facebook_url": "https://www.facebook.com/PoornimaShresthaOfficial/",
+    "twitter_url": "https://x.com/poornimamusic",
+    "youtube_url": "https://www.youtube.com/@Poornima_Shrestha_Official",
+    "website_url": "https://linktr.ee/poornimashrestha",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/poornimamusic",
+      "twitter": "https://x.com/poornimamusic",
+      "website": "https://linktr.ee/poornimashrestha",
+      "facebook": "https://www.facebook.com/PoornimaShresthaOfficial/",
+      "instagram": "https://www.instagram.com/poornimashresthaofficial/"
+    }
+  },
+  {
+    "id": "2dfa01e6-6926-45cd-bf12-5ab884e21ae1",
+    "name": "Prateek Kuhad",
+    "slug": "prateek-kuhad",
+    "photo_url": "https://assets.thenodmag.com/website-assets/large_837_A01613_a974001a0f.jpg",
+    "banner_url": "https://cdn-az.allevents.in/events2/banners/dd9d4940-139a-11f1-89f1-09c30f73298b-rimg-w1200-h675-dc171717-gmir.webp?v=1772169129",
+    "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/75/51/ca/7551ca41-cdb6-6350-4e13-324a08cd56b8/9429f5d7-4d1f-43ae-9454-db8e55676353_ami-identity-d2976adfdf74fc4866c3a54999cd4cb1-2024-06-17T11-37-50.317Z_cropped.png/3880x3880bb.webp",
+    "bio": "Indian singer-songwriter known for Hindi and English indie-folk music.",
+    "country": "India",
+    "genres": [
+      "Hindi Indie",
+      "Indie Folk",
+      "Singer-Songwriter"
+    ],
+    "instagram_url": "https://www.instagram.com/prateekkuhad/",
+    "facebook_url": "https://www.facebook.com/prateekkuhadmusic/",
+    "twitter_url": "https://twitter.com/prateekkuhad",
+    "youtube_url": "https://www.youtube.com/@prateekkuhadmusic",
+    "website_url": "https://www.prateekkuhad.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://www.prateekkuhad.com/"
+    }
+  },
+  {
+    "id": "6c56f923-7f28-4ff4-b6fd-7de09140bf23",
+    "name": "Rito Riba",
+    "slug": "rito-riba",
+    "photo_url": "https://media.licdn.com/dms/image/v2/D5612AQEjmdmSucegBQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1677401679910?e=2147483647&t=hlvXsoWGcqsbXS2R0V67nqeHEUToLlxfIO6foLX5SQg&v=beta",
+    "banner_url": "https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2025/03/rito-4ITG-1742260908780.jpg?size=%2A%3A900",
+    "cover_image_url": "https://i.scdn.co/image/ab67616d0000b2732ebd3d368294e9c19696299c",
+    "bio": "Indian singer-songwriter from Arunachal Pradesh.",
+    "country": "India",
+    "genres": [
+      "Indian Pop",
+      "Indie Pop",
+      "Folk Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/rito.96/",
+    "facebook_url": "https://www.facebook.com/ritoribaofficial/",
+    "twitter_url": "https://x.com/ritoriba",
+    "youtube_url": "https://www.youtube.com/@RITORIBA1",
+    "website_url": "https://linktr.ee/ritoriba",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/ritoriba",
+      "twitter": "https://x.com/ritoriba",
+      "website": "https://linktr.ee/ritoriba",
+      "youtube": "https://www.youtube.com/@RITORIBA1",
+      "facebook": "https://www.facebook.com/ritoribaofficial/",
+      "instagram": "https://www.instagram.com/rito.96/"
+    }
+  },
+  {
+    "id": "68845696-622d-4cd3-b085-30b9e540e4b3",
+    "name": "S. D. Burman",
+    "slug": "sd-burman",
+    "photo_url": "https://www.masala.com/cloud/2021/07/27/Ycvgakv4-SD-burman.jpg.jpg",
+    "banner_url": "https://www.easterneye.biz/media-library/image.jpg?id=53757555&width=980",
+    "cover_image_url": "https://images.tv9hindi.com/wp-content/uploads/2022/10/sd-burman.jpg",
+    "bio": "Indian composer and music director.",
+    "country": "India",
+    "genres": [
+      "Composer",
+      "Film Score"
+    ],
+    "instagram_url": "https://www.instagram.com/sdburmanofficial/",
+    "facebook_url": "https://www.facebook.com/SDBurmanOfficial/",
+    "twitter_url": "https://x.com/sdburmanlegacy",
+    "youtube_url": "https://www.youtube.com/@SDBurmanOfficial",
+    "website_url": "https://sdburman.net/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/sdburmanlegacy",
+      "twitter": "https://x.com/sdburmanlegacy",
+      "website": "https://sdburman.net/",
+      "youtube": "https://www.youtube.com/@SDBurmanOfficial",
+      "facebook": "https://www.facebook.com/SDBurmanOfficial/",
+      "instagram": "https://www.instagram.com/sdburmanofficial/"
+    }
+  },
+  {
+    "id": "e61c7239-4d81-451d-a71d-042a369b0779",
+    "name": "S. P. Balasubrahmanyam",
+    "slug": "s-p-balasubrahmanyam",
+    "photo_url": "https://im.rediff.com/1600-900/movies/2020/sep/25sp-balu3.jpg",
+    "banner_url": "https://media.newindianexpress.com/TNIE%2Fimport%2F2020%2F9%2F25%2Foriginal%2Fspb02104023.jpg",
+    "cover_image_url": "https://assets.thehansindia.com/h-upload/2021/06/04/1080130-sp-balu.jpg",
+    "bio": "Indian playback singer and music artist.",
+    "country": "India",
+    "genres": [
+      "Indian Classical",
+      "Playback",
+      "Film Music"
+    ],
+    "instagram_url": null,
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": null,
+    "website_url": null,
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "ecd34a5e-dba2-4ce3-9737-870873d809b9",
+    "name": "Sajid-Wajid",
+    "slug": "sajid-wajid",
+    "photo_url": "https://i.ndtvimg.com/mt/movies/2012-09/sajid-wajid-read.jpg?downsize=545%3A307",
+    "banner_url": "https://im.rediff.com/1600-900/movies/2020/jun/02pix3.jpg",
+    "cover_image_url": "https://i.scdn.co/image/ab67616d0000b27342cfd8615476cdc3dcb9fac0",
+    "bio": "Indian composer duo known for Hindi film soundtracks.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Music Composition",
+      "Bollywood"
+    ],
+    "instagram_url": "https://www.instagram.com/thesajidwajid/",
+    "facebook_url": "https://www.facebook.com/SajidWajidOfficial/",
+    "twitter_url": "https://x.com/thesajidwajid",
+    "youtube_url": "https://www.youtube.com/@SaajidWaajid",
+    "website_url": "https://linktr.ee/sajidwajid",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/thesajidwajid",
+      "twitter": "https://x.com/thesajidwajid",
+      "website": "https://linktr.ee/sajidwajid",
+      "facebook": "https://www.facebook.com/SajidWajidOfficial/"
+    }
+  },
+  {
+    "id": "2c4c6279-bf15-4068-86cf-9d11a10357f1",
+    "name": "Sameer Anjaan",
+    "slug": "sameer-anjaan",
+    "photo_url": "https://assets-cdn-prod.muso.ai/images/avatar/c35554c4-ea31-431a-92b2-965f81ceb93f_34a179a3-d33f-434a-b85e-89c8faa9eb37.jpeg",
+    "banner_url": "https://filmfare.wwmindia.com/content/2026/jun/sameeranjanimg03411782375682.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498018/tunex/artists/sameer-anjaan/cover-distinct-v2.jpg",
+    "bio": "Indian lyricist known for Hindi film songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Lyricist",
+      "Bollywood"
+    ],
+    "instagram_url": "https://www.instagram.com/sameeranjaanofficial/",
+    "facebook_url": "https://www.facebook.com/lyricistsameeranjaan",
+    "twitter_url": "https://x.com/SameerAnjaan",
+    "youtube_url": "https://www.youtube.com/@sameeranjaan",
+    "website_url": "https://sameeranjaan.com/",
+    "threads_url": null,
+    "social_links": {
+      "youtube": "https://www.youtube.com/@sameeranjaan",
+      "facebook": "https://www.facebook.com/lyricistsameeranjaan"
+    }
+  },
+  {
+    "id": "0d8ec2f8-3318-4d37-ab80-2495dd1f255d",
+    "name": "SANAM",
+    "slug": "sanam",
+    "photo_url": "https://media.indulgexpress.com/indulgexpress/import/2018/2/16/original/Sanam.jpg?auto=format%2Ccompress&enlarge=true&fit=max&h=900&w=1200",
+    "banner_url": "https://images.squarespace-cdn.com/content/v1/5dfe541d51e1cb270b221368/1578300321602-YKIO0JRVX4LTRYESOCNC/youtube%2Bsanam.jpg?format=1500w",
+    "cover_image_url": "https://timesofindia.indiatimes.com/thumb/msid-65041571%2Cimgsize-60371%2Cwidth-800%2Cheight-600%2Cresizemode-4/65041571.jpg",
+    "bio": "Indian pop-rock band formed in 2010, known for original music and renditions of classic Hindi songs. Members: Sanam Puri, Samar Puri, Venkat Subramaniyam (Venky S), and Keshav Dhanraj.",
+    "country": "India",
+    "genres": [
+      "Pop Rock",
+      "Indie Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/sanamband/",
+    "facebook_url": "https://www.facebook.com/sanamofficialmusic",
+    "twitter_url": "https://x.com/sanam_official",
+    "youtube_url": "https://www.youtube.com/@sanam",
+    "website_url": "https://www.sanamband.com/",
+    "threads_url": null,
+    "social_links": {
+      "twitter": "https://x.com/Sanam_Official",
+      "website": "https://www.sanamband.com/",
+      "youtube": "https://www.youtube.com/@sanam",
+      "facebook": "https://www.facebook.com/sanamofficialmusic",
+      "instagram": "https://www.instagram.com/sanamband/"
+    }
+  },
+  {
+    "id": "299c1189-4116-4e30-97b1-8bcfb2db2517",
+    "name": "Sanju Rathod",
+    "slug": "sanju-rathod",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497652/tunex/artists/sanju-rathod/tunex/artists/sanju-rathod/profile.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497658/tunex/artists/sanju-rathod/tunex/artists/sanju-rathod/banner.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497663/tunex/artists/sanju-rathod/tunex/artists/sanju-rathod/cover.jpg",
+    "bio": "Sanju Rathod is an Indian Marathi singer, songwriter, composer and lyricist from the Jalgaon region of Maharashtra. Rooted in his Banjara heritage and Marathi upbringing, his sound blends regional folk influences with contemporary pop, hip-hop and global rhythms. He is known for songs including Nauvari, Gulabi Sadi, Kaali Bindi, Shaky, Sundari and Bangles, and has worked closely with producer G-SPXRK. His music is released through Believe Artist Services.",
+    "country": "India",
+    "genres": [
+      "Marathi Pop",
+      "Banjara Folk",
+      "Contemporary Pop",
+      "Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/sanjurathod07/",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@SanjuRathodSR",
+    "website_url": null,
+    "threads_url": null,
+    "social_links": {
+      "spotify": "https://open.spotify.com/artist/4B9efXsA6sv4w3vts8E0T7",
+      "youtube": "https://www.youtube.com/@SanjuRathodSR",
+      "instagram": "https://www.instagram.com/sanjurathod07/"
+    }
+  },
+  {
+    "id": "63d9fa6f-cf57-4020-82f6-c9b65d9d89b1",
+    "name": "Sapna Awasthi",
+    "slug": "sapna-awasthi",
+    "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9e/12/8f/9e128f98-7928-9d77-0a80-8eb8f0ee1dd0/pr_source.png/800x800vb.webp",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497855/tunex/artists/sapna-awasthi/banner-distinct.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498023/tunex/artists/sapna-awasthi/cover-distinct-v2.jpg",
+    "bio": "Indian playback singer known for Hindi film and folk songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Folk"
+    ],
+    "instagram_url": "https://www.instagram.com/singer_sapna_awasthi/",
+    "facebook_url": "https://www.facebook.com/SapnaAwasthiOfficial/",
+    "twitter_url": "https://x.com/sapnaawasthi",
+    "youtube_url": "https://www.youtube.com/@sapnaawasthisinger",
+    "website_url": "https://linktr.ee/sapnaawasthi",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/sapnaawasthi",
+      "twitter": "https://x.com/sapnaawasthi",
+      "website": "https://linktr.ee/sapnaawasthi",
+      "facebook": "https://www.facebook.com/SapnaAwasthiOfficial/",
+      "instagram": "https://www.instagram.com/singer_sapna_awasthi/"
+    }
+  },
+  {
+    "id": "3d0b6fb4-4e67-4dce-8351-24b72d2c4389",
+    "name": "Seedhe Maut",
+    "slug": "seedhe-maut",
+    "photo_url": "https://s1.ticketm.net/dam/a/bfa/f7ba7115-23bf-4065-b3e0-e7d6219fabfa_TABLET_LANDSCAPE_3_2.jpg",
+    "banner_url": "https://rollingstoneindia.com/wp-content/uploads/2025/09/Seedhe-Maut-Press-Shots-2025-Credit-KYABC-web.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497868/tunex/artists/seedhe-maut/cover-distinct.jpg",
+    "bio": "Indian hip-hop duo known for Hindi rap.",
+    "country": "India",
+    "genres": [
+      "Hindi Rap",
+      "Indian Hip-Hop",
+      "Desi Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/seedhemaut/",
+    "facebook_url": "https://www.facebook.com/SeedheMaut/",
+    "twitter_url": "https://twitter.com/SeedheMaut",
+    "youtube_url": "https://www.youtube.com/@SeedheMaut",
+    "website_url": "https://www.seedhemaut.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "80243758-1cb0-43c1-b8d1-b3ac45d560e7",
+    "name": "Sharda Sinha",
+    "slug": "sharda-sinha",
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sharda_Sinha.jpg/800px-Sharda_Sinha.jpg",
+    "banner_url": "https://cdn2.storyasset.link/6ea40d6b-0528-4fec-9c4c-734ab95d2cb0/sharda_sinha_%286%29-pjgdukyepi.jpg",
+    "cover_image_url": "https://iscale.iheart.com/catalog/album/8949600",
+    "bio": "Indian folk singer known for Bhojpuri, Maithili and Hindi music.",
+    "country": "India",
+    "genres": [
+      "Bhojpuri",
+      "Maithili",
+      "Hindi Folk",
+      "Devotional"
+    ],
+    "instagram_url": "https://www.instagram.com/shardasinha_official/",
+    "facebook_url": "https://www.facebook.com/biharkokila",
+    "twitter_url": "https://x.com/shardasinha",
+    "youtube_url": "https://www.youtube.com/c/ShardaSinhaofficial",
+    "website_url": "https://shardasinha.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://shardasinha.com/",
+      "facebook": "https://www.facebook.com/biharkokila"
+    }
+  },
+  {
+    "id": "8a8c1033-3a5c-46fc-90ba-4bc402aa1e86",
+    "name": "Shibani Kashyap",
+    "slug": "shibani-kashyap",
+    "photo_url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWQ0NzUxYmMwLTRlOGItMTFlZi1iMzFjLWM3ZTc5MGQ0OWM0MS5qcGc%3D",
+    "banner_url": "https://media.assettype.com/freepressjournal/2022-06/290831df-50c0-4af2-be27-c2e7b2c5ddf3/Music__Shibani_Kashyap_THIRD_June_20.jpg",
+    "cover_image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/feec2741867173.57b73df49a607.jpg",
+    "bio": "Indian singer-songwriter known for Hindi and independent pop.",
+    "country": "India",
+    "genres": [
+      "Hindi Pop",
+      "Indian Pop",
+      "Singer-Songwriter"
+    ],
+    "instagram_url": "https://www.instagram.com/shibanikashyap/",
+    "facebook_url": "https://www.facebook.com/shibanikashyapOfficial",
+    "twitter_url": "https://twitter.com/shibanikashyap",
+    "youtube_url": "https://www.youtube.com/user/shibanikashyap",
+    "website_url": "https://shibanikashyap.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "4d85f246-25b4-4758-a3c3-1404530bb22b",
+    "name": "Shubh",
+    "slug": "shubh",
+    "photo_url": "https://media.assettype.com/outlookindia/2025-01-15/j28ed9qk/3.png",
+    "banner_url": "https://ca.billboard.com/media-library/shubh-photographed-by-lane-dorsey-in-toronto-in-2025-styling-by-aliecia-brissett-jacket-3paradis-from-simons-jeans-le-31-fr.jpg?coordinates=250%2C0%2C250%2C0&height=1200&id=61030213&width=1200",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497873/tunex/artists/shubh/cover-distinct.jpg",
+    "bio": "Punjabi-Canadian singer and rapper.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Punjabi Hip-Hop",
+      "Indian Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/shubhworldwide/",
+    "facebook_url": "https://www.facebook.com/shubhworldwide",
+    "twitter_url": "https://x.com/Shubhworldwide",
+    "youtube_url": "https://www.youtube.com/@shubhworldwide",
+    "website_url": "https://shubhworldwide.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "e39f4d13-f51e-4f23-a56b-8153890eb40b",
+    "name": "Sidhu Moose Wala",
+    "slug": "sidhu-moose-wala",
+    "photo_url": "https://i.scdn.co/image/7a5fdcf968630a28583dd0613bc4735b6ad6a6b6",
+    "banner_url": "https://www.newsclick.in/sites/default/files/styles/amp_1200x675_16_9/public/2022-06/sidhu35.jpg?itok=w-FPcgBm",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497880/tunex/artists/sidhu-moose-wala/cover-distinct.jpg",
+    "bio": "Indian Punjabi singer, songwriter and rapper.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Punjabi Hip-Hop",
+      "Indian Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/sidhu_moosewala/",
+    "facebook_url": "https://www.facebook.com/SidhuMooseWala",
+    "twitter_url": "https://twitter.com/iSidhuMooseWala",
+    "youtube_url": "https://www.youtube.com/@sidhumoosewalaofficial",
+    "website_url": "https://www.sidhumoosewala.net/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "25b4d684-9b9e-49e7-8108-5abd0ebf957b",
+    "name": "Sona Mohapatra",
+    "slug": "sona-mohapatra",
+    "photo_url": "https://sosimg.sgp1.cdn.digitaloceanspaces.com/artist-gallery/9785047_1702274551.webp",
+    "banner_url": "https://sosimg.sgp1.cdn.digitaloceanspaces.com/artist-gallery/6364560_1702274599.webp",
+    "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/ba/cd/4fbacd92-39e6-c3aa-80ea-8922f13acd27/888880944948.jpg/800x800cc.jpg",
+    "bio": "Indian singer and music composer working across film and independent music.",
+    "country": "India",
+    "genres": [
+      "Hindi Pop",
+      "Indian Pop",
+      "Indie"
+    ],
+    "instagram_url": "https://www.instagram.com/sonamohapatra/",
+    "facebook_url": "https://www.facebook.com/sonatheartiste",
+    "twitter_url": "https://www.twitter.com/sonamohapatra",
+    "youtube_url": "https://www.youtube.com/@thesonamohapatra",
+    "website_url": "https://www.sonamohapatra.com/",
+    "threads_url": null,
+    "social_links": {}
+  },
+  {
+    "id": "954b38ff-d281-438c-adec-5390624f2afc",
+    "name": "Sultana Nooran",
+    "slug": "sultana-nooran",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504519/tunex/artists/sultana-nooran/profile/npcrt6jxt9wgol1jc1bx.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504520/tunex/artists/sultana-nooran/banner/ylxrq3tuutnnevsgoywd.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504521/tunex/artists/sultana-nooran/cover/jzpxqssbkkxkfagx3fww.jpg",
+    "bio": "Sultana Nooran is an acclaimed Indian Sufi singer and one half of the celebrated Nooran Sisters duo, renowned for high-energy Sufi and qawwali masterpieces such as 'Patakha Guddi' and 'Tung Tung Baje'.",
+    "country": "India",
+    "genres": [
+      "Sufi",
+      "Qawwali",
+      "Punjabi Folk",
+      "Playback"
+    ],
+    "instagram_url": null,
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": null,
+    "website_url": null,
+    "threads_url": null,
+    "social_links": null
+  },
+  {
+    "id": "253c0455-cc36-4396-ad83-e91981b1a0f6",
+    "name": "Suresh Wadkar",
+    "slug": "suresh-wadkar",
+    "photo_url": "https://images.hindustantimes.com/img/2022/06/27/original/19520f26-f5d5-11ec-9399-aa8babdf721f_1656307420846.jpg",
+    "banner_url": "https://admin.shomish.com/newsimage/cd876dba67.png",
+    "cover_image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/93/53/e29353d5-67ec-5795-0dff-6b992a29afda/199350889578.jpg/1200x630bb.jpg",
+    "bio": "Indian playback and classical singer.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing",
+      "Indian Classical"
+    ],
+    "instagram_url": "https://www.instagram.com/sureshwadkarofficial",
+    "facebook_url": "https://www.facebook.com/SureshWadkarOfficial",
+    "twitter_url": "https://x.com/sureshwadkarofc",
+    "youtube_url": "https://www.youtube.com/@SureshWadkarOfficial",
+    "website_url": "https://www.ajivasan.com/",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://www.ajivasan.com/"
+    }
+  },
+  {
+    "id": "50f1270f-418b-4d0f-8299-e4692a530c96",
+    "name": "Talwiinder",
+    "slug": "talwiinder",
+    "photo_url": "https://rollingstoneindia.com/wp-content/uploads/2024/09/IMG_8904-960x1200.png",
+    "banner_url": "https://rollingstoneindia.com/wp-content/uploads/2024/09/IMG_8914.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497925/tunex/artists/talwiinder/cover-distinct.jpg",
+    "bio": "Indian singer-songwriter known for Punjabi alternative pop.",
+    "country": "India",
+    "genres": [
+      "Punjabi Pop",
+      "Punjabi Indie",
+      "Alternative Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/talwiinder/",
+    "facebook_url": "https://www.facebook.com/TalwiinderOfficial/",
+    "twitter_url": "https://x.com/talwiinder",
+    "youtube_url": "https://www.youtube.com/@Talwiinder",
+    "website_url": "https://www.talwiinder.com/",
+    "threads_url": null,
+    "social_links": {
+      "facebook": "https://www.facebook.com/TalwiinderOfficial/"
+    }
+  },
+  {
+    "id": "06550522-1c1b-4ad9-b223-b65de762bceb",
+    "name": "Tanishk Bagchi",
+    "slug": "tanishk-bagchi",
+    "photo_url": "https://m.media-amazon.com/images/I/91f0TA%2BgFKL._UXNaN_FMjpg_QL85_.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795497892/tunex/artists/tanishk-bagchi/banner-distinct.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795498029/tunex/artists/tanishk-bagchi/cover-distinct-v2.jpg",
+    "bio": "Indian music composer and producer known for Hindi film music.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Music Composition",
+      "Indian Pop"
+    ],
+    "instagram_url": "https://www.instagram.com/tanishk_bagchi/",
+    "facebook_url": "https://www.facebook.com/tanishklive/",
+    "twitter_url": "https://x.com/tanishkbagchi",
+    "youtube_url": "https://www.youtube.com/channel/UC_d5yTPwWyyBQNYu37Ff_sg",
+    "website_url": "https://linktr.ee/tanishkbagchi",
+    "threads_url": null,
+    "social_links": {
+      "website": "https://linktr.ee/tanishkbagchi"
+    }
+  },
+  {
+    "id": "103867a3-093a-46b3-9feb-7447995a5579",
+    "name": "Tupac Shakur",
+    "slug": "tupac-shakur",
+    "photo_url": "https://s3.cine3.com/2020/06/tupac-shakur-2.jpg",
+    "banner_url": "https://media.newyorker.com/photos/5a3885311daf4f0762d3f666/16%3A9/w_1280%2Cc_limit/970707_ra466.jpg",
+    "cover_image_url": "https://resources.tidal.com/images/3ef46369/6299/4580/91ee/b679540eb251/1280x1280.jpg",
+    "bio": "American rapper and songwriter.",
+    "country": "United States",
+    "genres": [
+      "Hip-Hop"
+    ],
+    "instagram_url": "https://www.instagram.com/2pac/",
+    "facebook_url": "https://www.facebook.com/tupacshakur",
+    "twitter_url": "https://x.com/2PAC",
+    "youtube_url": "https://www.youtube.com/@2pac",
+    "website_url": "https://2pac.com/",
+    "threads_url": null,
+    "social_links": {
+      "youtube": "https://www.youtube.com/@2pac",
+      "facebook": "https://www.facebook.com/tupacshakur"
+    }
+  },
+  {
+    "id": "77802c4b-5081-4b54-a03b-ee5e45f4f1a1",
+    "name": "Varun Jain",
+    "slug": "varun-jain",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504522/tunex/artists/varun-jain/profile/aik3smq6lfqks18wspje.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504523/tunex/artists/varun-jain/banner/du1ter72djfvqddrhd3w.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504524/tunex/artists/varun-jain/cover/skaktke19kxlopdl76ct.jpg",
+    "bio": "Varun Jain is an Indian playback singer and musician known for delivering major Bollywood hits including 'Tere Vaaste' from Zara Hatke Zara Bachke and 'Tumhare Hi Rahenge Hum' from Stree 2.",
+    "country": "India",
+    "genres": [
+      "Bollywood",
+      "Playback",
+      "Romantic Pop",
+      "Acoustic"
+    ],
+    "instagram_url": "https://www.instagram.com/varun_wave",
+    "facebook_url": null,
+    "twitter_url": null,
+    "youtube_url": "https://www.youtube.com/@varun_wave",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@varun_wave",
+    "social_links": {
+      "threads": "https://www.threads.net/@varun_wave",
+      "instagram": "https://www.instagram.com/varun_wave"
+    }
+  },
+  {
+    "id": "a08cac8d-9e9f-4dde-bd31-11de6c0ae86c",
+    "name": "Vinod Rathod",
+    "slug": "vinod-rathod",
+    "photo_url": "https://www.mohammadayaz.com/_next/image?q=75&url=%2Fcelebrities%2Fvinod_rathod.jpg&w=1080",
+    "banner_url": "https://www.takshakindia.com/uploads/pages/main/Vinod-Kumar-Rathore-at-Talkatora-Stadium-for-Ekta-Mission-in-New-Delhi_1549627743.jpg",
+    "cover_image_url": "https://i.scdn.co/image/ab67616d0000b273c69972a628ff4a99f2e678cd",
+    "bio": "Indian playback singer known for Hindi film songs.",
+    "country": "India",
+    "genres": [
+      "Hindi Film Music",
+      "Playback Singing"
+    ],
+    "instagram_url": "https://www.instagram.com/vinodrathodofficial/",
+    "facebook_url": "https://www.facebook.com/VinodRathodOfficial/",
+    "twitter_url": "https://x.com/vinodrathod",
+    "youtube_url": "https://www.youtube.com/@vinodrathodofficial",
+    "website_url": "https://vinodrathod.com/",
+    "threads_url": null,
+    "social_links": {
+      "x": "https://x.com/vinodrathod",
+      "twitter": "https://x.com/vinodrathod",
+      "youtube": "https://www.youtube.com/@vinodrathodofficial",
+      "facebook": "https://www.facebook.com/VinodRathodOfficial/",
+      "instagram": "https://www.instagram.com/vinodrathodofficial/"
+    }
+  },
+  {
+    "id": "aee96ec0-080f-4530-84c2-05f73ec76488",
+    "name": "Yasser Desai",
+    "slug": "yasser-desai",
+    "photo_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504526/tunex/artists/yasser-desai/profile/rlmbb29t09nl5ehrhnsh.jpg",
+    "banner_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504527/tunex/artists/yasser-desai/banner/wpuj72fh2xxhnscq4h6l.jpg",
+    "cover_image_url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795504528/tunex/artists/yasser-desai/cover/uxivawothz1ybcobbaih.jpg",
+    "bio": "Yasser Desai is an award-winning Indian playback singer and songwriter known for hit songs including 'Makhna', 'Jogi', 'Pallo Latke', 'Naino Ne Baandhi', and 'Aankhon Mein Aansoo'.",
+    "country": "India",
+    "genres": [
+      "Bollywood",
+      "Playback",
+      "Romantic Pop",
+      "Sufi"
+    ],
+    "instagram_url": "https://www.instagram.com/yasserdesai",
+    "facebook_url": "https://www.facebook.com/yasserdesaimusic",
+    "twitter_url": "https://twitter.com/YasserDesai",
+    "youtube_url": "https://www.youtube.com/@YasserDesaiOriginals",
+    "website_url": null,
+    "threads_url": "https://www.threads.net/@yasserdesai",
+    "social_links": {
+      "x": "https://twitter.com/YasserDesai",
+      "threads": "https://www.threads.net/@yasserdesai",
+      "twitter": "https://twitter.com/YasserDesai",
+      "youtube": "https://www.youtube.com/@YasserDesaiOriginals",
+      "facebook": "https://www.facebook.com/yasserdesaimusic",
+      "instagram": "https://www.instagram.com/yasserdesai"
+    }
+  }
+]

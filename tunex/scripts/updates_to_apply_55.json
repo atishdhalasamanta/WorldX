@@ -1,0 +1,293 @@
+[
+  {
+    "id": "81fafd45-95aa-4259-912c-e51c1b95150b",
+    "name": "Aditya A",
+    "payload": {
+      "twitter_url": "https://x.com/sg_aditya",
+      "threads_url": "https://www.threads.net/@aditya.sirsa",
+      "social_links": {
+        "youtube": "https://www.youtube.com/@adityaa007",
+        "facebook": "https://www.facebook.com/Aditya.A.Music",
+        "instagram": "https://www.instagram.com/aditya.sirsa/",
+        "twitter": "https://x.com/sg_aditya",
+        "threads": "https://www.threads.net/@aditya.sirsa"
+      }
+    }
+  },
+  {
+    "id": "299c1189-4116-4e30-97b1-8bcfb2db2517",
+    "name": "Sanju Rathod",
+    "payload": {
+      "threads_url": "https://www.threads.net/@sanjurathod07",
+      "social_links": {
+        "spotify": "https://open.spotify.com/artist/4B9efXsA6sv4w3vts8E0T7",
+        "youtube": "https://www.youtube.com/@SanjuRathodSR",
+        "instagram": "https://www.instagram.com/sanjurathod07/",
+        "threads": "https://www.threads.net/@sanjurathod07"
+      }
+    }
+  },
+  {
+    "id": "69d6cbab-0be3-4fe9-927f-3f3a3ea93c57",
+    "name": "Pankaj Udhas",
+    "payload": {
+      "youtube_url": "https://www.youtube.com/@Pankajkudhas",
+      "facebook_url": "https://www.facebook.com/pankaj.udhas",
+      "instagram_url": "https://www.instagram.com/pankajkudhas",
+      "twitter_url": "https://twitter.com/PankajKudhas",
+      "social_links": {
+        "twitter": "https://twitter.com/PankajKudhas",
+        "facebook": "https://www.facebook.com/pankaj.udhas",
+        "instagram": "https://www.instagram.com/pankajkudhas",
+        "youtube": "https://www.youtube.com/@Pankajkudhas"
+      }
+    }
+  },
+  {
+    "id": "e61c7239-4d81-451d-a71d-042a369b0779",
+    "name": "S. P. Balasubrahmanyam",
+    "payload": {
+      "website_url": "https://spbindia.com/",
+      "facebook_url": "https://www.facebook.com/SPB",
+      "youtube_url": "https://www.youtube.com/channel/UCrSit4ra9GmGH6Z0SczTATg",
+      "social_links": {
+        "facebook": "https://www.facebook.com/SPB",
+        "youtube": "https://www.youtube.com/channel/UCrSit4ra9GmGH6Z0SczTATg",
+        "website": "https://spbindia.com/"
+      }
+    }
+  },
+  {
+    "id": "8d250348-386c-4360-aa9a-071819e2af0d",
+    "name": "Anuv Jain",
+    "payload": {
+      "threads_url": "https://www.threads.net/@anuvjain",
+      "social_links": {
+        "threads": "https://www.threads.net/@anuvjain"
+      }
+    }
+  },
+  {
+    "id": "b6d3eb1f-e14f-456c-86c6-44da121922db",
+    "name": "AP Dhillon",
+    "payload": {
+      "threads_url": "https://www.threads.net/@ap.dhillxn",
+      "social_links": {
+        "website": "https://www.apdhillonmusic.com/",
+        "threads": "https://www.threads.net/@ap.dhillxn"
+      }
+    }
+  },
+  {
+    "id": "8563d63a-ebae-4f02-bcce-4b5e0197f91e",
+    "name": "BLACKPINK",
+    "payload": {
+      "threads_url": "https://www.threads.net/@blackpinkofficial",
+      "social_links": {
+        "threads": "https://www.threads.net/@blackpinkofficial"
+      }
+    }
+  },
+  {
+    "id": "925f0bf3-076a-4ca3-8940-64a75930e5c6",
+    "name": "BTS",
+    "payload": {
+      "threads_url": "https://www.threads.net/@bts.bighitofficial",
+      "social_links": {
+        "threads": "https://www.threads.net/@bts.bighitofficial"
+      }
+    }
+  },
+  {
+    "id": "f5be4215-b2a2-4a2e-b71d-91c6f2b4f6fa",
+    "name": "Florence Welch",
+    "payload": {
+      "threads_url": "https://www.threads.net/@florence",
+      "social_links": {
+        "spotify": "https://open.spotify.com/artist/0IROOdQ2fQUcoaEPqt1Isg?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=8a0a46d6-f947-4586-aa16-fc771e966dbd",
+        "instagram": "https://www.instagram.com/florence/",
+        "threads": "https://www.threads.net/@florence"
+      }
+    }
+  },
+  {
+    "id": "2384214e-a812-41f3-b6c4-f198dd38c786",
+    "name": "Karan Aujla",
+    "payload": {
+      "threads_url": "https://www.threads.net/@karanaujla",
+      "social_links": {
+        "threads": "https://www.threads.net/@karanaujla"
+      }
+    }
+  },
+  {
+    "id": "58d9d210-198d-4cec-b41f-c95b47e527d0",
+    "name": "KR$NA",
+    "payload": {
+      "threads_url": "https://www.threads.net/@realkrsna",
+      "social_links": {
+        "website": "https://realkrsna.com/",
+        "threads": "https://www.threads.net/@realkrsna"
+      }
+    }
+  },
+  {
+    "id": "aa076076-37ed-4dc7-8fcf-b1fce291fd14",
+    "name": "Lucky Ali",
+    "payload": {
+      "threads_url": "https://www.threads.net/@officialluckyali",
+      "social_links": {
+        "x": "https://x.com/luckyali",
+        "threads": "https://www.threads.net/@officialluckyali"
+      }
+    }
+  },
+  {
+    "id": "fee70a6d-9ea6-4c1c-be61-47cc4d8073d1",
+    "name": "Manoj Muntashir",
+    "payload": {
+      "threads_url": "https://www.threads.net/@manojmuntashir",
+      "social_links": {
+        "website": "https://manojmuntashir.com/",
+        "threads": "https://www.threads.net/@manojmuntashir"
+      }
+    }
+  },
+  {
+    "id": "2dfa01e6-6926-45cd-bf12-5ab884e21ae1",
+    "name": "Prateek Kuhad",
+    "payload": {
+      "threads_url": "https://www.threads.net/@prateekkuhad",
+      "social_links": {
+        "website": "https://www.prateekkuhad.com/",
+        "threads": "https://www.threads.net/@prateekkuhad"
+      }
+    }
+  },
+  {
+    "id": "0d8ec2f8-3318-4d37-ab80-2495dd1f255d",
+    "name": "SANAM",
+    "payload": {
+      "threads_url": "https://www.threads.net/@sanamband",
+      "social_links": {
+        "twitter": "https://x.com/Sanam_Official",
+        "website": "https://www.sanamband.com/",
+        "youtube": "https://www.youtube.com/@sanam",
+        "facebook": "https://www.facebook.com/sanamofficialmusic",
+        "instagram": "https://www.instagram.com/sanamband/",
+        "threads": "https://www.threads.net/@sanamband"
+      }
+    }
+  },
+  {
+    "id": "3d0b6fb4-4e67-4dce-8351-24b72d2c4389",
+    "name": "Seedhe Maut",
+    "payload": {
+      "threads_url": "https://www.threads.net/@seedhemaut",
+      "social_links": {
+        "threads": "https://www.threads.net/@seedhemaut"
+      }
+    }
+  },
+  {
+    "id": "4d85f246-25b4-4758-a3c3-1404530bb22b",
+    "name": "Shubh",
+    "payload": {
+      "threads_url": "https://www.threads.net/@shubhworldwide",
+      "social_links": {
+        "threads": "https://www.threads.net/@shubhworldwide"
+      }
+    }
+  },
+  {
+    "id": "e39f4d13-f51e-4f23-a56b-8153890eb40b",
+    "name": "Sidhu Moose Wala",
+    "payload": {
+      "threads_url": "https://www.threads.net/@sidhu_moosewala",
+      "social_links": {
+        "threads": "https://www.threads.net/@sidhu_moosewala"
+      }
+    }
+  },
+  {
+    "id": "25b4d684-9b9e-49e7-8108-5abd0ebf957b",
+    "name": "Sona Mohapatra",
+    "payload": {
+      "threads_url": "https://www.threads.net/@sonamohapatra",
+      "social_links": {
+        "threads": "https://www.threads.net/@sonamohapatra"
+      }
+    }
+  },
+  {
+    "id": "50f1270f-418b-4d0f-8299-e4692a530c96",
+    "name": "Talwiinder",
+    "payload": {
+      "threads_url": "https://www.threads.net/@talwiinder",
+      "social_links": {
+        "facebook": "https://www.facebook.com/TalwiinderOfficial/",
+        "threads": "https://www.threads.net/@talwiinder"
+      }
+    }
+  },
+  {
+    "id": "06550522-1c1b-4ad9-b223-b65de762bceb",
+    "name": "Tanishk Bagchi",
+    "payload": {
+      "threads_url": "https://www.threads.net/@tanishk_bagchi",
+      "social_links": {
+        "website": "https://linktr.ee/tanishkbagchi",
+        "threads": "https://www.threads.net/@tanishk_bagchi"
+      }
+    }
+  },
+  {
+    "id": "103867a3-093a-46b3-9feb-7447995a5579",
+    "name": "Tupac Shakur",
+    "payload": {
+      "threads_url": "https://www.threads.net/@2pac",
+      "social_links": {
+        "youtube": "https://www.youtube.com/@2pac",
+        "facebook": "https://www.facebook.com/tupacshakur",
+        "threads": "https://www.threads.net/@2pac"
+      }
+    }
+  },
+  {
+    "id": "4f937d55-7bd4-4a83-8678-7daf04754e59",
+    "name": "Falguni Pathak",
+    "payload": {
+      "threads_url": "https://www.threads.net/@falgunipathak12",
+      "social_links": {
+        "website": "https://linktr.ee/falgunipathak12",
+        "threads": "https://www.threads.net/@falgunipathak12"
+      }
+    }
+  },
+  {
+    "id": "8a8c1033-3a5c-46fc-90ba-4bc402aa1e86",
+    "name": "Shibani Kashyap",
+    "payload": {
+      "threads_url": "https://www.threads.net/@shibanikashyap",
+      "social_links": {
+        "threads": "https://www.threads.net/@shibanikashyap"
+      }
+    }
+  },
+  {
+    "id": "6c56f923-7f28-4ff4-b6fd-7de09140bf23",
+    "name": "Rito Riba",
+    "payload": {
+      "threads_url": "https://www.threads.net/@rito.96",
+      "social_links": {
+        "x": "https://x.com/ritoriba",
+        "twitter": "https://x.com/ritoriba",
+        "website": "https://linktr.ee/ritoriba",
+        "youtube": "https://www.youtube.com/@RITORIBA1",
+        "facebook": "https://www.facebook.com/ritoribaofficial/",
+        "instagram": "https://www.instagram.com/rito.96/",
+        "threads": "https://www.threads.net/@rito.96"
+      }
+    }
+  }
+]

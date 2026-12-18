@@ -1,0 +1,164 @@
+/* ===========================================================================
+   TuneX Music-Inspired Visualizer & Background Animations
+   Sophisticated, premium, and uncluttered audio aesthetics
+   =========================================================================== */
+
+/* --- Drift & Orbs --- */
+@keyframes bgDrift {
+  0% {
+    transform: rotate(0deg) scale(1.05) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(18deg) scale(1.18) translate3d(3%, -2%, 0);
+  }
+  100% {
+    transform: rotate(-12deg) scale(1.1) translate3d(-2%, 2%, 0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, 5%, 0) scale(1.12);
+  }
+  100% {
+    transform: translate3d(-3%, -4%, 0) scale(0.95);
+  }
+}
+
+/* --- Rising Neon Particles --- */
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-105vh) scale(0.4);
+    opacity: 0;
+  }
+}
+
+/* --- Flowing Audio Waveforms --- */
+@keyframes waveFlowPrimary {
+  0% {
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  50% {
+    transform: translate3d(-4%, -12px, 0) scaleY(1.18);
+  }
+  100% {
+    transform: translate3d(3%, 8px, 0) scaleY(0.92);
+  }
+}
+
+@keyframes waveFlowSecondary {
+  0% {
+    transform: translate3d(0, 0, 0) scaleY(0.95);
+  }
+  50% {
+    transform: translate3d(5%, 14px, 0) scaleY(1.12);
+  }
+  100% {
+    transform: translate3d(-3%, -10px, 0) scaleY(1.02);
+  }
+}
+
+/* --- Sound-Wave Rings (Radiating Acoustic Waves) --- */
+@keyframes soundWaveRings {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* --- Vinyl Groove Subtle Rotation --- */
+@keyframes vinylGrooveRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- Frequency Scan Line Sweep --- */
+@keyframes freqLineSweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* --- Equalizer Spectrum Bar Oscillations --- */
+@keyframes bgEqualizerBar {
+  0%, 100% {
+    transform: scaleY(0.25);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 0.95;
+  }
+}
+
+/* --- Equalizer Emblem Pulse (Cards & Headers) --- */
+@keyframes emblemEq {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* --- Card Subtle Audio-Reactive Breathing --- */
+@keyframes audioReactiveGlow {
+  0%, 100% {
+    box-shadow:
+      0 30px 80px -20px rgba(0, 0, 0, 0.95),
+      0 0 0 1px var(--border-color),
+      0 0 45px -20px var(--glow-color);
+  }
+  50% {
+    box-shadow:
+      0 30px 80px -20px rgba(0, 0, 0, 0.95),
+      0 0 0 1px var(--secondary-accent),
+      0 0 75px -15px var(--secondary-accent);
+  }
+}
+
+/* --- Reduced motion accessibility --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

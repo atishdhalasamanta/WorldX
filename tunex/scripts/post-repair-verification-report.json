@@ -1,0 +1,125 @@
+{
+  "totalActiveArtists": 907,
+  "missingPhotoId": 0,
+  "missingBannerId": 0,
+  "missingCoverId": 0,
+  "missingPhotoUrl": 0,
+  "missingBannerUrl": 0,
+  "missingCoverUrl": 0,
+  "repairedArtistsCount": 63,
+  "repairedArtistsHttpAllOk": 63,
+  "repairedArtistsHttpFail": 0,
+  "crossArtistCollisionsCount": 0,
+  "keyArtists": [
+    {
+      "artist": "Shashwat Sachdev",
+      "slug": "shashwat-sachdev",
+      "photo": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shashwat-sachdev/profile",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795271932/tunex/artists/shashwat-sachdev/profile.webp"
+      },
+      "banner": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shashwat-sachdev/banner",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792174060/tunex/artists/shashwat-sachdev/banner.jpg"
+      },
+      "cover": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shashwat-sachdev/cover",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792174067/tunex/artists/shashwat-sachdev/cover.jpg"
+      }
+    },
+    {
+      "artist": "A. R. Rahman",
+      "slug": "a-r-rahman",
+      "photo": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/a-r-rahman/profile/daqbt6fq60mnshar75fz",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278008/tunex/artists/a-r-rahman/profile/daqbt6fq60mnshar75fz.jpg"
+      },
+      "banner": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/a-r-rahman/banner/govdtartfi1r5jnlkx3z",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278044/tunex/artists/a-r-rahman/banner/govdtartfi1r5jnlkx3z.jpg"
+      },
+      "cover": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/a-r-rahman/cover/nemrhznt7qbiraicvh8l",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795278109/tunex/artists/a-r-rahman/cover/nemrhznt7qbiraicvh8l.jpg"
+      }
+    },
+    {
+      "artist": "Arijit Singh",
+      "slug": "arijit-singh",
+      "photo": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/arijit-singh/profile",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/c_fill,w_800,h_800,g_auto/v1793456420/tunex/artists/arijit-singh/profile.jpg"
+      },
+      "banner": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/arijit-singh/banner",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1793456479/tunex/artists/arijit-singh/banner.jpg"
+      },
+      "cover": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/arijit-singh/cover",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1793456485/tunex/artists/arijit-singh/cover.jpg"
+      }
+    },
+    {
+      "artist": "Jasmine Sandlas",
+      "slug": "jasmine-sandlas",
+      "photo": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/jasmine-sandlas/qgjyesuikfcfqjzhsfs2",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795273637/tunex/artists/jasmine-sandlas/qgjyesuikfcfqjzhsfs2.jpg"
+      },
+      "banner": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/jasmine-sandlas/ssxqol8xgxhlkq5bic53",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795273638/tunex/artists/jasmine-sandlas/ssxqol8xgxhlkq5bic53.jpg"
+      },
+      "cover": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/jasmine-sandlas/iabao0eztzjagp8ndxqv",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1795273638/tunex/artists/jasmine-sandlas/iabao0eztzjagp8ndxqv.jpg"
+      }
+    },
+    {
+      "artist": "Shreya Ghoshal",
+      "slug": "shreya-ghoshal",
+      "photo": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shreya-ghoshal/profile",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792178147/tunex/artists/shreya-ghoshal/profile.jpg"
+      },
+      "banner": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shreya-ghoshal/banner",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792178152/tunex/artists/shreya-ghoshal/banner.jpg"
+      },
+      "cover": {
+        "ok": true,
+        "status": 200,
+        "id": "tunex/artists/shreya-ghoshal/cover",
+        "url": "https://res.cloudinary.com/dwmu4vsdb/image/upload/v1792178159/tunex/artists/shreya-ghoshal/cover.jpg"
+      }
+    }
+  ]
+}
